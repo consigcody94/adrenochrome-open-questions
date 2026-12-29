@@ -1,0 +1,34 @@
+{
+  "adrenaline": {
+    "title": "Adrenaline",
+    "smiles": "CNC[C@H](O)c1ccc(O)c(O)c1",
+    "formula": "C9H13N1O3",
+    "n_atoms": 26,
+    "n_bonds": 26,
+    "note": "the colourless starting material"
+  },
+  "adrenochrome": {
+    "title": "Adrenochrome",
+    "smiles": "CN1CC(C2=CC(=O)C(=O)C=C21)O",
+    "formula": "C9H9N1O3",
+    "n_atoms": 22,
+    "n_bonds": 23,
+    "note": "the red one, lambda_max 480 nm"
+  },
+  "adrenolutin": {
+    "title": "Adrenolutin",
+    "smiles": "Cn1cc(O)c2cc(O)c(O)cc21",
+    "formula": "C9H9N1O3",
+    "n_atoms": 22,
+    "n_bonds": 23,
+    "note": "the gold rearrangement product"
+  },
+  "carbazochrome": {
+    "title": "Carbazochrome",
+    "smiles": "CN1CC(O)C2=CC(=O)C(=NNC(N)=O)C=C12",
+    "formula": "C10H12N4O3",
+    "n_atoms": 29,
+    "n_bonds": 30,
+    "note": "the stable medicine -- a different compound"
+  }
+}

@@ -21,6 +21,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 from common import (
+    MUTED, PAPER, RULE,
     ACCENT,
     C_ADRENOCHROME,
     C_DARK,
@@ -124,7 +125,8 @@ def main():
     out["orders_of_magnitude_modern_short"] = round(float(np.log10(lcms / mid)), 2)
 
     # ------------------------------------------------------------- figure
-    fig, axes = plt.subplots(1, 2, figsize=(11.6, 4.3))
+    fig, axes = plt.subplots(1, 2, figsize=(13.0, 4.6),
+                             gridspec_kw={"wspace": 0.46})
 
     ax = axes[0]
     pHs = np.linspace(6.5, 12.0, 400)
@@ -133,18 +135,22 @@ def main():
         ax.semilogy(pHs, th / 3600.0, ls, color=C_ADRENOCHROME, lw=2.0,
                     label=f"phenolic p$K_a$ = {pKa}")
     ax.axvline(7.4, color=ACCENT, lw=1.3)
-    ax.annotate("blood", xy=(7.42, 3e-3), color=ACCENT, fontsize=9, rotation=90,
-                va="bottom")
+    ax.text(7.42, 0.04, "blood", color=ACCENT, fontsize=9, rotation=90,
+            va="bottom", ha="left", fontweight="bold",
+            transform=ax.get_xaxis_transform())
     ax.axvline(RUN["pH"], color=INK, lw=1.0, alpha=0.5)
-    ax.annotate("the assay", xy=(RUN["pH"] + 0.05, 3e-3), color=INK, fontsize=9,
-                rotation=90, va="bottom", alpha=0.7)
+    ax.text(RUN["pH"] + 0.07, 0.04, "the assay", color=MUTED, fontsize=9,
+            rotation=90, va="bottom", ha="left",
+            transform=ax.get_xaxis_transform())
     ax.axhline(t_half_enz / 3600.0, color=C_DARK, lw=1.3, ls="-.")
     ax.annotate("enzymatic clearance (~2 min)", xy=(9.3, t_half_enz / 3600.0 * 1.35),
                 fontsize=8.5, color=C_DARK)
     ax.set_xlabel("pH")
     ax.set_ylabel("half-life of adrenaline to autoxidation (h)")
     ax.set_title("Three pH units is four orders of magnitude")
-    ax.legend(fontsize=8.6, loc="upper right")
+    leg = ax.legend(fontsize=8.6, loc="upper right", borderpad=0.7,
+                    frameon=True, facecolor=PAPER, edgecolor=RULE)
+    leg.get_frame().set_linewidth(0.8)
     despine(ax)
 
     ax = axes[1]
@@ -161,7 +167,7 @@ def main():
         ax.text(np.log10(v) + 15 + 0.12, y, f"{v:.1e} M", va="center", fontsize=9)
     ax.set_yticks(ys)
     ax.set_yticklabels(list(levels.keys()), fontsize=8.8)
-    ax.set_xlim(0, 10.5)
+    ax.set_xlim(0, 12.2)
     ax.set_xticks(range(0, 11, 2))
     ax.set_xticklabels([f"$10^{{{v-15}}}$" for v in range(0, 11, 2)])
     ax.set_xlabel("concentration (M)")
@@ -170,8 +176,18 @@ def main():
     despine(ax, keep=("bottom",))
     ax.spines["bottom"].set_visible(True)
 
-    fig.suptitle("Carrying one rate constant from a carbonate buffer into a vein",
-                 fontsize=13.5, fontweight="bold", y=1.04)
+    fig.text(0.0, 1.14, "QUESTION 2  ·  COULD ANYONE HAVE DETECTED IT?",
+             fontsize=9, color=ACCENT, fontweight="bold", va="bottom",
+             transform=fig.transFigure)
+    fig.text(0.0, 1.03,
+             "Carrying one rate constant from a carbonate buffer into a vein",
+             fontsize=17, color=INK, family="serif", fontweight="bold",
+             va="bottom", transform=fig.transFigure)
+    fig.text(0.0, -0.09,
+             "The 1963 assay sat ~2,850x above the level this chemistry "
+             "predicts. A modern method for the stable derivative is only "
+             "16x above it.",
+             fontsize=8.6, color=MUTED, va="top", transform=fig.transFigure)
     save(fig, "fig3_ph_scaling")
     plt.close(fig)
 

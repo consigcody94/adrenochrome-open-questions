@@ -25,8 +25,10 @@ def load_constants() -> dict:
 # ---------------------------------------------------------------- plot style
 
 INK = "#14110f"
+MUTED = "#6b625a"
 PAPER = "#faf7f2"
-GRID = "#d9d2c7"
+GRID = "#e3dcd1"
+RULE = "#cfc6b8"
 
 # The palette is the compound's own story: clear -> pink -> red -> gold -> dark.
 C_ADRENALINE = "#8a9bab"   # colourless / slate
@@ -35,6 +37,12 @@ C_ADRENOCHROME = "#b2182b" # the red
 C_ADRENOLUTIN = "#d9a441"  # the gold
 C_DARK = "#2b2118"         # melanin-like
 ACCENT = "#1f6f78"
+
+# Typography. Humanist sans for everything that is read as data, a serif for
+# the figure titles so a figure looks like a page rather than a plot dump.
+SANS = ["Segoe UI", "Corbel", "DejaVu Sans"]
+SERIF = ["Constantia", "Georgia", "DejaVu Serif"]
+MONO = ["Consolas", "DejaVu Sans Mono"]
 
 
 def style():
@@ -45,27 +53,41 @@ def style():
             "figure.facecolor": PAPER,
             "axes.facecolor": PAPER,
             "savefig.facecolor": PAPER,
-            "axes.edgecolor": INK,
+            "axes.edgecolor": RULE,
             "axes.labelcolor": INK,
-            "axes.linewidth": 0.9,
+            "axes.linewidth": 1.0,
             "axes.grid": True,
             "axes.axisbelow": True,
             "grid.color": GRID,
-            "grid.linewidth": 0.6,
-            "grid.alpha": 0.9,
+            "grid.linewidth": 0.7,
+            "grid.alpha": 1.0,
             "text.color": INK,
-            "xtick.color": INK,
-            "ytick.color": INK,
+            "xtick.color": MUTED,
+            "ytick.color": MUTED,
+            "xtick.labelcolor": INK,
+            "ytick.labelcolor": INK,
             "xtick.direction": "out",
             "ytick.direction": "out",
-            "font.family": "DejaVu Sans",
+            "xtick.major.size": 4,
+            "ytick.major.size": 4,
+            "xtick.major.width": 1.0,
+            "ytick.major.width": 1.0,
+            "font.family": "sans-serif",
+            "font.sans-serif": SANS,
+            "font.serif": SERIF,
+            "font.monospace": MONO,
             "font.size": 10.5,
-            "axes.titlesize": 12.5,
+            "axes.titlesize": 12,
             "axes.titleweight": "bold",
+            "axes.titlepad": 10,
+            "axes.labelpad": 6,
             "legend.frameon": False,
+            "legend.fontsize": 9.5,
+            "lines.solid_capstyle": "round",
             "figure.dpi": 140,
-            "savefig.dpi": 190,
+            "savefig.dpi": 200,
             "savefig.bbox": "tight",
+            "savefig.pad_inches": 0.3,
         }
     )
 
@@ -73,6 +95,40 @@ def style():
 def despine(ax, keep=("left", "bottom")):
     for side, spine in ax.spines.items():
         spine.set_visible(side in keep)
+
+
+# ------------------------------------------------------------ editorial bits
+
+
+def title_block(fig, kicker, title, subtitle=None, x=0.0, y=1.0):
+    """A kicker line, a serif title and an optional standfirst, flush left."""
+    fig.text(x, y + 0.055, kicker.upper(), fontsize=9, color=ACCENT,
+             fontweight="bold", family="sans-serif", va="bottom")
+    fig.text(x, y, title, fontsize=17, color=INK, family="serif",
+             fontweight="bold", va="bottom")
+    if subtitle:
+        fig.text(x, y - 0.05, subtitle, fontsize=10.5, color=MUTED,
+                 family="sans-serif", va="top")
+
+
+def callout(ax, xy, text, xytext, color=None, fontsize=9.5, ha="left",
+            arrow=True):
+    """A quiet annotation with a hairline leader, for carrying the argument."""
+    color = color or INK
+    kw = dict(fontsize=fontsize, color=color, ha=ha, va="center",
+              family="sans-serif", zorder=6,
+              bbox=dict(boxstyle="round,pad=0.42", fc=PAPER, ec=RULE, lw=0.8))
+    if arrow:
+        kw["arrowprops"] = dict(arrowstyle="-", color=color, lw=1.0,
+                                shrinkA=2, shrinkB=4,
+                                connectionstyle="arc3,rad=0.12")
+    ax.annotate(text, xy=xy, xytext=xytext, textcoords="data", **kw)
+
+
+def figure_note(fig, text, y=-0.02):
+    """A small-print source/caveat line under a figure."""
+    fig.text(0.0, y, text, fontsize=8.4, color=MUTED, family="sans-serif",
+             va="top", wrap=True)
 
 
 def save(fig, stem: str):

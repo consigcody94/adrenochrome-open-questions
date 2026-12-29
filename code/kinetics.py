@@ -29,6 +29,7 @@ from scipy.optimize import curve_fit
 import matplotlib.pyplot as plt
 
 from common import (
+    MUTED,
     ACCENT,
     C_ADRENALINE,
     C_ADRENOCHROME,
@@ -262,8 +263,16 @@ def main():
     ax.set_title("Reading a half-life out of a word")
     despine(ax)
 
-    fig.suptitle("Adrenochrome at pH 10.65, from published numbers only",
-                 fontsize=13.5, fontweight="bold", y=1.04)
+    fig.text(0.0, 1.145, "QUESTION 1 · DO THE PUBLISHED NUMBERS AGREE?",
+             fontsize=9, color=ACCENT, fontweight="bold",
+             va="bottom", transform=fig.transFigure)
+    fig.text(0.0, 1.035, "Adrenochrome at pH 10.65, from published numbers only",
+             fontsize=17, color=INK, family="serif",
+             fontweight="bold", va="bottom",
+             transform=fig.transFigure)
+    fig.text(0.0, -0.085, "The red stage never accumulates, and the half-life you infer depends entirely on how large an ‘insignificant’ peak really was.",
+             fontsize=8.6, color=MUTED, va="top",
+             transform=fig.transFigure)
     save(fig, "fig1_kinetics")
     plt.close(fig)
 

@@ -1,0 +1,10 @@
+{
+  "concentration_M": 0.001,
+  "path_cm": 1.0,
+  "swatches": {
+    "adrenaline": "#fff9f4",
+    "adrenochrome": "#ff4700",
+    "adrenolutin": "#fffaeb",
+    "dark": "#8e4900"
+  }
+}

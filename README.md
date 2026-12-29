@@ -21,6 +21,8 @@
 
 </div>
 
+![the cascade](results/fig0_cascade.png)
+
 ---
 
 Adrenaline left in the air turns pink, then red, then brown. Vulpian noticed it in
@@ -151,6 +153,37 @@ much more dramatic machinery.
 
 ---
 
+## The molecules, in three dimensions
+
+Ball-and-stick models built from real coordinates — RDKit ETKDGv3 embedding
+followed by MMFF94 optimisation — and path-traced with
+Bob, a headless modeller and path tracer. Nothing here is drawn by hand or by an
+image model: every atom position comes from the force field and every bond from
+the molecular graph, so the structures are chemically correct rather than
+merely decorative.
+
+<div align="center">
+
+| <img src="models/adrenaline.png" width="235"> | <img src="models/adrenochrome.png" width="235"> | <img src="models/adrenolutin.png" width="235"> | <img src="models/carbazochrome.png" width="235"> |
+|:---:|:---:|:---:|:---:|
+| **Adrenaline**<br><sub>C₉H₁₃NO₃ · colourless</sub> | **Adrenochrome**<br><sub>C₉H₉NO₃ · the red</sub> | **Adrenolutin**<br><sub>C₉H₉NO₃ · the gold</sub> | **Carbazochrome**<br><sub>C₁₀H₁₂N₄O₃ · the medicine</sub> |
+
+</div>
+
+Note the middle pair: **adrenochrome and adrenolutin are isomers**, C₉H₉NO₃
+both. The rearrangement that turns red into gold moves atoms around without
+adding or losing any. Carbazochrome, on the right, is a genuinely different
+compound — the semicarbazone — and the one that is an ordinary medicine. The
+three are constantly confused in writing about this subject; they are not
+interchangeable, and the 1954 Boston attempt to reproduce the Saskatchewan
+results used the semicarbazone.
+
+Each model is in [`models/`](models/) as a `.pipe` source, a `.glb` for
+three.js or Blender, and a `.stl` that GitHub will preview in the browser —
+click any `.stl` to rotate it.
+
+---
+
 ## The honest part
 
 A document like this has one standard failure mode: promising that computation can
@@ -201,8 +234,12 @@ extinction coefficient.
 │   ├── kinetics.py            cascade model, ε inference, identifiability
 │   ├── ph_scaling.py          pH 10.65 → 7.4, plasma steady state, detection limits
 │   └── colour.py              spectra → transmittance → CIELAB → rendered colour
+│   ├── colour.py             spectra → transmittance → CIELAB → rendered colour
+│   ├── cascade_figure.py     the hero diagram
+│   └── molecules3d.py        SMILES → MMFF geometry → Bob scenes
 ├── data/
 │   └── literature_constants.json   every number used, each with its paper and DOI
+├── models/                    3D molecules: .pipe source, .glb, .stl, renders
 └── results/                   figures (PNG + SVG) and machine-readable JSON
 ```
 
@@ -219,7 +256,18 @@ pip install -r requirements.txt
 cd code
 python kinetics.py      # writes fig1, fig2, kinetics_results.json
 python ph_scaling.py    # writes fig3, ph_scaling_results.json
-python colour.py        # writes fig4, fig5, fig6, colour_results.json
+python colour.py          # writes fig4, fig5, fig6, colour_results.json
+python cascade_figure.py  # writes fig0, the hero diagram
+```
+
+The 3D models need RDKit and Bob, a headless modeller and path tracer:
+
+```bash
+pip install rdkit
+cd code && python molecules3d.py
+cd ../models && for m in adrenaline adrenochrome adrenolutin carbazochrome; do
+  bob eval -q --render $m.png --out $m.glb --scene $m.pipe
+done
 ```
 
 Pure numpy / scipy / matplotlib. No chemistry packages, no GPU, under a minute end

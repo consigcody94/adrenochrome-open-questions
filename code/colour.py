@@ -25,6 +25,7 @@ from matplotlib.patches import Rectangle
 from scipy.integrate import solve_ivp
 
 from common import (
+    MUTED,
     ACCENT,
     C_ADRENALINE,
     C_ADRENOCHROME,
@@ -219,9 +220,19 @@ def main():
         print(f"    start {hexcolour(c[0])}  ->  quarter {hexcolour(c[len(c)//4])}"
               f"  ->  end {hexcolour(c[-1])}")
 
-    fig.suptitle("The red only happens if the red is allowed to pile up",
-                 fontsize=13, fontweight="bold")
-    fig.tight_layout(rect=(0, 0, 1, 0.94))
+    fig.text(0.0, 1.10, "QUESTION 3 \u00b7 WHERE DOES THE RED COME FROM?",
+             fontsize=9, color=ACCENT, fontweight="bold", va="bottom",
+             transform=fig.transFigure)
+    fig.text(0.0, 1.015,
+             "The red only happens if the red is allowed to pile up",
+             fontsize=17, color=INK, family="serif", fontweight="bold",
+             va="bottom", transform=fig.transFigure)
+    fig.text(0.0, -0.10,
+             "Colours rendered from the model spectra through the CIE 1931 "
+             "observer at 0.26 mM, 1 cm. Band widths are assumed, so hue is "
+             "indicative; the redness magnitudes are not.",
+             fontsize=8.6, color=MUTED, va="top", transform=fig.transFigure)
+    fig.tight_layout(rect=(0, 0, 1, 0.97))
     fig.subplots_adjust(hspace=1.05)
     save(fig, "fig5_colour_strips")
     plt.close(fig)
