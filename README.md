@@ -52,21 +52,40 @@ Everything below is arithmetic on *other people's published measurements*, carri
 forward through a lumped kinetic model. No new experiment. The point of the exercise
 is that the published numbers do not all agree with each other.
 
-### 1. Two published extinction coefficients cannot both be right
+### 1. Withdrawn: "two published extinction coefficients cannot both be right"
 
-Closing the mass balance on the 2023 alkaline kinetic run requires adrenolutin's
-molar absorptivity at 347 nm to be about **3 520 M⁻¹cm⁻¹**. The same research group
-reports **140 000 M⁻¹cm⁻¹** at 311 nm.
+**This was the headline finding and it was wrong.** It is left here, marked, rather
+than deleted, because a repository about numbers travelling without their
+conditions should not hide its own instance of that.
+
+Closing the mass balance on the 2023 alkaline kinetic run gives an effective
+molar absorptivity at 347 nm of about **3 520 M⁻¹cm⁻¹**. That figure was set
+against a published **140 000 M⁻¹cm⁻¹** at 311 nm and the 40-fold gap called a
+contradiction. Then the paper reporting the 140 000 was read, in the Russian
+original, and it says three things the secondary sources had dropped:
 
 <div align="center">
 
-| | value | source |
-|---|---|---|
-| ε₃₄₇ derived from mass balance | **3 522** M⁻¹cm⁻¹ *(3 351 – 3 693)* | this repo |
-| ε₃₁₁ as reported | **140 000** M⁻¹cm⁻¹ | J Appl Spectrosc **89**:905 |
-| ratio | **39.8 ×** | |
+| what was assumed | what the paper says |
+|---|---|
+| a measured extinction coefficient | a component spectrum fitted to a mixture |
+| plain alkaline autoxidation | autoxidation **in the presence of sulfite** |
+| adrenolutin | "**presumably** adrenolutin"; may be an individual compound "or" not |
 
 </div>
+
+And the decisive point: the paper shows **three products absorbing at 347 nm at
+the same time**. A mass balance dividing total 347 nm absorbance by total
+adrenaline therefore returns a mixture average, not any one compound's ε. That
+alone explains the low figure without anybody's published number being wrong.
+The 2022 abstract states that its results "explain the contradictions in the
+results of various authors". The contradiction had already been diagnosed, in the
+paper that had not been read.
+
+What is actually open is narrower and still real: **nobody's measurement of
+adrenolutin's ε on isolated material is traceable in anything read here.** Heacock
+and Mahon (1958) report none and defer to Lund (1949), which is paywalled. The
+assay calibration question stands; the contradiction does not.
 
 Band ratios do not cover a factor of forty. Reconciling them would need only ~2.5%
 of the adrenaline to finish as adrenolutin, which the group's own chromatography
@@ -157,17 +176,18 @@ much more dramatic machinery.
 
 Four things came out of this that are worth stating without jargon.
 
-**1. Three published numbers cannot all be true at once.** A research group
-measured how fast adrenaline turns into a yellow compound called adrenolutin.
-Separately, they published how strongly adrenolutin absorbs light. And they
-published how much light their own solution actually absorbed during an
-experiment. Put those three together and they contradict each other by a factor
-of **33 to 39**. It is the same kind of contradiction as "I drove at sixty miles
-an hour for one hour and covered two miles". You don't need to re-drive the
-route to know that something is wrong. You do need a lab to find out *which* of
-the three numbers is the wrong one. This appears not to have been noticed, and
-it matters because that light-absorption figure is what other people's
-measurements get converted with.
+**1. I thought I had found a contradiction, and I had made one.** The claim was
+that three of one research group's published numbers could not all be true at
+once, off by a factor of 33 to 39. Then I read the original paper, in Russian,
+instead of trusting summaries of it. Two of those "three numbers" were measured
+with a preservative in the solution that changes the chemistry, were worked out
+by fitting a model rather than measured directly, and were labelled "presumably"
+by the authors themselves. On top of that, the paper shows three different
+substances all soaking up light at the wavelength I was treating as belonging to
+one. My arithmetic was fine. What I claimed it proved was not. The honest
+residue is smaller and still worth saying: **nobody seems to have a traceable
+modern measurement of how strongly this compound absorbs light**, which matters
+because assays are calibrated with that figure.
 
 **2. The famous red barely shows up when you run the chemistry forward.**
 Adrenochrome is "the red one": that is the whole reason anyone outside
@@ -275,7 +295,7 @@ extinction coefficient.
 
 ## The three most worth doing now
 
-1. **Resolve the extinction-coefficient conflict.** The contradiction is demonstrated here at zero cost; a TD-DFT oscillator strength would adjudicate it for perhaps $50–200 of cloud compute.
+1. **Measure adrenolutin's extinction coefficient on isolated material.** Not a conflict to resolve but a gap to fill: no traceable modern value exists in anything read here. The cheapest first step is a library request for Lund 1949.
 2. **Point a modern mass spectrometer at the parent compound in plasma.** A lab job, and the single most informative experiment available.
 3. **Settle whether adrenochrome is a real substrate for the glutathione transferases that handle aminochrome.** The one place where structure-based computation genuinely earns its keep.
 

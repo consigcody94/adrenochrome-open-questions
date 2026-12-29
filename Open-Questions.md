@@ -23,16 +23,19 @@ detection limits and redox biology.
 
 ## The three most worth doing now
 
-**1. Resolve the adrenolutin extinction-coefficient conflict.** The derived value
-from mass balance is ~3 500 M⁻¹cm⁻¹ at 347 nm. The same research group reports
-140 000 M⁻¹cm⁻¹ at 311 nm. Those differ by a factor of 40, and reconciling them
-would require only ~2.5% of the adrenaline to end up as adrenolutin, which the
-group's own HPLC contradicts. One of the published numbers is wrong, and which one
-matters for every assay built on the 347 nm band, including decades of superoxide
-dismutase measurements. This is checkable in an afternoon by anyone with the
-compound and a spectrophotometer, and it is computationally approachable too.
-*Cost: near zero to state the contradiction precisely (done below); a few hundred
-dollars of cloud compute to put a TD-DFT oscillator strength against it.*
+**1. Measure adrenolutin's extinction coefficient on isolated material.** Not a
+conflict in the literature, as an earlier draft of this document wrongly claimed,
+but a hole in it. Heacock and Mahon's 1958 characterisation reports no value and
+defers to Lund 1949, which is paywalled and unread here. The 2022 values of
+140 000 at 311 nm and 62 000 near 350 nm are component spectra recovered by
+fitting a mixture, the first of them in a sulfite-containing system and assigned
+only "presumably" to adrenolutin by its own authors. So the number that every
+assay built on the 347 nm band depends on, including decades of superoxide
+dismutase measurements, has no traceable modern measurement on pure compound.
+Worse, the 2022 paper shows three products absorbing at 347 nm at once, so the
+band is not a single-species readout at all. *Cost: an afternoon for anyone with
+the compound and a spectrophotometer. The cheapest first step costs nothing and
+is a library request for Lund 1949.*
 
 **2. Point a modern mass spectrometer at the parent compound in plasma.** The
 "adrenochrome was never found in blood" result is from 1958–63, with an assay
@@ -86,102 +89,117 @@ the answer.
 
 ### Q1. What is adrenolutin's actual molar absorptivity, and is the 347 nm assay calibrated correctly?
 
-**What is established.** Adrenochrome rearranges to adrenolutin (3,5,6-trihydroxy-
-1-methylindole) in alkali. The 347 nm band is the basis of a large body of assay
-work. Ivanova and colleagues report ε = 140 000 M⁻¹cm⁻¹ at 311 nm and
-129 000 M⁻¹cm⁻¹ at 373 nm for adrenolutin
-([J Appl Spectrosc 89:905, 2022](https://doi.org/10.1007/s10812-022-01446-x)).
-The same group's 2023 kinetic run gives a measured ΔA₃₄₇ of 0.411 ± 0.020 over
-three minutes at pH 10.65, starting from 2.6 × 10⁻⁴ M adrenaline with
-k_obs = 13.2 M⁻¹s⁻¹ ([Antioxidants 12:1530, 2023](https://doi.org/10.3390/antiox12081530)).
+**This section was rewritten on 29 December 2026 after reading the primary
+source, and the earlier version's headline claim was wrong. The correction is
+set out below rather than quietly removed, because the error is the same kind
+this document is about.**
 
-**Where the record stops.** Those two sets of numbers are not consistent with each
-other. Running the published rate law forward for 180 s consumes 44.9% of the
-adrenaline. If essentially all of it becomes adrenolutin, closing the mass balance
-against the measured absorbance requires ε₃₄₇ ≈ **3 522 M⁻¹cm⁻¹** (range
-3 351–3 693 over the stated error). That is **40× smaller** than the reported 311 nm
-figure. Band ratios cannot plausibly cover a factor of 40: 347 nm lies *between*
-the two reported maxima, 36 nm above one and 26 nm below the other, so it sits in
-the overlap of two bands of ε ≈ 130 000–140 000, not in a trough beyond them. Even
-a deep minimum between two such bands would leave several tens of thousands.
-The alternative is that only ~2.5% of the adrenaline ends as adrenolutin, which
-the group's own chromatography does not support.
+**What is established.** Green and Richter isolated and named adrenochrome in
+1937 ([Biochem J 31:596](https://doi.org/10.1042/bj0310596)). Heacock and Mahon
+gave the standard characterisation of pure adrenolutin in 1958
+([Can J Chem 36:1550](https://doi.org/10.1139/v58-226), open access, read in
+full). They report **no extinction coefficient of their own**: they defer to
+Lund, *Acta Pharmacol Toxicol* 5, 75 and 121 (1949), which is paywalled and was
+not read here. So the classical absorption data for this compound rests on a
+1949 paper that this document has not seen.
 
-Put most carefully, the claim is not that any one number is wrong. It is that
-**three published numbers cannot all be right at once**: the rate constant
-(13.2 M⁻¹s⁻¹), the absorbance change (ΔA₃₄₇ = 0.411 in 180 s), and the molar
-absorptivity (~10⁵ near 347 nm). Any two of them fix the third, and the third
-then contradicts what was published. That is a conflict internal to one group's
-own work, which is what makes it checkable rather than a matter of opinion.
+They also state that "in alkaline solution the molecule existed in the phenoxide
+ion form", which settles a question the colour model had to assume: alkaline
+measurements are of an anion, not the neutral molecule. And they describe
+adrenolutin as a bright yellow solid, whose analytical use is fluorimetric
+(excitation 405 nm, emission 490 nm in acetone, 515 nm in alkali) rather than
+absorptiometric. The trihydroxyindole catecholamine assays are built on its
+fluorescence.
 
-**How much the starting concentration could move this.** The paper's methods give
-"0.2 mL of a 0.1% solution of epinephrine hydrochloride" made up to 4.26 mL. Read
-as 1 g/L of the hydrochloride salt (MW 219.66) that is 2.14 × 10⁻⁴ M; read as 1 g/L
-expressed as free base (MW 183.21) it is 2.56 × 10⁻⁴ M. The wording favours the
-salt. Both were carried through: the derived ε₃₄₇ is 4 283 or 3 572 M⁻¹cm⁻¹, and the
-discrepancy with the reported figure is **33× or 39×**. The ambiguity is worth
-17% and changes nothing that matters.
+**What the 2022 paper actually reports.** Ivanova, Nefedova, Mal'tseva,
+Kalenskii and Zvekov studied adrenaline autoxidation at pH 10.65 by UV-visible
+spectroscopy ([Zh Prikl Spektrosk 89:701, 2022](https://doi.org/10.47612/0514-7506-2022-89-5-701-708),
+the CC-BY Russian original of Springer's
+[J Appl Spectrosc 89:905](https://doi.org/10.1007/s10812-022-01446-x); read in
+full in Russian). Their title and abstract are explicit that the system studied
+is autoxidation **in the presence of sulfite**. By fitting the time-resolved
+spectra they extract component spectra for:
 
-**A sanity check that needs no computer at all.** Turn the reported ε into an
-oscillator strength. For a Gaussian band, f ≈ ε_max × FWHM × 4.6 × 10⁻⁹; at a
-typical organic band width of 4 500 cm⁻¹, ε = 140 000 implies **f ≈ 2.9**, and
-ε = 3 500 implies f ≈ 0.07. An oscillator strength near 3 in one band of a
-bicyclic molecule with ten heavy atoms in its ring system would be remarkable.
-For scale: indole and tryptophan absorb at 280 nm with ε ≈ 5 500; the largest
-ε values in common use belong to far bigger chromophores, chlorophyll *a*'s
-Soret band at ≈ 111 000, cyanine dyes at 150 000–250 000, each with a much more
-extended conjugated system than a trihydroxyindole has. A small indole with an
-ε above chlorophyll's would be an outlier of a kind that does not go unremarked.
-This argument is crude (band widths vary, and two overlapping transitions can
-share intensity), but it is independent of the kinetics, and it points the same
-way.
+| species | λmax | ε (M⁻¹cm⁻¹) | conditions |
+|---|---|---|---|
+| final autoxidation product | 290–300 nm | 8 400 | |
+| intermediate | ~350 nm | 62 000 | without added sulfite |
+| adrenochrome-sulfite adduct | 343 nm | 68 000 | with added sulfite |
+| "presumably adrenolutin" | 311 nm | **140 000** | with added sulfite |
+| the same species | 373 nm | 129 000 | with added sulfite |
 
-**What the original source actually says.** Heacock and Mahon prepared pure
-crystalline adrenolutin and characterised it
-([Can J Chem 36:1550, 1958](https://doi.org/10.1139/v58-226), open access, read
-in full). Four things from it bear directly on this question:
+They estimate the equilibrium constant for adduct formation at 5 000 M⁻¹, which
+they note agrees with literature values for carbonyl compounds.
 
-- They do **not** report their own extinction coefficients. They state that their
-  UV and visible spectra "corresponded well with those previously published",
-  citing **Lund, *Acta Pharmacol. Toxicol.* 5, 75 and 121 (1949)**. So the
-  canonical absorption data for adrenolutin traces back to a 1949 paper. That
-  paper is not in PubMed and is not openly available; it was not read here, and
-  the trail for the classical ε ends there.
-- "**In alkaline solution the molecule existed in the phenoxide ion form.**" This
-  is a primary-source confirmation of the caveat above: the alkaline measurements
-  are of an anion, not of neutral adrenolutin.
-- The compound's analytical value is **fluorimetric**, not absorptiometric:
-  excitation at 405 nm, emission at 490 nm in acetone, and 515 nm in alkali. The
-  whole trihydroxyindole family of catecholamine assays is built on measuring
-  adrenolutin's fluorescence. That is a weak argument but it points the same way
-  as the others: a compound with ε ≈ 140 000 would give ample sensitivity by
-  absorbance alone, and the field did not take that route.
-- Adrenolutin is a **bright yellow** crystalline solid, consistent with the gold
-  in the colour cascade and with the "lemon hue" of the alkaline solution.
+**The correction.** An earlier version of this section set a mass-balance
+estimate of ε₃₄₇ ≈ 3 522 to 4 283 against "a reported 140 000" and called the
+40-fold gap a contradiction in the literature, with the implication that one of
+the published numbers had to be wrong. That comparison does not hold, for three
+reasons, every one of them visible in the paper itself:
 
-**Why it stopped there.** Nobody appears to have cross-checked the two papers
-against each other. Extinction coefficients for unstable compounds are notoriously
-hard: you cannot weigh out a standard of something that decomposes while you weigh
-it, so ε is usually inferred, and inferred values propagate uncorrected for decades.
+1. **The 140 000 is not a measurement of a pure compound.** It is a component
+   spectrum recovered by fitting a kinetic model to a mixture, which is a
+   different kind of quantity from a value measured on isolated material.
+2. **It is not sulfite-free.** It belongs to a species in equilibrium with an
+   adrenochrome-sulfite adduct. Comparing it with a number derived from
+   sulfite-free data is comparing two systems.
+3. **The assignment is explicitly tentative.** The authors write
+   "предположительно, адренолютина", presumably adrenolutin, and say the two
+   bands "may belong either to an individual compound or" to something else. They
+   are not claiming to have measured adrenolutin's extinction coefficient.
 
-**What would settle it.** A single careful measurement with an internal standard.
-Failing that, a TD-DFT oscillator strength for the adrenolutin chromophore would
-say which order of magnitude is right, which is all that is needed here.
+And the deeper problem is with the mass balance itself. The paper shows that
+**three products all contribute to the absorbance at 347 nm**. A mass balance
+that divides total 347 nm absorbance by total adrenaline consumed therefore
+returns an *effective* extinction coefficient for a mixture, not adrenolutin's.
+That is sufficient on its own to explain why the derived figure came out low,
+with nobody's published number being wrong. The 2022 abstract says in as many
+words that the results "explain the contradictions in the results of various
+authors concerning the oxidation and autoxidation of adrenaline in an alkaline
+medium". The contradiction this document thought it had found had already been
+diagnosed, in the paper it had not read.
 
-**Simulation verdict: Consistency check only → Computable.** The inconsistency is
-already demonstrated below with arithmetic, at zero cost. Turning it into a
-positive answer needs TD-DFT (ωB97X-D/def2-TZVP with a continuum solvent, several
-tautomers): a few hundred CPU-hours, perhaps $50–200 of cloud compute. **What it
-would not prove:** a computed oscillator strength within a factor of two is a good
-result for this class of molecule, so TD-DFT can tell 3 500 from 140 000, but it
-cannot replace a measurement if the true answer is, say, 8 000. **One further
-caveat that applies to any calculation here:** adrenolutin is a trihydroxyindole,
-and the measurements in question were made in alkali, where it is very likely at
-least singly deprotonated. A calculation on the neutral molecule is therefore not
-strictly a calculation of the species that was measured. Deprotonating a phenol
-usually shifts a band to the red and raises its intensity somewhat, but not by a
-factor of forty, which is why the order-of-magnitude question survives the
-ambiguity even though a precise ε does not.
+The route by which the error happened is worth recording. The figure of 140 000
+was taken from secondary sources, which carried the number but not the sulfite,
+not the deconvolution and not the word "presumably". Three attempts to reach the
+Springer translation returned 503 and 404, and rather than treat that as
+disqualifying, the number was used anyway with a note that it was unverified.
+A report whose subject is numbers propagating without their conditions
+propagated one.
+
+**What survives, and is stronger than before.** The same paper independently
+confirms this document's third computational result. Its conclusion is that
+because several products absorb at 347 nm, "observing the optical density at
+only that wavelength can give only qualitative, not quantitative information
+about the system", and that therefore the single-wavelength method "does not
+permit quantitative comparison of the antioxidant activity of different
+substances". That was reached here by a different route, from parameter
+identifiability on synthetic curves, and it is the one finding in this document
+that a primary source reached first and agrees with.
+
+**What is still genuinely open.** Adrenolutin's extinction coefficient as an
+isolated compound, which is what an assay would need for calibration, is still
+not established in anything read here. Heacock and Mahon point to Lund 1949;
+Lund 1949 has not been read; the 2022 values are deconvolved, conditional and
+tentatively assigned. The question in this section's title remains unanswered,
+which is why it stays in the document, but it is now a question about a gap in
+the record rather than a conflict within it.
+
+**Simulation verdict: still worth computing, with the target changed.** A TD-DFT
+oscillator strength bounds what a single band of a small indole can do. For a
+Gaussian band of FWHM 4 500 cm⁻¹ the relation is ε_max ≈ 48 301 × f, so
+ε = 62 000 needs f ≈ 1.3 and ε = 140 000 needs f ≈ 2.9. Both are large for one
+transition in a molecule this size, where indole itself sits near ε ≈ 5 500, but
+1.3 is merely high whereas 2.9 would be remarkable. The calculation now tests
+plausibility of the component spectra rather than adjudicating a contradiction,
+which is a smaller claim and an honest one.
+
+**What it would not prove.** TD-DFT band positions for this class carry errors
+of tens of nanometres, and a computed oscillator strength for a single vertical
+transition says nothing about how intensity is distributed among overlapping
+bands in a real mixture, which is the whole difficulty here. It cannot assign
+the 311 nm band to a structure. Only isolated material and a measured spectrum
+can do that, which is what Lund presumably did in 1949.
 
 ---
 
@@ -515,9 +533,14 @@ driven by the published pseudo-first-order rate constant.
 8.7 × 10⁻⁷ M/s: a 1% agreement, confirming the rate law was implemented as the
 authors intended. Adrenaline half-life 209 s; 44.9% consumed in 180 s.
 
-**Result 1: the extinction-coefficient contradiction.** Closing the mass balance
-requires ε₃₄₇(adrenolutin) ≈ **3 522 M⁻¹cm⁻¹** (3 351–3 693), against a reported
-140 000 at 311 nm. **Ratio 39.8×.**
+**Result 1, withdrawn: the "extinction-coefficient contradiction".** Closing the
+mass balance gives an effective ε₃₄₇ ≈ **3 522 M⁻¹cm⁻¹** (3 351–3 693). This was
+originally reported as contradicting a published 140 000 at 311 nm by a factor of
+39.8. **That comparison was wrong and the claim is withdrawn**; see Q1. The
+published figure is a deconvolved component of a sulfite-containing mixture,
+tentatively assigned, and the 347 nm band has three contributors rather than one,
+so dividing its absorbance by total adrenaline yields a mixture average and not
+any compound's ε. The arithmetic stands; what it was said to prove does not.
 
 **Result 2: a bound on adrenochrome's lifetime.** The 2023 paper calls the 480 nm
 band "insignificant" without quantifying it. That word does real work, and the
@@ -715,6 +738,15 @@ hazard of a document like this:
 
 Primary literature cited above, with links:
 
+- Ivanova MA, Nefedova EK, Mal'tseva EM, Kalenskii AV, Zvekov AA. [Study of adrenalin autooxidation with UV-Vis spectroscopy methods](https://doi.org/10.47612/0514-7506-2022-89-5-701-708). *Zh Prikl Spektrosk* 89:701 (2022); CC-BY Russian original of *J Appl Spectrosc* 89:905. **Read in full.** The source of the 140 000 figure, and of its conditions: sulfite present, spectra deconvolved, assignment tentative, three products absorbing at 347 nm.
+- Green DE, Richter D. [Adrenaline and adrenochrome](https://doi.org/10.1042/bj0310596). *Biochem J* 31:596 (1937). The isolation and naming.
+- LaBrosse EH, Axelrod J, Kopin IJ, Kety SS. [Metabolism of 7-³H-epinephrine-d-bitartrate in normal young men](https://doi.org/10.1172/JCI104251). *J Clin Invest* 40:253 (1961). Read for its methods: confirms the NIMH group recovered catecholamines on alumina columns. It is not itself a search for adrenochrome, and does not mention the compound.
+- Heacock RA, Mattok GL. [The chemistry of the aminochromes, Part V](https://doi.org/10.1139/v63-018). *Can J Chem* 41:139 (1963).
+- Heacock RA, Nerenberg C, Payza AN. [The chemistry of the "aminochromes", Part I: the preparation and paper chromatography of pure adrenochrome](https://doi.org/10.1139/v58-124). *Can J Chem* 36:853 (1958).
+- Borg DC. [Transient free radical forms of hormones: EPR spectra from catecholamines and adrenochrome](https://doi.org/10.1073/pnas.53.3.633). *PNAS* 53:633 (1965). Bears on Q5.
+- Kalyanaraman B, et al. [Semiquinone anion radicals of catechol(amine)s, catechol estrogens, and their metal ion complexes](https://doi.org/10.1289/ehp.8564185). *Environ Health Perspect* 64:185 (1985).
+- Ito S, et al. [Chemical reactivities of ortho-quinones produced in living organisms](https://doi.org/10.3390/ijms21176080). *Int J Mol Sci* 21:6080 (2020).
+- Sugumaran M, et al. [Reactivities of quinone methides versus o-quinones in catecholamine metabolism](https://doi.org/10.3390/ijms17091576). *Int J Mol Sci* 17:1576 (2016).
 - Valk AdeT Jr, Price HL. [The chemical estimation of epinephrine and norepinephrine in human and canine plasma. I. A critique of the ethylenediamine condensation method](https://doi.org/10.1172/JCI103337). *J Clin Invest* 35:837 (1956). Open access; read in full. Documents the alumina/catechol preparation step and the sensitivity of both assays of the period.
 - Heacock RA, Mahon ME. [The chemistry of the "aminochromes", Part II: the preparation, paper chromatography, and spectroscopic properties of pure adrenolutin; the infrared spectrum of adrenochrome](https://doi.org/10.1139/v58-226). *Can J Chem* 36:1550 (1958). Open access; read in full. The source of the phenoxide-in-alkali statement and the fluorescence maxima.
 - Lund A. *Acta Pharmacol Toxicol* 5, 75 and 121 (1949). The original UV/visible spectra of adrenolutin, to which Heacock and Mahon defer. **Not accessible and not read**; listed because the classical extinction coefficients trace to it and anyone settling Q1 will need it.
