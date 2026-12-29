@@ -574,6 +574,42 @@ Baez, Segura-Aguilar and colleagues showed GST M2-2 conjugates aminochrome,
 dopachrome and noradrenochrome efficiently, while **adrenochrome is a poor M2-2
 substrate** and is handled better by GST M1-1; M2-2 is expressed in human substantia
 nigra ([Biochem J 324:25, 1997](https://doi.org/10.1042/bj3240025)).
+
+**Their Table 1 quantifies that, and the gap is large enough to matter.** Specific
+activity, in nmol/min per mg of protein, at 300 µM quinone and 1 mM glutathione:
+
+| GST isoform | aminochrome | dopachrome | noradrenochrome | **adrenochrome** |
+|---|---|---|---|---|
+| **M2-2** | **148,000** | 64,000 | 75,000 | **630** |
+| M1-1 | 763 | 1,200 | 470 | **975** |
+| P1-1 | 81 | 36 | 17 | 21 |
+| A1-1 | 37 | 18 | 45 | 4 |
+| T1-1 | 0 | 0 | 0 | 0 |
+
+GST M2-2 is **235 times less active on adrenochrome than on aminochrome**, and the
+paper says so in words: M2-2 was the most efficient enzyme for every quinone
+tested "except for adrenochrome", where M1-1 took over. Note also that the best
+enzyme anyone has for adrenochrome, M1-1 at 975, is itself **about 150 times
+weaker** than the best enzyme for aminochrome.
+
+The uncatalysed reaction runs the same way. With 1 mM glutathione the initial rate
+was **8.6 µM/min for aminochrome but only 0.7 for adrenochrome**, a factor of 12.
+For aminochrome the enzyme accelerates the reaction by 4 to 6 million fold
+(kcat/Km 21 × 10⁵ M⁻¹s⁻¹ at pH 6.5 against an uncatalysed 0.47 M⁻¹s⁻¹).
+
+**So the answer to this question's second half is no.** Adrenochrome is both
+slower to react with glutathione on its own and far worse as a substrate for the
+enzyme the protective story is built on. The aminochrome rescue mechanism does not
+transfer, and saying it does is the mistake this question exists to catch.
+
+**And the enzyme that does handle adrenochrome is missing in about half of
+people.** GSTM1 is deleted homozygously, the null genotype, in **roughly 50% of
+Caucasians**
+([Norppa 2001, Int J Hyg Environ Health 204:31](https://doi.org/10.1078/1438-4639-00069)).
+If M1-1 is the best route for adrenochrome and half the population has no M1-1 at
+all, that is a real and testable asymmetry. It is also, to be careful, exactly the
+kind of chain that looks more impressive than it is: three true facts in a row are
+not a mechanism, and nobody has measured adrenochrome flux in a GSTM1-null cell.
 Segura-Aguilar's group has since described the aminochrome paradox and an
 astrocyte exosomal GST M2-2 rescue mechanism
 ([Antioxidants 11:296, 2022](https://doi.org/10.3390/antiox11020296);
@@ -586,7 +622,9 @@ disorganized-type schizophrenia
 coincidence of pathways that is a long way from being a mechanism.
 
 **Where the record stops.** The adrenochrome/GST M1-1 observation is a single
-finding that has not been followed up with structural or kinetic detail.
+finding from 1997 that has not been followed up with structural or kinetic detail
+in the thirty years since, even as the aminochrome side became a substantial
+field.
 
 **Why it stopped there.** Funding and focus: dopamine and Parkinson's carried the field.
 
@@ -777,17 +815,32 @@ degeneration model" on exactly that. The same chemistry that made adrenochrome
 almost impossible to study in the 1950s also confines whatever it does to the cell
 that made it.
 
-**And the body has two specific defences against it.** **DT-diaphorase**
-(NQO1) reduces aminochrome by two electrons straight to the stable leuco form,
-skipping the one-electron radical, and is expressed in the very neurons at risk.
-**Glutathione transferase M2-2** conjugates it, and is supplied to neurons by
-astrocytes via exosomes
-([Segura-Aguilar et al. 2022](https://doi.org/10.3390/antiox11020296)). Baez and
-colleagues established the glutathione-transferase route for catecholamine
-o-quinones directly
-([Biochem J 324:25, 1997](https://doi.org/10.1042/bj3240025)). This is why, as
-Segura-Aguilar puts it, healthy people reach old age with these neurons intact
-despite making aminochrome inside them every day.
+**The body has two specific defences, but only one of them clearly applies here,
+and that is a correction to an earlier version of this section.**
+**DT-diaphorase** (NQO1) reduces aminochrome by two electrons straight to the
+stable leuco form, skipping the one-electron radical, and is expressed in the very
+neurons at risk. **Glutathione transferase M2-2** conjugates it and is supplied to
+neurons by astrocytes inside exosomes
+([Segura-Aguilar et al. 2022](https://doi.org/10.3390/antiox11020296)). Together
+these are why, as Segura-Aguilar puts it, healthy people reach old age with these
+neurons intact despite making aminochrome inside them every day.
+
+**But GST M2-2 barely touches adrenochrome.** Baez's own Table 1 puts its specific
+activity at **630 against 148,000 for aminochrome, a factor of 235**, and the paper
+states that M2-2 was the best enzyme for every quinone tested except adrenochrome
+([Biochem J 324:25, 1997](https://doi.org/10.1042/bj3240025)). The numbers are
+under Q6. An earlier version of this section cited the astrocyte rescue mechanism
+as a defence against adrenochrome without checking whether it applies to
+adrenochrome. It largely does not. The enzyme that does handle it best, GST M1-1,
+is three orders of magnitude weaker than M2-2 is on aminochrome, and is deleted
+entirely in about half of Caucasians.
+
+This does not reverse the conclusion of this section, because the conclusion rests
+on the concentration gap above and not on the enzymes. But it does mean the
+reassurance is narrower than it first looked: **the protective story is
+well-established for aminochrome and substantially untested for adrenochrome**,
+and anyone repeating it about adrenochrome, this document included until now, is
+borrowing a result from a different molecule.
 
 **Where the record stops, and what is genuinely open.**
 
@@ -831,13 +884,38 @@ from measurements, not from simulation, and it is the load-bearing number here.
 comparative-biology claim against the primary literature. It is not about
 obtaining anything from any organism.*
 
-A claim in circulation, and one this project had not checked, is that the idea of
-taking adrenochrome from people makes no sense because animals such as frogs
-have more of the material to begin with. **The conclusion is sound. One of the
-supporting details is wrong, and the strongest argument for it is not a biological
-argument at all.**
+The claim, as it was actually made, is that the historical sources were **frog and
+ox glands**, so the idea of taking the material from people makes no sense.
+**The conclusion is sound and the ox half is exactly right. The frog half is right
+about the animal but wrong about the role, and the strongest argument is not a
+biological argument at all.**
 
-**Frog skin does not support the claim as stated.** Sjöberg applied the
+**Ox glands were the real thing.** Jokichi Takamine crystallised adrenaline from
+the adrenal glands of **beef cattle** in 1900, patented it in 1901, and produced it
+commercially with Parke, Davis and Company under the name Adrenalin. A single
+preparation took at least a kilogram of glands. Slaughterhouse bovine adrenals were
+the world's supply of adrenaline, and the adrenal medulla is where the compound is
+most concentrated in any animal. That is the correct answer to "where did it come
+from", and it is an ox.
+
+**Frogs are in this history too, but as the test, not the source.** Frog
+preparations were standard assay tissue in early catecholamine pharmacology: the
+frog pupil, the perfused frog arteriole, later the isolated frog heart, which
+survives for hours in oxygenated Krebs solution. They were used to measure how much
+adrenaline activity a preparation had. They were not a supply of it, and the
+contemporary literature found them unreliable even for measuring: an Edinburgh
+study of methods for standardising suprarenal preparations judged the frog pupil
+response uncertain and the perfused frog arteriole "tedious and uncertain", and a
+1972 study of isolated perfused frog hearts found the minimum effective adrenaline
+concentration varying between individual hearts across **six orders of magnitude**,
+from 10⁻¹¹ to 10⁻⁵ g/mL. So frog tissue in this story is something adrenaline was
+measured *on*, not something it was taken *from*.
+
+That distinction is worth keeping because it runs the same way as the skin
+chemistry below: adrenaline's relationship to frog tissue is as a **stimulus**, not
+as cargo.
+
+**Frog skin is not a store of it either.** Sjöberg applied the
 Falck-Hillarp fluorescence technique to frog skin and found the bright
 fluorescence in the granular gland came from the secretory granules filling the
 lumen, in the spectral range of **5-hydroxytryptamine**, with brightness
@@ -858,7 +936,8 @@ alpha-adrenoceptors on the myoepithelial cells that squeeze them
 ([Holmes et al. 1977](https://doi.org/10.1016/0309-1651%2877%2990051-0)). That is
 almost the opposite of being a reservoir.
 
-**Toads are a different animal, and for them the claim holds.** Regueira and
+**Toads are a different animal, and for them the catecholamine claim holds.**
+Regueira and
 colleagues, working histologically on the bufonid *Rhinella arenarum*, found that
 the granular glands of the large warts and the central parotoid region "**contain
 catecholamines**, lipids, and glycoconjugates", while the dorsal glands between
@@ -894,10 +973,9 @@ feedstock. It was the first artificial production of a hormone (Stolz F, "Ueber 
 Alkylaminoacetobrenzcatechin", *Ber. dtsch. chem. Ges.* **37**:4149-4154, 1904;
 cited without a link because no DOI for it could be verified against Crossref,
 and this document does not print URLs it has not checked).
-Before that the commercial source was slaughterhouse adrenal glands from cattle
-and sheep, which is where the compound is most concentrated in any animal. And
-adrenochrome is a single oxidation step from adrenaline, which is the whole point
-of Green and Richter's 1937 paper.
+Before that the commercial source was the bovine adrenal gland described above.
+And adrenochrome is a single oxidation step from adrenaline, which is the whole
+point of Green and Richter's 1937 paper.
 
 So the premise fails for a reason that has nothing to do with comparative biology:
 **for 120 years there has been no reason for any biological source at all.** The
@@ -905,8 +983,82 @@ material is a bulk-chemical problem, and has been since before the First World
 War. Arguing about which animal has more of it concedes a premise that the 1904
 literature already closed.
 
-**What this does not establish.** The 1977 frog-skin result is one study with the
-methods of its day, on the frogs it examined, and a null result for catecholamines
+### Does it matter that the source was an animal rather than a human?
+
+This is the sharper version of the question and it deserves a direct answer.
+**The instinct behind it is correct, and it is one of the hardest-learned lessons
+in twentieth-century medicine. It just does not apply to this particular
+molecule, and the reason is specific rather than reassuring-sounding.**
+
+**Where the instinct is exactly right: hormones that are proteins.** Taking a
+hormone out of glands and putting it into people has caused catastrophe, and the
+clearest case is growth hormone. From 1963 to 1985 roughly **10,000 children**
+were treated with growth hormone extracted from cadaver pituitary glands. The
+pooled product transmitted **Creutzfeldt-Jakob disease**, a fatal
+neurodegenerative prion disease, and the programme was stopped in 1985
+([Rappaport 1987, Neurology 37:1520](https://doi.org/10.1212/wnl.37.9.1520)).
+Animal-sourced insulin raised the other version of the problem: because an
+insulin molecule is a chain of amino acids whose sequence differs between
+species, bovine and porcine insulin differ from human insulin at a few positions,
+and the immune system can recognise that difference and react to it. So "material
+from glands, from another species or another person, can hurt you" is not
+paranoia. It is documented history with a body count.
+
+**Why it does not carry over to adrenaline or adrenochrome: these are small
+molecules, not proteins.** Adrenaline is a single compound, C9H13NO3, 183 daltons,
+with one chiral centre. There is no bovine adrenaline the way there is bovine
+insulin, because there is no sequence to differ. An ox, a frog and a human that
+make adrenaline all make **the identical molecule**, atom for atom. Adrenochrome
+is likewise one compound, C9H9NO3. A protein hormone is a long chain that each
+species spells slightly differently; a small molecule is a single arrangement of
+twenty-six atoms that is either that arrangement or something else. This is why
+adrenaline could be replaced by a synthetic in 1904 while insulin had to wait for
+recombinant DNA in the 1980s.
+
+**But the history did have a real purity problem, and it runs the opposite way to
+the intuition.** Two things, both documented:
+
+1. **The contaminants, not the hormone.** The trouble with crude gland extracts
+   was everything else in them. That is precisely why Takamine's achievement was
+   **crystallising** adrenaline rather than merely extracting it, and why the
+   synthetic route mattered: it starts from a defined feedstock with no animal
+   material in it at all.
+2. **The mirror-image problem, which inverts the question.** Adrenaline from a
+   gland is a single mirror image, the levorotatory form. Stolz's 1904 synthetic
+   was a **racemate**, an even mix of both mirror images, and the other one is far
+   weaker. Arthur Cushny's work on exactly this is cited as the **first clear
+   demonstration that optical isomers differ in pharmacological action**, a
+   landmark in its own right. So in the historical record the **animal-derived
+   material was the pure, fully active substance and the synthetic was the
+   adulterated one**, which is the reverse of what the worry predicts. The size of
+   the difference is not settled by the sources consulted here: Cushny is reported
+   as finding the natural form about twice as potent as the racemate, while an
+   early physiological chemistry textbook puts the active isomer at "at least 15
+   times" the other. Those disagree, and this document does not resolve them.
+
+**The species difference that is real.** What does vary between animals is not
+what adrenaline *is* but **how much of it there is relative to noradrenaline**, and
+that varies even within one animal across a year, as the newt data above shows:
+nearly equal in March, almost pure noradrenaline by July. That is a genuine,
+measurable, interesting species and season difference. It is a difference in the
+mixture, not in the molecules, and it would change what you got out of a gland
+rather than making what you got out of it chemically foreign.
+
+**So the honest answer has two halves.** The worry is sound reasoning and in the
+case of pituitary growth hormone it was tragically correct. Applied to adrenaline
+and adrenochrome it does not hold, because a small molecule has no species
+identity to carry. The things that genuinely went wrong with gland-derived
+adrenaline were contamination and the wrong mirror image, and both of those were
+solved by chemistry over a century ago.
+
+---
+
+**What this does not establish.** The frog-as-assay-tissue account above is
+assembled from secondary summaries of the early standardisation literature and one
+1972 frog-heart paper; the primary Edinburgh paper has not been read in full for
+this document, and the claim that frog preparations were never used as a *source*
+is an argument from how the literature uses them, not a documented negative. The
+1977 frog-skin result is one study with the methods of its day, on the frogs it examined, and a null result for catecholamines
 by fluorimetry is weaker than a modern mass-spectrometric null would be. If
 anything turns on frog skin specifically, it deserves a modern assay. The toad
 parotoid result is histochemical, which shows presence rather than quantity: no

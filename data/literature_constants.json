@@ -170,5 +170,36 @@
     "mean_recovery_adrenaline_percent": 93,
     "mean_recovery_noradrenaline_percent": 104,
     "_why_this_matters": "This is a primary methods-section detection limit for the era's best plasma catecholamine assay, and it is 100x more sensitive than the '20 millionths of a gram per litre' this project had been using from a 1963 C&EN remark. It replaces that figure."
+  },
+  "adrenochrome_epsilon_480_disagreement": {
+    "_what": "Two published extinction coefficients for adrenochrome near 480 nm that this project should not silently average.",
+    "misra_fridovich_1972_M_per_cm": 4020,
+    "baez_1997_M_per_cm": 4470,
+    "_baez_source": "Baez S, Segura-Aguilar J et al, Biochem J 324:25 (1997), Experimental section, citing refs 7 and 12-14. doi:10.1042/bj3240025",
+    "_spread_percent": 11.2,
+    "_note": "An 11 percent disagreement. Small next to the other gaps in this document, but it propagates directly into every concentration derived from a 480 nm absorbance, so it is recorded rather than resolved. The kinetic model uses the Misra and Fridovich value."
+  },
+  "gst_specific_activity_baez_1997": {
+    "_source": "Baez S et al, Biochem J 324:25 (1997), Table 1. doi:10.1042/bj3240025",
+    "_units": "nmol/min per mg protein, 300 uM quinone, 1 mM GSH, pH 6.5, 30 C",
+    "M2_2": {
+      "aminochrome": 148000,
+      "dopachrome": 64000,
+      "noradrenochrome": 75000,
+      "adrenochrome": 630
+    },
+    "M1_1": {
+      "aminochrome": 763,
+      "dopachrome": 1200,
+      "noradrenochrome": 470,
+      "adrenochrome": 975
+    },
+    "nonenzymic_uM_per_min": {
+      "aminochrome": 8.6,
+      "dopachrome": 0.9,
+      "adrenochrome": 0.7,
+      "noradrenochrome": 2.9
+    },
+    "_why_this_matters": "GST M2-2 is 235x less active on adrenochrome than on aminochrome, so the astrocyte exosomal GST M2-2 rescue mechanism established for aminochrome does not transfer to adrenochrome. See Q6 and the correction in Q10."
   }
 }
