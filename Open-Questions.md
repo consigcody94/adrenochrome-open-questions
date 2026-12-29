@@ -514,8 +514,29 @@ not a substitute for a measurement.
 
 **What is established.** The mechanism is an ECC′ sequence, electron transfer,
 then two chemical steps, established electrochemically by Hawley and Adams in 1967.
-The semiquinone radical intermediate is real and has been observed. The rate depends
-on the phenolate fraction, hence steeply on pH. Metal ions catalyse it.
+The rate depends on the phenolate fraction, hence steeply on pH. Metal ions catalyse it.
+
+**The semiquinone is not an inference; it has been seen, and its lifetime measured.**
+Two primary sources, both read in full for this document:
+
+- **Borg 1965** ([PNAS 53:633](https://doi.org/10.1073/pnas.53.3.633)) recorded EPR
+  spectra from adrenochrome itself, in acid and in alkali, at **g = 2.003**, and
+  found radicals formed by **both univalent oxidation and univalent reduction**,
+  "occasionally involving multiple free radical species in sequence". He also notes
+  that "semiquinones are notoriously **less stable at neutrality** than in acid or
+  alkali", which is independent of Q4 but points the same way: a radical-mediated
+  route should run fastest near physiological pH, exactly where Green and Richter
+  watched the colour go.
+- **Kalyanaraman, Felix and Sealy 1985**
+  ([Environ Health Perspect 64:185](https://doi.org/10.1289/ehp.8564185)) give the
+  number a spin-dynamics calculation would have to reproduce. "Except at high pH,
+  o-semiquinone radicals are transient, decaying rapidly via **disproportionation**
+  to give the catechol and o-quinone", and **for dopa the measured radical half-life
+  was 2 ms**. Complexed to Zn(II) or Mg(II) the decay stays second order but "the
+  radical lifetime is now **several seconds**", a three-order-of-magnitude extension
+  by metal binding alone. They also confirm that adrenochrome "forms both
+  one-electron reduced and one-electron oxidized radicals", and that ascorbate
+  reduces it to leucoadrenochrome **via a free radical mechanism**.
 Kazin and colleagues reported a **magnetic field effect** on adrenaline oxidation,
 interpreted with radical-pair theory
 ([Magnetochemistry 8:70, 2022](https://doi.org/10.3390/magnetochemistry8070070)).
@@ -534,7 +555,10 @@ time-resolved multi-wavelength data across a pH and oxygen matrix.
 attractive.** A magnetic field effect is a strong constraint: it says a radical pair
 with a specific lifetime and hyperfine structure is on the path. Spin-dynamics
 simulation of the radical pair against the measured field dependence is a
-well-posed problem that would pin down the intermediate's lifetime. This is the
+well-posed problem that would pin down the intermediate's lifetime, and thanks to
+Kalyanaraman there is now a **measured target to hit**: a few milliseconds free, a
+few seconds metal-complexed. A simulation that lands in that window for the right
+reasons, and reproduces the field dependence, would be saying something. This is the
 most *novel* computational opportunity in this document. It is real physics, the
 data exist, and nobody has modelled them. *Cost: modest; spin-dynamics codes are
 cheap compared with quantum chemistry.* **What it would not prove:** anything about
