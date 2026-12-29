@@ -209,10 +209,10 @@ can do that, which is what Lund presumably did in 1949.
 **What is established.** Giulivi and Cadenas showed ferrylmyoglobin oxidises
 adrenaline through the o-semiquinone to adrenochrome and adrenolutin, and stated
 plainly that autoxidation at physiological pH is *extremely slow or nonexistent*
-([Free Radic Biol Med 25:175, 1998](https://doi.org/10.1016/s0891-5849(98)00027-6)).
+([Free Radic Biol Med 25:175, 1998](https://doi.org/10.1016/s0891-5849%2898%2900027-6)).
 Matthews, Henderson and Campbell found the adrenochrome pathway accounts for over
 80% of adrenaline catabolism by stimulated neutrophils, detected at 480 nm within
-five minutes ([J Mol Cell Cardiol 17:339, 1985](https://doi.org/10.1016/s0022-2828(85)80133-4)).
+five minutes ([J Mol Cell Cardiol 17:339, 1985](https://doi.org/10.1016/s0022-2828%2885%2980133-4)).
 Macarthur and colleagues measured adrenochromes in rat plasma in septic shock,
 inversely related to catecholamine levels, and reversed the hypotension with a
 superoxide dismutase mimetic ([PNAS 97:9753, 2000](https://doi.org/10.1073/pnas.97.17.9753)).
@@ -344,7 +344,7 @@ orange at 3, red at 5, and dark brown by 20 hours
 ([Antioxidants 12:1530, 2023](https://doi.org/10.3390/antiox12081530)). At pH 10.65
 the same paper reports a "lemon" hue and an *insignificant* 480 nm band that vanishes
 on acidification. Adrenochrome's visible band is at ~480 nm with ε ≈ 4 020 M⁻¹cm⁻¹
-([Misra & Fridovich, 1972](https://doi.org/10.1016/S0021-9258(19)45228-9)); adrenolutin's
+([Misra & Fridovich, 1972](https://doi.org/10.1016/S0021-9258%2819%2945228-9)); adrenolutin's
 is in the UV. The dark end is generally taken to be a melanin-like polymer, by
 analogy with the well-characterised dopamine → aminochrome → neuromelanin route.
 
@@ -579,7 +579,7 @@ astrocyte exosomal GST M2-2 rescue mechanism
 ([Antioxidants 11:296, 2022](https://doi.org/10.3390/antiox11020296);
 [Neural Regen Res 17:1861, 2022](https://doi.org/10.4103/1673-5374.335690)).
 Bindoli, Rigobello and Galzigna documented aminochrome redox cycling and thiol
-depletion ([Toxicol Lett 48:3, 1989](https://doi.org/10.1016/0378-4274(89)90180-x)).
+depletion ([Toxicol Lett 48:3, 1989](https://doi.org/10.1016/0378-4274%2889%2990180-x)).
 Separately, Harada and colleagues reported a GSTM1 null allele association with
 disorganized-type schizophrenia
 ([BBRC 281:267, 2001](https://doi.org/10.1006/bbrc.2001.4347)): an interesting
@@ -736,7 +736,7 @@ concluded that catecholamine cardiotoxicity "is mediated through the formation o
 adrenochrome". They used **25 to 50 mg/L, which is 140 to 279 µM**.
 
 Two other groups then tested it properly against a dose-response.
-[Wheatley, Thandroyen and Opie 1985](https://doi.org/10.1016/s0022-2828(85)80134-6)
+[Wheatley, Thandroyen and Opie 1985](https://doi.org/10.1016/s0022-2828%2885%2980134-6)
 found adrenochrome from 1 µM to 100 µM produced **no** enzyme leakage over 45
 minutes; only at 100 µM for 120 minutes did any appear, and then "only a third of
 that induced by epinephrine 10⁻⁶ M over 45 min". Their verdict: epinephrine's
@@ -824,6 +824,96 @@ from measurements, not from simulation, and it is the load-bearing number here.
 
 ---
 
+
+## Checking a claim about amphibians
+
+*Sources in this section were retrieved from PubMed. This section checks a
+comparative-biology claim against the primary literature. It is not about
+obtaining anything from any organism.*
+
+A claim in circulation, and one this project had not checked, is that the idea of
+taking adrenochrome from people makes no sense because animals such as frogs
+have more of the material to begin with. **The conclusion is sound. One of the
+supporting details is wrong, and the strongest argument for it is not a biological
+argument at all.**
+
+**Frog skin does not support the claim as stated.** Sjöberg applied the
+Falck-Hillarp fluorescence technique to frog skin and found the bright
+fluorescence in the granular gland came from the secretory granules filling the
+lumen, in the spectral range of **5-hydroxytryptamine**, with brightness
+indicating "a very high content of this amine". Then the sentence that settles it:
+
+> "Fluorimetric analysis showed that **no catecholamines were present in the
+> secretion**."
+
+([Acta Physiol Scand 100:452, 1977](https://doi.org/10.1111/j.1748-1716.1977.tb05970.x))
+
+Bennett and colleagues reached the same place in *Xenopus laevis*, finding high
+levels of **5-HT and thyrotrophin releasing hormone** specifically in the dermal
+granular glands
+([Comp Biochem Physiol C 72:257, 1982](https://doi.org/10.1016/0306-4492%2882%2990092-2)).
+Frog skin glands are a serotonin store. Adrenaline's role there is as the
+**trigger**: it is the signal that makes the glands discharge, through
+alpha-adrenoceptors on the myoepithelial cells that squeeze them
+([Holmes et al. 1977](https://doi.org/10.1016/0309-1651%2877%2990051-0)). That is
+almost the opposite of being a reservoir.
+
+**Toads are a different animal, and for them the claim holds.** Regueira and
+colleagues, working histologically on the bufonid *Rhinella arenarum*, found that
+the granular glands of the large warts and the central parotoid region "**contain
+catecholamines**, lipids, and glycoconjugates", while the dorsal glands between
+the warts contain protein instead
+([Anat Rec 299:141, 2016](https://doi.org/10.1002/ar.23284)). So the catecholamine
+claim is specifically a **toad parotoid** claim, not a general frog-skin claim.
+Those are different families, and the 1977 study found the opposite in the frogs
+it examined.
+
+**The genuine comparative fact is in the adrenal gland, and it turns out to be
+seasonal.** Capaldo and colleagues counted chromaffin granules in the interrenal
+gland of the newt *Triturus carnifex* and found the balance shifts through the
+year:
+
+| | noradrenaline granules/µm² | adrenaline granules/µm² |
+|---|---|---|
+| March | 3.88 | 3.36 (nearly equal) |
+| July | 7.42 | **0.32** (almost none) |
+
+([J Morphol 259:33, 2004](https://doi.org/10.1002/jmor.10157))
+
+In July this animal's chromaffin cells are almost pure noradrenaline. So
+"amphibians have more adrenaline" is not even a stable statement about amphibians.
+It depends on the month. Across vertebrates generally, adrenal chromaffin cells
+are present in mammals, birds, reptiles, amphibians and bony fish alike, with
+amphibians in the same range as birds and reptiles
+([Wolfensberger et al. 1995](https://doi.org/10.1007/BF00307798)).
+
+**The strongest argument is industrial chemistry, and it is not close.**
+Adrenaline has been made by **total chemical synthesis since 1904**, when
+Friedrich Stolz at Hoechst produced it from an ordinary coal-tar-derived aromatic
+feedstock. It was the first artificial production of a hormone (Stolz F, "Ueber Adrenalin und
+Alkylaminoacetobrenzcatechin", *Ber. dtsch. chem. Ges.* **37**:4149-4154, 1904;
+cited without a link because no DOI for it could be verified against Crossref,
+and this document does not print URLs it has not checked).
+Before that the commercial source was slaughterhouse adrenal glands from cattle
+and sheep, which is where the compound is most concentrated in any animal. And
+adrenochrome is a single oxidation step from adrenaline, which is the whole point
+of Green and Richter's 1937 paper.
+
+So the premise fails for a reason that has nothing to do with comparative biology:
+**for 120 years there has been no reason for any biological source at all.** The
+material is a bulk-chemical problem, and has been since before the First World
+War. Arguing about which animal has more of it concedes a premise that the 1904
+literature already closed.
+
+**What this does not establish.** The 1977 frog-skin result is one study with the
+methods of its day, on the frogs it examined, and a null result for catecholamines
+by fluorimetry is weaker than a modern mass-spectrometric null would be. If
+anything turns on frog skin specifically, it deserves a modern assay. The toad
+parotoid result is histochemical, which shows presence rather than quantity: no
+one in this literature reports µg/g figures for parotoid catecholamines that could
+be set against the adrenal.
+
+---
 
 ## The computation that was run
 
@@ -1088,13 +1178,13 @@ Primary literature cited above, with links:
 
   Open Access Button lists Part III explicitly as **Closed**, so there is no open copy to find; parts I and II return no open copy either. The route is a library or interlibrary request to Wiley.
 - Macarthur H, Westfall TC, Riley DP, Misko TP, Salvemini D. [Inactivation of catecholamines by superoxide gives new insights on the pathogenesis of septic shock](https://doi.org/10.1073/pnas.97.17.9753). *PNAS* 97:9753 (2000).
-- Giulivi C, Cadenas E. [Oxidation of adrenaline by ferrylmyoglobin](https://doi.org/10.1016/s0891-5849(98)00027-6). *Free Radic Biol Med* 25:175 (1998).
-- Matthews SB, Henderson AH, Campbell AK. [The adrenochrome pathway: the major route for adrenalin catabolism by polymorphonuclear leucocytes](https://doi.org/10.1016/s0022-2828(85)80133-4). *J Mol Cell Cardiol* 17:339 (1985).
+- Giulivi C, Cadenas E. [Oxidation of adrenaline by ferrylmyoglobin](https://doi.org/10.1016/s0891-5849%2898%2900027-6). *Free Radic Biol Med* 25:175 (1998).
+- Matthews SB, Henderson AH, Campbell AK. [The adrenochrome pathway: the major route for adrenalin catabolism by polymorphonuclear leucocytes](https://doi.org/10.1016/s0022-2828%2885%2980133-4). *J Mol Cell Cardiol* 17:339 (1985).
 - Baez S, Segura-Aguilar J, Widersten M, Johansson AS, Mannervik B. [Glutathione transferases catalyse the detoxication of oxidized metabolites (o-quinones) of catecholamines](https://doi.org/10.1042/bj3240025). *Biochem J* 324:25 (1997).
 - Solano F, Hearing VJ, García-Borrón JC. [Neurotoxicity due to o-quinones: neuromelanin formation and possible mechanisms for o-quinone detoxification](https://doi.org/10.1007/BF03033287). *Neurotox Res* 1:153 (2000).
 - Segura-Aguilar J, et al. [Aminochrome as a preclinical model for Parkinson's disease](https://doi.org/10.3390/antiox11020296). *Antioxidants* 11:296 (2022).
 - Segura-Aguilar J, et al. [Astrocytes protect dopaminergic neurons against aminochrome neurotoxicity](https://doi.org/10.4103/1673-5374.335690). *Neural Regen Res* 17:1861 (2022).
-- Bindoli A, Rigobello MP, Galzigna L. [Toxicity of aminochromes](https://doi.org/10.1016/0378-4274(89)90180-x). *Toxicol Lett* 48:3 (1989).
+- Bindoli A, Rigobello MP, Galzigna L. [Toxicity of aminochromes](https://doi.org/10.1016/0378-4274%2889%2990180-x). *Toxicol Lett* 48:3 (1989).
 - Harada S, Tachikawa H, Kawanishi Y. [Glutathione S-transferase M1 gene deletion may be associated with susceptibility to certain forms of schizophrenia](https://doi.org/10.1006/bbrc.2001.4347). *BBRC* 281:267 (2001).
 - Dhalla KS, Ganguly PK, Rupp H, Beamish RE, Dhalla NS. [Measurement of adrenolutin as an oxidation product of catecholamines in plasma](https://doi.org/10.1007/BF00421086). *Mol Cell Biochem* 87:85 (1989).
 - Hu C, et al. [Determination of carbazochrome sodium sulfonate in human plasma by LC-ESI-MS/MS](https://doi.org/10.1016/j.jchromb.2014.01.014). *J Chromatogr B* 951-952:1 (2014).
@@ -1103,7 +1193,7 @@ Primary literature cited above, with links:
 - Ivanova et al. [Spectral characteristics of adrenaline oxidation products](https://doi.org/10.1007/s10812-022-01446-x). *J Appl Spectrosc* 89:905 (2022).
 - Guzov et al. [Calculated electronic spectra of adrenaline and its oxidation products](https://doi.org/10.1007/s10812-019-00766-9). *J Appl Spectrosc* 85:1107 (2019).
 - Kazin, Guzov, Moshareva, Pliss. [Magnetic field effect in adrenaline oxidation](https://doi.org/10.3390/magnetochemistry8070070). *Magnetochemistry* 8:70 (2022).
-- Misra HP, Fridovich I. [The role of superoxide anion in the autoxidation of epinephrine and a simple assay for superoxide dismutase](https://doi.org/10.1016/S0021-9258(19)45228-9). *J Biol Chem* 247:3170 (1972).
+- Misra HP, Fridovich I. [The role of superoxide anion in the autoxidation of epinephrine and a simple assay for superoxide dismutase](https://doi.org/10.1016/S0021-9258%2819%2945228-9). *J Biol Chem* 247:3170 (1972).
 - Wyman C, Sloan PP, Shirley P. [Simple analytic approximations to the CIE XYZ color matching functions](https://jcgt.org/published/0002/02/01/). *JCGT* 2(2):1 (2013)., used for the colour rendering, not for the chemistry.
 
 ---

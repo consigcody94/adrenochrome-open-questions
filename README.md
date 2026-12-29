@@ -468,10 +468,10 @@ work this leans on most heavily:
 
 - **Mal'tseva / Ivanova et al.** (2023): the quantitative backbone. [10.3390/antiox12081530](https://doi.org/10.3390/antiox12081530)
 - **Macarthur et al.** (2000), adrenochromes measured in rat plasma in septic shock. [10.1073/pnas.97.17.9753](https://doi.org/10.1073/pnas.97.17.9753)
-- **Giulivi & Cadenas** (1998), "extremely slow or nonexistent at physiological pH". [10.1016/s0891-5849(98)00027-6](https://doi.org/10.1016/s0891-5849(98)00027-6)
-- **Matthews, Henderson & Campbell** (1985): >80% of adrenaline catabolism by stimulated neutrophils. [10.1016/s0022-2828(85)80133-4](https://doi.org/10.1016/s0022-2828(85)80133-4)
+- **Giulivi & Cadenas** (1998), "extremely slow or nonexistent at physiological pH". [10.1016/s0891-5849(98)00027-6](https://doi.org/10.1016/s0891-5849%2898%2900027-6)
+- **Matthews, Henderson & Campbell** (1985): >80% of adrenaline catabolism by stimulated neutrophils. [10.1016/s0022-2828(85)80133-4](https://doi.org/10.1016/s0022-2828%2885%2980133-4)
 - **Baez et al.** (1997), adrenochrome is a poor GST M2-2 substrate; aminochrome is not. [10.1042/bj3240025](https://doi.org/10.1042/bj3240025)
-- **Misra & Fridovich** (1972): ε₄₈₀ and the SOD assay. [10.1016/S0021-9258(19)45228-9](https://doi.org/10.1016/S0021-9258(19)45228-9)
+- **Misra & Fridovich** (1972): ε₄₈₀ and the SOD assay. [10.1016/S0021-9258(19)45228-9](https://doi.org/10.1016/S0021-9258%2819%2945228-9)
 
 Colour rendering uses the Wyman, Sloan & Shirley (2013) analytic fit to the CIE 1931
 2° observer, [JCGT 2(2):1](https://jcgt.org/published/0002/02/01/).
