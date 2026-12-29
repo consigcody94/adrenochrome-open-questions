@@ -249,6 +249,34 @@ without either of them being sloppy. That is a much duller explanation for a
 famous disagreement than the ones usually offered, and it is probably the right
 one.
 
+**3. The scariest-sounding part of this story has a number attached, and the
+number is about a million.** Adrenochrome and its close cousin aminochrome really
+are toxic to cells, and the damage is specific and well documented: wrecked
+mitochondria, blocked protein recycling, tangled cytoskeleton. So the obvious
+worry is real. But every single one of those effects was measured at
+concentrations between 3.6 and 280 micromolar, and the chemistry in this report
+predicts a blood level of 9 to 181 **pico**molar. That is a gap of roughly five to
+seven orders of magnitude, wider than the gap between a normal dose of most
+medicines and a fatal one.
+
+Three other things fell out of reading that literature properly. First, the
+chemical step that makes adrenochrome is the step that *stops* the damage: the
+dangerous molecule is the open-ring form just upstream, which attacks proteins,
+and adrenaline's version closes its ring **140 times faster** than dopamine's,
+which is exactly why adrenaline is less toxic to cells than dopamine. Second, this
+class of compound physically cannot spread between cells, because it is destroyed
+or bound where it is made, so researchers model it as a single-cell problem.
+Third, the body makes two specific enzymes that neutralise it, one inside the
+vulnerable cells and one delivered to them by neighbouring cells. That is why
+people reach old age with those cells intact while making this compound inside
+them every day.
+
+What is genuinely unresolved is narrower and more interesting: the real hazard
+isn't the stable red compound but what happens when something **reduces** it back
+to a radical, and nobody has measured that properly for adrenochrome itself. Three
+labs argued about its effect on heart tissue in the 1980s and 1990s and the
+argument was dropped rather than settled.
+
 **4. "They looked for it in blood and found nothing" was never evidence.** In
 the late 1950s and early 1960s, researchers tested blood for adrenochrome, found
 none, and the theory built on it collapsed. But working out what the chemistry

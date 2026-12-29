@@ -659,6 +659,156 @@ drug effect.**
 
 ---
 
+### Q10. If adrenochrome did get into a body, what does the cell and animal data say would happen?
+
+*Sources in this section were retrieved from PubMed. This section is about what
+the published toxicology shows. It is not medical advice, and nothing here is a
+guide to exposure.*
+
+**The short answer is that the toxicology is real, well mapped, and happens at
+concentrations around a million times higher than the chemistry says a body could
+reach.** That is not a dismissal. It is the most interesting thing in this
+section, because both halves are quantified.
+
+**What is established, part one: the cell biology is not vague.** The close
+relative **aminochrome**, formed when dopamine rather than adrenaline is oxidised,
+is one of the better-characterised endogenous neurotoxins in the Parkinson's
+literature. Segura-Aguilar's group in Chile has spent two decades on it, and the
+mechanisms are specific and reproduced:
+
+| mechanism | effect |
+|---|---|
+| mitochondrial dysfunction | ATP down ~70%, membrane potential collapse, at 75 µM |
+| lysosomal dysfunction | inactivates vacuolar H+-ATPase, blocking mitophagy |
+| proteasomal dysfunction | impaired protein degradation |
+| alpha-synuclein | stabilises neurotoxic protofibrils and oligomers |
+| cytoskeleton | forms adducts with alpha- and beta-tubulin, blocking vacuole fusion |
+| ER stress and neuroinflammation | both reported |
+
+The 75 µM mitochondrial figures are from
+[Huenchuguala, Muñoz and Segura-Aguilar 2017](https://doi.org/10.1021/acschemneuro.7b00152),
+and the mechanism list from
+[Segura-Aguilar et al. 2022](https://doi.org/10.3390/antiox11020296) and
+[Muñoz et al. 2012](https://doi.org/10.1155/2012/920953).
+
+**What is established, part two: adrenaline's quinone is the *less* dangerous
+one, and there is a structural reason.** Ito and colleagues, reviewing the
+o-quinone chemistry
+([Int J Mol Sci 21:6080](https://doi.org/10.3390/ijms21176080)), cite Hawley's
+electrochemistry for the key numbers: the o-quinones from **epinephrine and
+norepinephrine cyclise 140 times and 10 times faster** than dopamine's. And then
+the sentence that matters:
+
+> "the high tendency of epinephrinequinone and norepinephrinequinone to cyclize to
+> form stable aminochromes is related to the **lower cytotoxicity** of epinephrine
+> and norepinephrine"
+
+The reason is mechanistic. The damage from catecholamine oxidation is done by the
+**open quinone**, which attacks cysteine thiols in proteins, denaturing them and
+inhibiting thiol enzymes. Ring closure takes that reactive group out of
+circulation. **Cyclising to adrenochrome is the step that stops the damage.**
+Adrenochrome is downstream of the dangerous species, not identical with it. The
+same logic explains why dopa is less cytotoxic than dopamine: its quinone also
+cyclises faster.
+
+**What is established, part three: adrenochrome's own cardiotoxicity was claimed,
+disputed, and settled, and the settlement is a concentration.** A Winnipeg group
+reported in 1980 that perfusing isolated rat hearts with adrenochrome caused
+contractile failure and myocardial necrosis
+([Yates et al., Br J Exp Pathol 61:242](https://pubmed.ncbi.nlm.nih.gov/7426380/)),
+and that beta-blockers and the MAO inhibitor iproniazid prevented it. They
+concluded that catecholamine cardiotoxicity "is mediated through the formation of
+adrenochrome". They used **25 to 50 mg/L, which is 140 to 279 µM**.
+
+Two other groups then tested it properly against a dose-response.
+[Wheatley, Thandroyen and Opie 1985](https://doi.org/10.1016/s0022-2828(85)80134-6)
+found adrenochrome from 1 µM to 100 µM produced **no** enzyme leakage over 45
+minutes; only at 100 µM for 120 minutes did any appear, and then "only a third of
+that induced by epinephrine 10⁻⁶ M over 45 min". Their verdict: epinephrine's
+cardiac damage is a direct beta-adrenergic effect, and "adrenochrome [is] not
+responsible", because that concentration "does not appear to have
+pathophysiological relevance". Rump and Klaus in Cologne reached the same place
+from a different direction
+([Arch Toxicol 68:571](https://doi.org/10.1007/s002040050116);
+[Pharmacol Toxicol 77:102](https://doi.org/10.1111/j.1600-0773.1995.tb00997.x)):
+effects appear at 100 µM, the mechanism is **coronary vasoconstriction** worsening
+the oxygen supply-to-demand balance rather than free radical damage, and adding
+superoxide dismutase does not help
+([Arzneimittelforschung 51:964](https://pubmed.ncbi.nlm.nih.gov/11799843/)), which
+argues against superoxide as the mediator.
+
+**The number.** Every reported adrenochrome effect on heart tissue sits at
+**3.6 µM at the most sensitive endpoint and 100 µM for actual damage**. This
+project's own modelling of the plasma steady state (Q2) gives **9 to 181 pM**.
+
+| | concentration | ratio to modelled plasma (39 pM) |
+|---|---|---|
+| damage threshold, Wheatley and Rump | 100 µM | **~2,600,000×** |
+| most sensitive endpoint, Rump 1995 EC50 | 3.6 µM | **~92,000×** |
+| aminochrome mitochondrial effects | 75 µM | ~1,900,000× |
+| modelled plasma steady state | 9 to 181 pM | 1 |
+
+**Roughly five to seven orders of magnitude.** For comparison, that gap is wider
+than the gap between a therapeutic dose of most drugs and their lethal dose.
+
+**What is established, part four: this class of compound cannot spread.** The most
+recent review from the Chilean group makes a point that follows directly from the
+instability discussed in Q4
+([Huenchuguala and Segura-Aguilar 2024](https://doi.org/10.3390/antiox13091125)):
+aminochrome "is rapidly reduced by flavoenzymes and/or forms adducts with
+proteins, which implies that it is **impossible for it to have a propagative
+neurotoxic effect on neighboring neurons**". They build a "single-neuron
+degeneration model" on exactly that. The same chemistry that made adrenochrome
+almost impossible to study in the 1950s also confines whatever it does to the cell
+that made it.
+
+**And the body has two specific defences against it.** **DT-diaphorase**
+(NQO1) reduces aminochrome by two electrons straight to the stable leuco form,
+skipping the one-electron radical, and is expressed in the very neurons at risk.
+**Glutathione transferase M2-2** conjugates it, and is supplied to neurons by
+astrocytes via exosomes
+([Segura-Aguilar et al. 2022](https://doi.org/10.3390/antiox11020296)). Baez and
+colleagues established the glutathione-transferase route for catecholamine
+o-quinones directly
+([Biochem J 324:25, 1997](https://doi.org/10.1042/bj3240025)). This is why, as
+Segura-Aguilar puts it, healthy people reach old age with these neurons intact
+despite making aminochrome inside them every day.
+
+**Where the record stops, and what is genuinely open.**
+
+1. **The one-electron reduction is the real hazard, and it is not well quantified
+   for adrenochrome.** Kalyanaraman's review notes "evidence for increased
+   toxicity (e.g. myocardial necrosis) from adrenochrome **in the presence of the
+   reducing agents, ascorbic acid and cysteine**"
+   ([Environ Health Perspect 64:185](https://doi.org/10.1289/ehp.8564185)). The
+   danger is not the stable red compound; it is redox cycling back through the
+   radical. Nobody has measured the partition between one-electron and two-electron
+   reduction for adrenochrome specifically in a tissue.
+2. **Nobody has repeated the Winnipeg work with modern methods.** Three groups
+   disagreed in the 1980s and 1990s and the question was dropped rather than
+   resolved. The uptake study ([Fliegel et al. 1985](https://pubmed.ncbi.nlm.nih.gov/3850768/))
+   showing adrenochrome binds irreversibly to the sarcolemma has never been
+   followed up.
+3. **Whether the aminochrome mechanisms transfer to adrenochrome at all is
+   assumed, not shown.** Adrenochrome has an N-methyl group and a side-chain
+   hydroxyl that aminochrome lacks, and Q4 and the dopachrome comparison both show
+   that small structural differences move rates in this family by two orders of
+   magnitude.
+
+**Simulation verdict: partly computable, and the useful part is the redox
+partition.** The one-electron and two-electron reduction potentials of
+adrenochrome against those of aminochrome are a standard quantum-chemistry
+calculation, and they would say whether adrenochrome is more or less prone than
+aminochrome to the radical cycling that the literature identifies as the actual
+hazard. That is a real, answerable question with a published comparator.
+*Cost: hours on one GPU; the same calculation this project already has running.*
+**What it would not prove:** anything about whether this happens in a cell.
+Reduction potentials do not tell you which enzyme wins in a cytosol, and a
+calculated potential is not a toxicology result. The concentration gap above comes
+from measurements, not from simulation, and it is the load-bearing number here.
+
+---
+
 ### Q9. Does adrenochrome bind anything in the brain?
 
 **What is established.** Very little, and that is the honest answer. The 1950s
