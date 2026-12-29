@@ -202,8 +202,30 @@ saying out loud because it models how this project works.
   Arguing about which animal has more concedes a premise the 1904 literature
   already closed.
 
-That last point is the strongest version of the argument and it should probably
-replace the animal framing rather than sit beside it.
+**Keep both, and run them in this order.** The frog-and-ox framing is what the
+first video said and the audience already has it, so it is the way in, not
+something to quietly drop. The order that works is: start where the audience
+already is, correct the one detail that needs correcting, then land the argument
+that settles it.
+
+1. **Open with the ox, because it is right.** Bovine adrenal glands really were the
+   world's supply of adrenaline, Takamine really did crystallise it from beef
+   cattle in 1900, and a single preparation really did take a kilogram of glands.
+   The audience gets to be right about something first.
+2. **Correct the frog in passing, as a detail and not a retraction.** Frogs are in
+   this story as the measuring instrument, not the supply, and frog skin glands
+   hold serotonin rather than catecholamines. Do not make this a bigger moment
+   than it is: one detail moved, the conclusion did not.
+3. **Then close it with 1904, and say explicitly that this is the argument that
+   ends the question.** Once adrenaline can be made from coal-tar feedstock, the
+   entire debate about which animal has more of it is beside the point. Say that
+   out loud: the animal framing is how we got here, and the chemistry is why we
+   can stop.
+
+That sequencing is the point. Leading with 1904 would be more efficient and much
+worse television, because it answers a question the audience has not been allowed
+to ask yet. Leading with the ox and arriving at 1904 lets the viewer feel the
+argument close.
 
 ### 6. And the sharper question underneath the animal framing
 
