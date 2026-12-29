@@ -32,6 +32,15 @@
     "colour_at_quarter": "#ffcfa8",
     "colour_at_end": "#fdc495"
   },
+  "regime_measured": {
+    "k_form_per_s": 0.0033131999999999997,
+    "adrenochrome_halflife_s": 18566.442336427106,
+    "adrenolutin_halflife_s": 21600.0,
+    "max_a_star": 33.0,
+    "colour_at_start": "#fff9f4",
+    "colour_at_quarter": "#ffc18f",
+    "colour_at_end": "#f4c08f"
+  },
   "red_regime": {
     "note": "peak CIELAB a* over the whole time course, illuminant E, 1 cm, 260 uM starting adrenaline",
     "a_star_at_alkaline_point": 1.61,

@@ -193,6 +193,19 @@ def main():
     demanded = dict(k_form=neu["k_form"], k5=np.log(2) / (290 * 60.0),
                     k6=np.log(2) / (6 * 3600.0))
 
+    # Measured, not assumed. Heacock & Mattok 1963 (Can J Chem 41:139, Table II)
+    # give the first-order rearrangement of adrenochrome at 35 C as
+    # k1 = 22.4e-4 /min in 8.50e-5 M NaOH (pH about 9.93), i.e. a half-life of
+    # 309 min. The colour model, built from spectra alone and fitted to no
+    # stability data, demanded 287-290 min for the reported red to appear. The
+    # agreement is 7%. Earlier versions of this project used the 1943 patent's
+    # "35 minutes" instead and concluded the red never appears; that conclusion
+    # was an artefact of the wrong input.
+    K1_HM63_ALKALI_PER_MIN = 22.4e-4
+    measured = dict(k_form=k_form_alk,
+                    k5=K1_HM63_ALKALI_PER_MIN / 60.0,
+                    k6=np.log(2) / (6 * 3600.0))
+
     cases = [
         ("alkaline", "pH 10.65, the assay buffer (10 min)", alk, 600.0,
          "minutes", 60.0),
@@ -200,8 +213,13 @@ def main():
          neu, 24 * 3600.0, "hours", 3600.0),
         ("demanded", "pH 7-8 with adrenochrome lasting 4.8 h (24 h)",
          demanded, 24 * 3600.0, "hours", 3600.0),
+        ("measured", "alkaline, adrenochrome k from Heacock & Mattok 1963 (24 h)",
+         measured, 24 * 3600.0, "hours", 3600.0),
     ]
-    fig, axes = plt.subplots(3, 1, figsize=(9.6, 5.0))
+    # One axis per case. Hard-coding 3 here silently dropped a fourth regime
+    # when one was added, because zip() truncates to the shorter sequence.
+    fig, axes = plt.subplots(len(cases), 1, figsize=(9.6, 1.67 * len(cases)))
+    assert len(axes) == len(cases), "an axis per regime"
     for ax, (key, name, p, t_end, xl, div) in zip(axes, cases):
         t, y = trajectory(p["k_form"], p["k5"], p["k6"], t_end)
         c, lab = colours_along(y)
