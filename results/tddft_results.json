@@ -1,5 +1,5 @@
 {
-  "method": "RDKit ETKDG/MMFF -> B3LYP/6-31G(d) opt -> TD-DFT CAM-B3LYP/def2-TZVP, IEF-PCM water, 10 states",
+  "method": "RDKit ETKDG/MMFF -> B3LYP/6-31G(d) opt -> TD-DFT CAM-B3LYP/def2-SVP, C-PCM water, 8 states",
   "f_to_eps": {
     "relation": "eps_max = f / (4.32e-9 * 1.065 * FWHM)",
     "fwhm_cm1_assumed": 4500.0,
@@ -11,13 +11,13 @@
   },
   "molecules": {
     "adrenaline": {
-      "error": "MemoryError: Unable to allocate 107. MiB for an array with shape (208, 67200) and data type float64"
+      "error": "MemoryError: Unable to allocate 127. MiB for an array with shape (16598407,) and data type float64"
     },
     "adrenolutin": {
-      "error": "MemoryError: Unable to allocate 103. MiB for an array with shape (200, 67200) and data type float64"
+      "error": "MemoryError: Unable to allocate 116. MiB for an array with shape (15254407,) and data type float64"
     },
     "adrenochrome": {
-      "error": "MemoryError: Unable to allocate 103. MiB for an array with shape (200, 67200) and data type float64"
+      "error": "MemoryError: Unable to allocate 1.00 GiB for an array with shape (134400007,) and data type float64"
     }
   }
 }

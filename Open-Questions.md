@@ -654,15 +654,37 @@ is too simple: the second most likely is that one of the published numbers is wr
 and the point of the exercise is that in at least one case the second explanation
 looks hard to avoid.
 
-### What was not feasible
+### What it took to get the quantum chemistry running
 
-Local TD-DFT. No quantum chemistry package was installed (no PySCF, Psi4, RDKit or
-ASE across the available Python environments), and PySCF has no Windows wheels, so
-it is not a `pip install` away. Both planned quantum-chemistry calculations, the
-adrenolutin oscillator strength (Q1) and the adrenochrome reduction potential (Q7) 
-therefore remain **costed plans** rather than results. Both are small, both would run
-comfortably on Modal or E2B, and together they are perhaps $100–250 of compute and a
-day of setup.
+An earlier draft of this document said the quantum chemistry was not feasible here,
+on the grounds that no package was installed and that PySCF has no Windows wheels.
+The second half of that was wrong, and it is recorded here because it changed the
+shape of the project.
+
+PySCF 2.15.1 installs on Windows without trouble under Python 3.12, together with
+RDKit and geomeTRIC. The install failure that produced the original claim was h5py
+having no wheel for Python 3.15, which is a dependency problem specific to that
+interpreter, not a PySCF platform limitation. A Python 3.12 environment fixed it in
+one command.
+
+The real obstacle was memory, and it took three failed runs to diagnose honestly.
+The first two failures were blamed on the DFT integration grid and "fixed" by
+shrinking the basis and the memory cap, which did not help. The actual allocation
+that failed was the PCM cavity's pair matrix, which scales as the square of the
+number of surface tesserae: PySCF's default `lebedev_order = 29` puts about 185
+tesserae on every atom, so a 26-atom molecule asks for a 5,560 x 5,560 x 3 array,
+about 708 MiB in one block. Dropping to `lebedev_order = 17` (about 75 per atom)
+reduces that roughly sixfold. That got the SCF to converge for the first time, but
+the machine had only about 1.6 GB free of 16 GB, and every run still died somewhere:
+in the TD-DFT response solver, or in the gradient's grid blocks, or when two jobs
+competed. The calculations are not large. The machine was simply full.
+
+They are therefore running on Kaggle, which gives about 30 GB, from a single
+self-contained script mirroring [`code/tddft.py`](code/tddft.py) and
+[`code/redox.py`](code/redox.py) with the memory caps lifted and the cavity back at
+full density. Results are written after every molecule so a timeout still leaves
+whatever finished. **Cost: nothing.** The earlier estimate of $100-250 of cloud
+compute was wrong by the full amount; a free tier is enough for molecules this size.
 
 One important correction to any claim of novelty: **TD-DFT spectra of these compounds
 already exist.** Guzov and colleagues published computed spectra for adrenaline,

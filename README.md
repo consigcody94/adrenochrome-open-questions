@@ -346,12 +346,24 @@ is too simple. The second most likely is that one of the published numbers is wr
 and the point of the exercise is that in at least one case the second explanation
 looks hard to avoid.
 
-### What was not feasible
+### A correction this repo made to itself
 
-Local TD-DFT: no quantum chemistry package was installed and PySCF has no Windows
-wheels. The two planned calculations, adrenolutin's oscillator strength and
-adrenochrome's reduction potential, remain **costed plans**, around $100–250 of
-cloud compute between them.
+An earlier version of this README said the quantum chemistry was not feasible here,
+because "PySCF has no Windows wheels". That was wrong. PySCF 2.15.1 installs on
+Windows without trouble under Python 3.12; the failure behind the claim was h5py
+lacking a wheel for Python 3.15, which is a different problem with a one-command fix.
+
+The real obstacle was memory, and it took three failed runs to find it. The first two
+were blamed on the DFT grid and "fixed" by shrinking the basis, which did nothing. The
+allocation that actually failed was the **PCM cavity pair matrix**, which goes as the
+square of the surface tesserae: PySCF's default puts ~185 on every atom, so a 26-atom
+molecule requests a 5,560 x 5,560 x 3 array in one block. Even after fixing that, the
+machine had 1.6 GB free of 16 GB and the runs kept dying. The calculations are small.
+The machine was full.
+
+They now run on Kaggle's free tier (~30 GB), writing results after every molecule so a
+timeout still leaves what finished. The old estimate of **$100-250 of cloud compute was
+wrong by the whole amount**: molecules this size cost nothing to run.
 
 One correction to any claim of novelty: **TD-DFT spectra of these compounds already
 exist** (J Appl Spectrosc **85**:1107, 2019). The gap is not that nobody has run a
