@@ -659,6 +659,21 @@ drug effect.**
 
 ---
 
+### Q9. Does adrenochrome bind anything in the brain?
+
+**What is established.** Very little, and that is the honest answer. The 1950s
+hypothesis assumed a central action; Smythies, one of its original authors, moved
+away from it between 1954 and 2002.
+
+**Simulation verdict: Lab only, in the sense that matters.** You can dock a small
+redox-active quinone into every receptor in the PDB and you will get hits, because
+docking always gives hits. None of it would be evidence. The informative experiments
+are binding assays against a panel, and they are cheap by modern standards, this is
+a question that computation should be kept away from, not because it is hard but
+because the computation would produce confident-looking numbers that mean nothing.
+
+---
+
 ### Q10. If adrenochrome did get into a body, what does the cell and animal data say would happen?
 
 *Sources in this section were retrieved from PubMed. This section is about what
@@ -809,20 +824,6 @@ from measurements, not from simulation, and it is the load-bearing number here.
 
 ---
 
-### Q9. Does adrenochrome bind anything in the brain?
-
-**What is established.** Very little, and that is the honest answer. The 1950s
-hypothesis assumed a central action; Smythies, one of its original authors, moved
-away from it between 1954 and 2002.
-
-**Simulation verdict: Lab only, in the sense that matters.** You can dock a small
-redox-active quinone into every receptor in the PDB and you will get hits, because
-docking always gives hits. None of it would be evidence. The informative experiments
-are binding assays against a panel, and they are cheap by modern standards, this is
-a question that computation should be kept away from, not because it is hard but
-because the computation would produce confident-looking numbers that mean nothing.
-
----
 
 ## The computation that was run
 

@@ -249,7 +249,7 @@ without either of them being sloppy. That is a much duller explanation for a
 famous disagreement than the ones usually offered, and it is probably the right
 one.
 
-**3. The scariest-sounding part of this story has a number attached, and the
+**4. The scariest-sounding part of this story has a number attached, and the
 number is about a million.** Adrenochrome and its close cousin aminochrome really
 are toxic to cells, and the damage is specific and well documented: wrecked
 mitochondria, blocked protein recycling, tangled cytoskeleton. So the obvious
@@ -277,7 +277,7 @@ to a radical, and nobody has measured that properly for adrenochrome itself. Thr
 labs argued about its effect on heart tissue in the 1980s and 1990s and the
 argument was dropped rather than settled.
 
-**4. "They looked for it in blood and found nothing" was never evidence.** In
+**5. "They looked for it in blood and found nothing" was never evidence.** In
 the late 1950s and early 1960s, researchers tested blood for adrenochrome, found
 none, and the theory built on it collapsed. But working out what the chemistry
 predicts the blood level would be, and comparing it against the detection limit
