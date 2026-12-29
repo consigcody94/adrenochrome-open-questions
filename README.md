@@ -471,6 +471,9 @@ work this leans on most heavily:
 - **Giulivi & Cadenas** (1998), "extremely slow or nonexistent at physiological pH". [10.1016/s0891-5849(98)00027-6](https://doi.org/10.1016/s0891-5849%2898%2900027-6)
 - **Matthews, Henderson & Campbell** (1985): >80% of adrenaline catabolism by stimulated neutrophils. [10.1016/s0022-2828(85)80133-4](https://doi.org/10.1016/s0022-2828%2885%2980133-4)
 - **Baez et al.** (1997), adrenochrome is a poor GST M2-2 substrate; aminochrome is not. [10.1042/bj3240025](https://doi.org/10.1042/bj3240025)
+- **Fu, Buryanovskyy and Zhang** (2008), quinone reductase 2 is specific for adrenochrome and quinone reductase 1 has no activity on it; crystal structure with adrenochrome bound. [10.1074/jbc.M801371200](https://doi.org/10.1074/jbc.M801371200)
+- **Norppa** (2001), the GSTM1 null genotype is absent in about half of Caucasians. [10.1078/1438-4639-00069](https://doi.org/10.1078/1438-4639-00069)
+- **Rappaport** (1987), iatrogenic Creutzfeldt-Jakob disease from cadaver pituitary growth hormone. [10.1212/wnl.37.9.1520](https://doi.org/10.1212/wnl.37.9.1520)
 - **Misra & Fridovich** (1972): ε₄₈₀ and the SOD assay. [10.1016/S0021-9258(19)45228-9](https://doi.org/10.1016/S0021-9258%2819%2945228-9)
 
 Colour rendering uses the Wyman, Sloan & Shirley (2013) analytic fit to the CIE 1931

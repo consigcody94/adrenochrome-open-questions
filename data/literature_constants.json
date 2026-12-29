@@ -201,5 +201,17 @@
       "noradrenochrome": 2.9
     },
     "_why_this_matters": "GST M2-2 is 235x less active on adrenochrome than on aminochrome, so the astrocyte exosomal GST M2-2 rescue mechanism established for aminochrome does not transfer to adrenochrome. See Q6 and the correction in Q10."
+  },
+  "quinone_reductase_2_adrenochrome_fu_2008": {
+    "_source": "Fu Y, Buryanovskyy L, Zhang Z, J Biol Chem 283:23829 (2008). doi:10.1074/jbc.M801371200",
+    "Km_uM": 34,
+    "kcat_over_Km_M_per_s": 100000000.0,
+    "_kcat_over_Km_note": "Paper states 'a catalytic efficiency near diffusion control limits'. Near the physical ceiling for an enzyme.",
+    "QR1_NQO1_activity_on_adrenochrome": 0,
+    "_QR1_quote": "QR1 showed no catalytic activity toward adrenochrome with any of the electron donors",
+    "QR2_activity_with_NADH_as_donor": 0,
+    "_donor_caveat": "QR2 reduces adrenochrome only with its own donors (1-methyldihydronicotinamide, SUB10R); with NADH, no activity. Authors note this separates QR2 from the general cellular NADH redox pool.",
+    "crystal_structure": "QR2 solved in complex with adrenochrome and with dopamine; specificity traced to side-chain rotation of Phe106.",
+    "_why_this_matters": "The defence against adrenochrome is NQO2, not the NQO1 + GST M2-2 pair that protects against aminochrome. Neither of those acts on adrenochrome. Corrects Q10."
   }
 }

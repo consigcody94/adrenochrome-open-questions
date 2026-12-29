@@ -652,8 +652,32 @@ bisulfite in adrenaline injectables: Brustugun and colleagues showed adrenochrom
 (Pharmazie 59:457, 2004, [PMID 15248461](https://pubmed.ncbi.nlm.nih.gov/15248461/)) 
 which connects the preservative in the vial to the sulfonated drug on the market.
 
+**The glutathione reaction has actually been measured, and adrenochrome is the
+slowest of its family.** With 1 mM glutathione at pH 6.5, the uncatalysed initial
+rate was **0.7 µM/min for adrenochrome against 8.6 for aminochrome**, with
+dopachrome at 0.9 and noradrenochrome at 2.9
+([Baez et al. 1997](https://doi.org/10.1042/bj3240025)). Adrenochrome is roughly
+**12 times slower** to be mopped up by glutathione than aminochrome is. Numbers
+and the enzyme-catalysed comparison are under Q6.
+
+**Both one-electron and two-electron routes are documented, and which one runs
+matters more than the potential does.** Kalyanaraman, Felix and Sealy showed
+adrenochrome forms **both one-electron reduced and one-electron oxidised
+radicals**, that ascorbate reduces it to leucoadrenochrome by a free radical
+mechanism, and, pointedly, that there is "evidence for increased toxicity (e.g.,
+myocardial necrosis) from adrenochrome in the presence of the reducing agents,
+ascorbic acid and cysteine"
+([Environ Health Perspect 64:185, 1985](https://doi.org/10.1289/ehp.8564185)).
+That is the counter-intuitive part: a reducing agent making a quinone *more*
+dangerous, because one-electron reduction feeds a cycle rather than ending it.
+Against that, quinone reductase 2 performs the **two-electron** reduction, which
+skips the radical entirely, at near the diffusion limit
+([Fu et al. 2008](https://doi.org/10.1074/jbc.M801371200)). Same molecule, two
+fates, decided by which electron count gets there first. See Q10.
+
 **Where the record stops.** No reliable standard reduction potential for
-adrenochrome under physiological conditions.
+adrenochrome under physiological conditions, which is exactly the number that
+would say how the one-electron and two-electron routes compete.
 
 **Why it stopped there.** Measuring a reduction potential for a compound that
 decomposes on the electrochemistry timescale is hard.
@@ -815,32 +839,59 @@ degeneration model" on exactly that. The same chemistry that made adrenochrome
 almost impossible to study in the 1950s also confines whatever it does to the cell
 that made it.
 
-**The body has two specific defences, but only one of them clearly applies here,
-and that is a correction to an earlier version of this section.**
-**DT-diaphorase** (NQO1) reduces aminochrome by two electrons straight to the
+**The body does have a specific defence against adrenochrome, but it is not
+either of the two that get cited, and getting this right took two corrections.**
+
+The famous pair protect against **aminochrome**. **DT-diaphorase** (NQO1, also
+called quinone reductase 1) reduces aminochrome by two electrons straight to the
 stable leuco form, skipping the one-electron radical, and is expressed in the very
 neurons at risk. **Glutathione transferase M2-2** conjugates it and is supplied to
 neurons by astrocytes inside exosomes
 ([Segura-Aguilar et al. 2022](https://doi.org/10.3390/antiox11020296)). Together
-these are why, as Segura-Aguilar puts it, healthy people reach old age with these
-neurons intact despite making aminochrome inside them every day.
+they are why, as Segura-Aguilar puts it, healthy people reach old age with these
+neurons intact despite making aminochrome inside them every day. An earlier
+version of this section cited both as defences against adrenochrome. **Neither
+one is.**
 
-**But GST M2-2 barely touches adrenochrome.** Baez's own Table 1 puts its specific
-activity at **630 against 148,000 for aminochrome, a factor of 235**, and the paper
-states that M2-2 was the best enzyme for every quinone tested except adrenochrome
-([Biochem J 324:25, 1997](https://doi.org/10.1042/bj3240025)). The numbers are
-under Q6. An earlier version of this section cited the astrocyte rescue mechanism
-as a defence against adrenochrome without checking whether it applies to
-adrenochrome. It largely does not. The enzyme that does handle it best, GST M1-1,
-is three orders of magnitude weaker than M2-2 is on aminochrome, and is deleted
-entirely in about half of Caucasians.
+- **GST M2-2 barely touches adrenochrome.** Specific activity **630 against
+  148,000 for aminochrome, a factor of 235**, and the paper states M2-2 was the
+  best enzyme for every quinone tested except adrenochrome
+  ([Baez et al. 1997](https://doi.org/10.1042/bj3240025)). Numbers under Q6.
+- **DT-diaphorase does not touch it at all.** Fu, Buryanovskyy and Zhang tested
+  this directly and report that **"QR1 showed no catalytic activity toward
+  adrenochrome with any of the electron donors"**
+  ([JBC 283:23829, 2008](https://doi.org/10.1074/jbc.M801371200)).
 
-This does not reverse the conclusion of this section, because the conclusion rests
-on the concentration gap above and not on the enzymes. But it does mean the
-reassurance is narrower than it first looked: **the protective story is
-well-established for aminochrome and substantially untested for adrenochrome**,
-and anyone repeating it about adrenochrome, this document included until now, is
-borrowing a result from a different molecule.
+**The enzyme that does handle adrenochrome is quinone reductase 2 (NQO2), and it
+is very good at it.** The same paper reports QR2 is **"specific for the reduction
+of adrenochrome"**, with **Km 34 µM and a catalytic efficiency near the diffusion
+control limit, kcat/Km of about 10⁸ M⁻¹s⁻¹**. That is close to the ceiling for any
+enzyme: essentially every encounter between enzyme and substrate produces a
+reaction. They also solved the **crystal structure of QR2 with adrenochrome
+bound**, and traced the whole specificity difference to the side-chain rotation of
+a single residue, phenylalanine 106, which is why the structurally similar QR1
+cannot do the same job. So this is not an inference: there is a human enzyme with
+a solved structure whose apparent speciality is reducing adrenochrome, by the
+two-electron route that skips the radical.
+
+**Two caveats keep this from being a blanket reassurance.** First, QR2 only works
+with its own electron donors: with NADH it had **no activity on adrenochrome at
+all**, and the authors note this "separates QR2 from NADH that is involved in the
+general cellular redox state". Whether its preferred donor is abundant where it
+would be needed is a separate question this paper does not settle. Second, both
+genes that matter here are polymorphic in humans: GSTM1 is deleted in about half
+of Caucasians, and the QR2 promoter carries a 29 base-pair insertion/deletion that
+the authors note is "associated with various neurological disorders", Parkinson's
+among them.
+
+**So the corrected picture is cleaner than either version before it.** The
+aminochrome defences do not carry over, and anyone citing the astrocyte exosome
+story about adrenochrome, this document included until recently, is borrowing a
+result from a different molecule. But adrenochrome is not undefended. It has its
+own enzyme, working by the safe two-electron route, running near the physical
+speed limit, with a crystal structure to show for it. This strengthens the
+section's conclusion rather than weakening it, and it strengthens it with
+different evidence than the concentration gap does.
 
 **Where the record stops, and what is genuinely open.**
 
