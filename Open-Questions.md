@@ -201,6 +201,36 @@ Dhalla's group could measure adrenolutin in the plasma of rats, dogs, rabbits an
 pigs but *could not* demonstrate adrenochrome, which was destroyed in acid and in
 blood ([Mol Cell Biochem 87:85, 1989](https://doi.org/10.1007/BF00421086)).
 
+**A structural problem with the searches of that era.** Valk and Price's 1956
+critique of plasma catecholamine assays opens: "The recovery of epinephrine (E)
+and norepinephrine (N) from plasma on activated alumina is reproducible and this
+adsorption technique can be made reasonably specific for catechols"
+([J Clin Invest 35:837, 1956](https://doi.org/10.1172/JCI103337)). That sentence
+describes the standard sample preparation of the period — and it is a problem for
+anyone hunting adrenochrome with it. **Adrenochrome is not a catechol.** It is an
+indole-5,6-dione: the two phenolic hydroxyls that alumina binds have been oxidised
+away. A preparation step selected to retain catechols is a step that discards
+adrenochrome. To the extent that searches for adrenochrome in blood inherited
+catecholamine methodology — and that was the methodology available — they were
+liable to throw the analyte out before measuring anything.
+
+This is an inference about method, not a documented finding, and it would need
+checking paper by paper against what each group actually did. But it is a
+mechanism by which careful people could search honestly and find nothing, and it
+compounds the sensitivity problem below rather than competing with it.
+
+The same paper shows how unreliable the period's numbers were in both directions.
+By the specific (trihydroxyindole) method, plasma epinephrine in normal volunteers
+came out at **0.00 ± 0.005 µg/L** — at or below the floor. By the sensitive but
+non-specific ethylenediamine method, the same quantity read **0.097 ± 0.034 µg/L**,
+significantly higher (p < 0.01), and Weil-Malherbe and Bone had published 1.3 µg/L
+by that route. The authors' own verdict on the specific method was that "the
+sensitivity of the method appears insufficient to permit measurements of E and N
+in small quantities of normal peripheral plasma". So the era had one method that
+could not see normal levels and another that saw things that were not there. That
+is the methodological fog in which the adrenochrome hypothesis was tested and
+declared dead.
+
 **Where the record stops.** The human negative results are from 1958–63. Their
 detection limit was about 2 × 10⁻⁵ g/L, i.e. ~112 nM.
 
@@ -652,6 +682,7 @@ hazard of a document like this:
 
 Primary literature cited above, with links:
 
+- Valk AdeT Jr, Price HL. [The chemical estimation of epinephrine and norepinephrine in human and canine plasma. I. A critique of the ethylenediamine condensation method](https://doi.org/10.1172/JCI103337). *J Clin Invest* 35:837 (1956). Open access; read in full. Documents the alumina/catechol preparation step and the sensitivity of both assays of the period.
 - Heacock RA, Mahon ME. [The chemistry of the "aminochromes", Part II: the preparation, paper chromatography, and spectroscopic properties of pure adrenolutin; the infrared spectrum of adrenochrome](https://doi.org/10.1139/v58-226). *Can J Chem* 36:1550 (1958). Open access; read in full. The source of the phenoxide-in-alkali statement and the fluorescence maxima.
 - Lund A. *Acta Pharmacol Toxicol* 5, 75 and 121 (1949). The original UV/visible spectra of adrenolutin, to which Heacock and Mahon defer. **Not accessible and not read**; listed because the classical extinction coefficients trace to it and anyone settling Q1 will need it.
 - Macarthur H, Westfall TC, Riley DP, Misko TP, Salvemini D. [Inactivation of catecholamines by superoxide gives new insights on the pathogenesis of septic shock](https://doi.org/10.1073/pnas.97.17.9753). *PNAS* 97:9753 (2000).

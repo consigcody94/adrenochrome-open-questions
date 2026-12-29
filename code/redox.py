@@ -36,8 +36,8 @@ import json
 import os
 import time
 
-os.environ.setdefault("OMP_NUM_THREADS", "6")
-MAX_MEMORY_MB = 1200
+os.environ.setdefault("OMP_NUM_THREADS", "4")
+MAX_MEMORY_MB = 600
 
 import numpy as np
 from rdkit import Chem
