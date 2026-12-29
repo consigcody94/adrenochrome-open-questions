@@ -703,14 +703,47 @@ efficacy, and continued widespread use in several countries today, including tri
 in dengue. It is a *different compound* from adrenochrome and should never be
 conflated with it.
 
+**The modern trial record is better than the FDA withdrawal suggests, and it is
+the only human safety data anywhere near this chemistry.** Three randomized
+controlled trials in joint-replacement surgery, about 350 patients in total, all
+report no safety signal:
+
+| Study | Patients | Finding |
+|---|---|---|
+| [Luo et al. 2022](https://doi.org/10.1016/j.otsr.2021.103092) | 150, randomized placebo-controlled, 3 arms | "No differences were observed in thromboembolic and other outcomes among the groups." Level of evidence I |
+| [Han et al. 2024](https://doi.org/10.1177/10225536241293544) | 100, bilateral hip replacement | "No thromboembolic complications occurred in either group"; does not increase thromboembolic complications |
+| [Onodera et al. 2012](https://doi.org/10.1016/j.arth.2011.02.004) | 100, knee replacement, **ultrasound screening** | Risk of asymptomatic deep vein thrombosis "comparable between groups" |
+
+Two of the three also found it **reduced** inflammatory marker levels. The
+clotting-risk question is the one that matters most for a haemostatic drug, and
+one trial screened for silent clots by ultrasound rather than waiting for
+symptoms, which is the harder test.
+
+**This is not a human safety record for adrenochrome, and must not be presented as
+one.** Carbazochrome is the monosemicarbazone, and the trials above use the
+sulfonate salt, which is a third compound again. The entire point of the
+derivative is that the reactive quinone chemistry has been capped: it is stable
+where adrenochrome is not, which is why it can be a medicine at all. What the
+trials do establish is narrower and still worth stating: **the adrenochrome
+scaffold, once its reactive part is blocked, is well tolerated in people at
+therapeutic doses.** The hazard discussed under Q10 lives in the part that was
+removed to make the drug.
+
+A detail that is itself part of the confusion: PubMed indexes all three of these
+trials under the MeSH term **"Adrenochrome"**. A database search for adrenochrome
+in humans returns surgical bleeding trials of a different molecule. Anyone
+reading quickly, in either direction, will come away misinformed.
+
 **Where the record stops.** The mechanism is not established. The FDA's 1982 action
 was about efficacy evidence, not a demonstration that it does nothing.
 
 **Why it stopped there.** The drug predates modern mechanism-of-action expectations,
 and the commercial incentive to investigate an old off-patent compound is nil.
 
-**What would settle it.** Properly powered modern trials, and target identification
-by the usual chemical-biology routes.
+**What would settle it.** Target identification by the usual chemical-biology
+routes. The efficacy question has moved on without the mechanism: the trials above
+are properly randomized and report real reductions in blood loss, so the live
+question is no longer whether it does anything but how.
 
 **Simulation verdict: Lab only, essentially.** Cheminformatics can characterise the
 molecule's properties cheaply, and target-prediction tools will happily produce a
@@ -883,6 +916,15 @@ genes that matter here are polymorphic in humans: GSTM1 is deleted in about half
 of Caucasians, and the QR2 promoter carries a 29 base-pair insertion/deletion that
 the authors note is "associated with various neurological disorders", Parkinson's
 among them.
+
+**The nearest thing to human data points the same way, for a different reason.**
+Carbazochrome, adrenochrome's deliberately stabilised derivative, has been through
+randomized controlled trials in roughly 350 surgical patients with no safety
+signal, including one trial that screened for silent clots by ultrasound (Q8).
+That is not evidence about adrenochrome, because the derivative exists precisely to
+cap the reactive chemistry. But it does mean the scaffold itself is not inherently
+toxic to people, and that what makes adrenochrome a hazard in a dish is the part
+chemists removed to make a medicine.
 
 **So the corrected picture is cleaner than either version before it.** The
 aminochrome defences do not carry over, and anyone citing the astrocyte exosome

@@ -474,6 +474,9 @@ work this leans on most heavily:
 - **Fu, Buryanovskyy and Zhang** (2008), quinone reductase 2 is specific for adrenochrome and quinone reductase 1 has no activity on it; crystal structure with adrenochrome bound. [10.1074/jbc.M801371200](https://doi.org/10.1074/jbc.M801371200)
 - **Norppa** (2001), the GSTM1 null genotype is absent in about half of Caucasians. [10.1078/1438-4639-00069](https://doi.org/10.1078/1438-4639-00069)
 - **Rappaport** (1987), iatrogenic Creutzfeldt-Jakob disease from cadaver pituitary growth hormone. [10.1212/wnl.37.9.1520](https://doi.org/10.1212/wnl.37.9.1520)
+- **Luo et al.** (2022), carbazochrome sodium sulfonate in 150 hip-replacement patients, randomized placebo-controlled, no thromboembolic difference. [10.1016/j.otsr.2021.103092](https://doi.org/10.1016/j.otsr.2021.103092)
+- **Han et al.** (2024), the same drug in 100 bilateral hip replacements, no thromboembolic complications. [10.1177/10225536241293544](https://doi.org/10.1177/10225536241293544)
+- **Onodera et al.** (2012), knee replacement with ultrasound screening, deep vein thrombosis risk comparable to control. [10.1016/j.arth.2011.02.004](https://doi.org/10.1016/j.arth.2011.02.004)
 - **Misra & Fridovich** (1972): ε₄₈₀ and the SOD assay. [10.1016/S0021-9258(19)45228-9](https://doi.org/10.1016/S0021-9258%2819%2945228-9)
 
 Colour rendering uses the Wyman, Sloan & Shirley (2013) analytic fit to the CIE 1931
