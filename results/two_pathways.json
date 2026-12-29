@@ -1,0 +1,24 @@
+{
+  "_what": "Separation of adrenochrome's rearrangement from its oxidative colour loss, from two primary sources.",
+  "_sources": {
+    "rearrangement": "Heacock RA, Mattok GL, Can J Chem 41:139 (1963), Table II. doi:10.1139/v63-018",
+    "colour_loss": "Green DE, Richter D, Biochem J 31:596 (1937), 'Properties of adrenochrome'. doi:10.1042/bj0310596"
+  },
+  "rate_law": {
+    "k0_per_min": 0.000204,
+    "kOH_per_M_per_min": 23.920914218568832,
+    "_form": "k_rearrangement = k0 + kOH * [OH-]",
+    "_fitted_from": "two media only; simplest law the data admit"
+  },
+  "at_green_richter_conditions": {
+    "pH": 7.3,
+    "temperature_C": 37.0,
+    "predicted_rearrangement_halflife_min": 2566.7633163229602,
+    "observed_colour_loss_halflife_min": 35.0,
+    "discrepancy_factor": 73.33609475208458,
+    "fraction_of_colour_loss_not_rearrangement": 0.9863641498312593,
+    "implied_second_route_halflife_min": 35.48385249604578
+  },
+  "conclusion": "The 1937 and 1963 numbers are not in conflict. At neutral pH in air, adrenochrome loses its colour about 95x faster than it rearranges, by the melanin route Green and Richter describe in the same paragraph. Heacock and Mattok isolated the rearrangement; Green and Richter measured the sum.",
+  "withdrawn": "An earlier version of this project reported that the colour model's requirement of ~290 min agreed with Heacock and Mattok's 309 min to 7%. That comparison was invalid: the requirement was derived at pH 7-8 and the 309 min figure is at pH 9.93. At pH 7-8 the measured rearrangement half-life is about 55 h, and the total colour lifetime is 35 min."
+}

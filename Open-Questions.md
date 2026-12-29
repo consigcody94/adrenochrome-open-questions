@@ -316,17 +316,20 @@ that supplied the rate constants describes exactly that solution as having a
 validation of the whole model, but it is an independent observable the model was
 not built to reproduce, and it got it right.
 
-**The quantitative check it passes, which is the stronger one.** Run forward, the
-model says the reported pink-to-red sequence requires adrenochrome to survive
-about **287 minutes**. That number came out of spectra and colour science alone,
-with no stability measurement anywhere in the chain. Heacock and Mattok measured
-adrenochrome's first-order rearrangement in dilute alkali in 1963 and got
-**309 minutes** ([Can J Chem 41:139](https://doi.org/10.1139/v63-018), Table II,
-read in full). **The two agree to 7%.** Substituting their measured constant into
-the model gives a peak a* of **33.0**, an unambiguous red, against 3.96 on the
-1943 patent's figure. The historical descriptions of a blood-red solution are
-reproduced by the chemistry once the chemistry is given a measured rate constant
-instead of a patent's assertion.
+**A quantitative claim made here has been withdrawn.** An earlier version of
+this section reported that the model's requirement of about 287 minutes agreed
+to 7% with Heacock and Mattok's measured 309 minutes. That comparison was
+invalid and should not have been made. The requirement was derived at pH 7 to 8;
+the 309 minute figure is for dilute alkali at pH 9.93. Fitting Heacock and
+Mattok's own two media to `k = k0 + kOH[OH-]` and extrapolating to pH 7.3 gives
+a rearrangement half-life near **43 hours**, not 309 minutes. The agreement was
+a coincidence between numbers measured under different conditions, and reporting
+it as a successful prediction was an error of exactly the kind this document
+warns about elsewhere.
+
+**What replaces it is better, and is the real result.** See Q4: the two
+published lifetimes are not in conflict, because they measure two different
+processes.
 
 **Where the record stops.** The dark material has never been properly characterised
 for the adrenaline branch specifically. Solano, Hearing and García-Borrón note
@@ -366,20 +369,63 @@ basis, and remark, pointedly, that "solutions of noradrenochrome are not as
 unstable as they are generally considered to be". In 1963 the authors were
 already pushing back on the instability folklore.
 
-**This contradicts the 1943 Liège patent by about two orders of magnitude.** The
-patent records roughly 35 minutes near physiological conditions, 4 minutes in
-dilute acid and 40 seconds in dilute ammonia. Against a measured 56 to 105 hours
-in water, the patent's figure cannot be a half-life for the same process. It is
-most likely reporting loss by a different route, such as oxidative darkening in
-an aerated or illuminated solution, or a different endpoint entirely. Whichever
-it is, **the patent is the wrong number to use for adrenochrome's lifetime**, and
-this project used it for exactly that until the 1963 paper was read.
+**The other number is not the patent's, and it is not wrong.** The figures this
+project had been attributing to the 1943 Liege patent (35 minutes near
+physiological conditions, 4 minutes in dilute acid, 40 seconds in dilute
+ammonia) are verbatim **Green and Richter 1937**
+([Biochem J 31:596](https://doi.org/10.1042/bj0310596), "Properties of
+adrenochrome", read in full). The patent reproduces them without attribution.
+That matters, because the primary source states the conditions the patent omits:
 
-**Where the record stops.** Heacock and Mattok cover water, dilute alkali and
-zinc acetate at 30 to 50 °C. There is still no modern study across a full pH
-series at physiological temperature with the products identified at each point,
-and nothing at all on how fast the oxidative route to dark polymer runs
-alongside the rearrangement.
+> "Adrenochrome is a very unstable substance: it is completely destroyed in
+> 4 min. by 1% hydrochloric acid, and in 40 sec. by 1% ammonia. **At pH 7.3 and
+> 37 deg the red colour disappears in 35 min.**"
+
+**The two numbers measure two different things, and together they fix each
+other.** Heacock and Mattok's two media give a rate law for the rearrangement,
+`k = k0 + kOH[OH-]`, with k0 = 2.04e-4 /min and kOH = 23.9 /M/min. Extrapolated
+to Green and Richter's pH 7.3 and corrected to 37 C using Heacock and Mattok's
+own two water temperatures, that predicts a rearrangement half-life of
+**43 hours**. Green and Richter watched the colour go in **35 minutes**.
+
+| | at pH 7.3, 37 C |
+|---|---|
+| predicted rearrangement half-life | 2567 min (42.8 h) |
+| observed total colour loss | 35 min |
+| discrepancy | **73x** |
+| share of colour loss that is not rearrangement | **98.6%** |
+| implied half-life of the second route | 35.5 min |
+
+So at neutral pH in air, **about 99% of adrenochrome's colour is lost by
+something other than the rearrangement to adrenolutin**. Green and Richter name
+that something in the same paper: at pH 7.3 with catechol oxidase "the red
+coloured product rapidly decomposed to give a black melanin-like substance",
+while "at pH 5 the red compound was much more stable". Heacock and Mattok
+isolated the rearrangement and followed it cleanly at 480 nm; Green and Richter
+measured the sum of both routes. Neither is wrong. The apparent hundred-fold
+contradiction in the adrenochrome literature is an artefact of comparing a
+specific reaction with a total.
+
+**This also answers where the historical red solutions came from.** They were
+acidic. Green and Richter kept adrenochrome at pH 4 and 0 C, where melanin
+formation took 4 to 5 hours rather than 35 minutes, and reported the crystalline
+solid stable for weeks. The oxidative route is the one that is suppressed by
+acid and cold, which is precisely how every preparation in the old literature
+was handled. Red is what adrenochrome looks like when you stop it oxidising, and
+that is a statement about handling, not about the compound being mythical.
+
+The calculation is in [`code/two_pathways.py`](code/two_pathways.py), with its
+two caveats stated in the file: the rate law is fitted to two media, and Heacock
+and Mattok's "water" is unbuffered so its pH is not stated. Neither caveat can
+move a factor of 73.
+
+**Where the record stops.** The oxidative route now has one number inferred
+from a 1937 observation, not a measured rate constant, and nothing at all on its
+pH or oxygen dependence. Heacock and Mattok cover the rearrangement in water,
+dilute alkali and zinc acetate at 30 to 50 C. Nobody has run the two routes side
+by side across a pH series at physiological temperature with the products
+identified, which is the experiment that would turn the inference above into a
+measurement. It would take a stopped-flow instrument and a week.
 
 **Why it stopped there.** Partly funding: the 1950s hypothesis fell out of favour
 and the compound stopped being interesting, and partly that the question is

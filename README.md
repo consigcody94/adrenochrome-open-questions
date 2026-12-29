@@ -112,41 +112,58 @@ appears to have tried with a modern instrument.
 
 ![pH scaling](results/fig3_ph_scaling.png)
 
-### 3. The colour model predicted a 1963 measurement to within 7%
+### 3. A hundred-fold contradiction in the literature turns out to be two reactions
 
-This is the strongest result here. Feeding published band centres, one published
-extinction coefficient and the published formation rate into the cascade, then
-rendering through the CIE 1931 observer, the model says the reported
-pink to red to brown sequence requires adrenochrome to survive about
-**287 minutes**. Nothing in that chain was fitted to a colour or to any stability
-measurement.
-
-Heacock and Mattok measured adrenochrome's first-order rearrangement in dilute
-alkali in 1963 and got **309 minutes**.
+Two numbers for adrenochrome's lifetime have sat in the literature since 1963,
+apparently irreconcilable:
 
 <div align="center">
 
-| | adrenochrome t½ | peak a\* | rendered |
-|---|---|---|---|
-| alkaline assay, 10 min | 0.2 min | 1.61 | `#fff4e8` |
-| pH 7-8, the 1943 patent's figure | 35 min | 3.96 | `#f3c394` |
-| **what the colours demand (predicted)** | **290 min** | **15.5** | `#fdc495` |
-| **measured, Heacock & Mattok 1963** | **309 min** | **33.0** | `#f4c08f` |
+| source | conditions | lifetime |
+|---|---|---|
+| Green & Richter 1937 | pH 7.3, 37 C, red colour gone | **35 min** |
+| Heacock & Mattok 1963 | water, 35 C, rearrangement | **56.6 h** |
 
 </div>
 
-An earlier version of this README said instead that "the red never appears" and
-treated the gap as a contradiction in the literature. It was not. It was this
-project feeding in a 1943 patent's decomposition claim as if it were a half-life
-for the rearrangement, when a measured value had existed since 1963
-([Can J Chem 41:139](https://doi.org/10.1139/v63-018), Table II). With the
-measured constant the historical blood-red solutions are simply what the
-chemistry does.
+Heacock and Mattok measured the rearrangement in two media, which is enough to
+split it into an uncatalysed and a hydroxide-catalysed term. Extrapolating that
+rate law to Green and Richter's exact conditions predicts a rearrangement
+half-life of **42.8 hours**. They watched the colour vanish in **35 minutes**.
+
+<div align="center">
+
+| at pH 7.3, 37 C | |
+|---|---|
+| predicted rearrangement half-life | 2567 min |
+| observed total colour loss | 35 min |
+| discrepancy | **73 x** |
+| **share of colour loss that is not rearrangement** | **98.6 %** |
+
+</div>
+
+So at neutral pH in air, about **99% of adrenochrome's colour is lost by a route
+other than the rearrangement to adrenolutin** -- the melanin formation Green and
+Richter describe in the same paragraph. The two papers were never in conflict.
+One isolated a reaction, the other measured a total.
+
+![two pathways](results/fig7_two_pathways.png)
+
+This also explains the historical red solutions. The oxidative route is the one
+suppressed by acid and cold, and Green and Richter kept adrenochrome at pH 4 and
+0 C, where melanin formation took 4 to 5 hours instead of 35 minutes. Red is
+what adrenochrome looks like when you stop it oxidising.
+
+**Two earlier versions of this section were wrong**, and both are left on the
+record in [Open-Questions.md](Open-Questions.md). The first claimed the red never
+appears. The second claimed the colour model had predicted Heacock and Mattok's
+309 minutes to within 7%; that compared a requirement derived at pH 7-8 against a
+measurement at pH 9.93, and is withdrawn.
 
 ![colour strips](results/fig5_colour_strips.png)
 
-The parameter plane shows where a visible red is possible at all. Both documented
-regimes sit outside it.
+The parameter plane shows where a visible red is possible at all, and the
+answer is consistent with the above: not at neutral pH in air.
 
 ![red regime](results/fig6_red_regime.png)
 
@@ -197,17 +214,30 @@ residue is smaller and still worth saying: **nobody seems to have a traceable
 modern measurement of how strongly this compound absorbs light**, which matters
 because assays are calibrated with that figure.
 
-**2. The famous red barely shows up when you run the chemistry forward.**
-Adrenochrome is "the red one": that is the whole reason anyone outside
-chemistry has heard of it. But feed the published reaction rates into a model,
-convert the resulting light absorption into an actual colour the way a human eye
-would see it. Doing that says the famous red can only appear if the red compound
-survives about **287 minutes**. I had no measurement of how long it actually
-survives, so I used a figure from a 1943 patent, which said 35 minutes, and
-concluded the red could not appear. Then a 1963 paper turned up with the real
-measurement: **309 minutes**. My prediction was right to within 7%, and my
-conclusion had been wrong only because of the number I fed it. The historical
-blood-red solutions are exactly what this chemistry produces.
+**2. A hundred-fold disagreement about how long this compound lasts turns out
+not to be a disagreement at all.** Two papers give wildly different lifetimes
+for adrenochrome. In 1937 Green and Richter watched its red colour disappear in
+**35 minutes**. In 1963 Heacock and Mattok measured it decaying with a half-life
+of **56 hours**, a hundred times slower. Both are careful papers and both have
+been cited for decades.
+
+They were measuring two different things. Adrenochrome can do two separate
+things: it can quietly rearrange into a yellow compound, or it can be oxidised
+into dark melanin-like gunk. Heacock and Mattok measured the first in isolation.
+Green and Richter measured whatever made the colour go, which is both at once.
+
+Heacock and Mattok happened to measure their reaction in two different liquids,
+and that is just enough to work out how its speed depends on acidity, and so to
+predict what it would have been under Green and Richter's exact conditions. The
+answer is **43 hours**. Green and Richter saw the colour go in 35 minutes. The
+gap is a factor of **73**, which means that at body-like acidity in open air,
+**about 99% of the colour loss is the oxidation, not the rearrangement.**
+
+That tidies up a real confusion in this literature, and it explains the thing
+the whole story rests on. The old blood-red solutions were real, and they were
+red because the people making them kept them cold and acidic, which is exactly
+what shuts the oxidation route down. Red is what adrenochrome looks like when
+you stop it going brown.
 
 **3. Two 1950s laboratories could both have been careful and still disagreed.**
 A long-running argument about this chemistry is whether the reaction runs in
