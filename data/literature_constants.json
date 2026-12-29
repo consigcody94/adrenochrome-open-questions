@@ -1,0 +1,116 @@
+{
+  "_about": "Every number used by the models in ../code, with the paper it came from. Nothing here was measured by us. Values marked derived:true are computed in this repo and are outputs, not inputs.",
+  "_compiled": "2026-12-29",
+
+  "ivanova_2023_alkaline_run": {
+    "_source": "Mal'tseva / Ivanova et al., Antioxidants 12(8):1530, 2023",
+    "_doi": "https://doi.org/10.3390/antiox12081530",
+    "_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10451219/",
+    "pH": 10.65,
+    "buffer": "carbonate-hydrocarbonate",
+    "temperature_C": 25.0,
+    "path_length_cm": 1.0,
+    "adrenaline_init_M": 2.6e-4,
+    "oxygen_sat_M": 2.51e-4,
+    "initial_rate_M_per_s": 8.7e-7,
+    "k_obs_M_per_s_second_order": 13.2,
+    "delta_A347_3min_control": 0.411,
+    "delta_A347_3min_control_sd": 0.020,
+    "A480_description": "insignificant absorption at about 480 nm",
+    "A480_vanishes_on_acidification": true,
+    "bands_rising": [293, 347],
+    "band_347_assigned_to": "adrenolutin (HPLC/UV/MS)",
+    "chain_length_note": "chlorogenic acid at 1/200 of [adrenaline] strongly inhibits => chain length of order tens",
+    "oxygen_stoichiometry_note": "1-4 O2 per adrenaline depending on conditions; up to 3 in strong alkali",
+    "colour_vs_time_pH7to8": {
+      "1h": "pink", "3h": "orange", "5h": "red", "20h": "dark brown"
+    }
+  },
+
+  "extinction_coefficients": {
+    "adrenochrome_480nm": {
+      "value_M1cm1": 4020.0,
+      "_source": "Misra & Fridovich, J Biol Chem 247:3170, 1972 (value used for the standard SOD assay)",
+      "_doi": "https://doi.org/10.1016/S0021-9258(19)45228-9",
+      "_note": "an independent 1997 study used 3981 at 490 nm in water, so treat +-5%"
+    },
+    "adrenochrome_490nm_alt": {
+      "value_M1cm1": 3981.0,
+      "_source": "Jpn. J. Oral Biol. 39:297-303, 1997",
+      "_url": "https://www.jstage.jst.go.jp/article/joralbiosci1965/39/4/39_4_297/_pdf"
+    },
+    "adrenolutin_311nm_reported": {
+      "value_M1cm1": 140000.0,
+      "_source": "Ivanova, Nefedova, Mal'tseva, Kalenskii, Zvekov, J Appl Spectrosc 89:905-912, 2022",
+      "_doi": "https://doi.org/10.1007/s10812-022-01446-x",
+      "_note": "assigned 'presumably adrenolutin'. This repo's mass balance implies a value ~40x smaller at 347 nm. Flagged as an unresolved conflict, not used as an input."
+    },
+    "adrenolutin_373nm_reported": {
+      "value_M1cm1": 129000.0,
+      "_source": "Russian edition, Zh. Prikl. Spektrosk. 89(5):701-708, 2022",
+      "_doi": "https://doi.org/10.47612/0514-7506-2022-89-5-701-708",
+      "_note": "seen in secondary reporting only; not verified against the English full text"
+    },
+    "adrenochrome_sulfite_adduct_343nm": {
+      "value_M1cm1": 68000.0,
+      "_source": "Ivanova et al., J Appl Spectrosc 89:905-912, 2022",
+      "_doi": "https://doi.org/10.1007/s10812-022-01446-x"
+    }
+  },
+
+  "adrenochrome_decomposition_patent_1943": {
+    "_source": "US Patent 2,506,294 (Dechamps, Le Bihan, Beaudet; Societe Belge de l'Azote). Belgian priority 29 Nov 1943, granted 2 May 1950",
+    "_url": "https://patents.google.com/patent/US2506294A/en",
+    "near_physiological_pH_minutes": 35,
+    "dilute_HCl_minutes": 4,
+    "dilute_ammonia_seconds": 40,
+    "_note": "the patent does not define the spectroscopic endpoint of 'decomposition'"
+  },
+
+  "absorption_bands_nm": {
+    "_note": "band centres used to build the model spectra for the colour simulation. Widths are assumed, see code.",
+    "adrenaline": {"lambda_max": 280, "epsilon": 2700, "_source": "standard catechol band; ~2.7e3 typical"},
+    "adrenochrome_uv": {"lambda_max": 300, "epsilon": 2000, "_source": "Heacock 1959 review; computed band at 293 nm in Guzov et al. 2019 (https://doi.org/10.1007/s10812-019-00766-9)"},
+    "adrenochrome_vis": {"lambda_max": 480, "epsilon": 4020, "_source": "Misra & Fridovich 1972"},
+    "adrenolutin": {"lambda_max": 347, "epsilon": null, "_source": "band position from Mal'tseva et al. 2023; epsilon derived in this repo"},
+    "dark_products": {"_model": "monotonic exponential tail, melanin-like", "_source": "Hegedus & Altschule, Arch Biochem Biophys 1968, https://doi.org/10.1016/0003-9861(68)90422-0 ; EpiPen label attributes brown to melanin"}
+  },
+
+  "acidity_constants_adrenaline": {
+    "_note": "assignment of the two macroscopic pKa values between the catechol OH and the ammonium is genuinely disputed; the pH extrapolation is run across the whole plausible range for that reason",
+    "pKa_values_commonly_cited": [8.66, 9.95],
+    "phenolic_pKa_range_used": [8.6, 10.0],
+    "_source": "widely tabulated; see also 'Study on the stability of adrenaline and on the determination of its acidity constants'"
+  },
+
+  "physiological_comparators": {
+    "plasma_adrenaline_M": {
+      "value": 5.8e-10,
+      "_note": "0.01-0.580 nmol/L range quoted by Mal'tseva et al. 2023; upper end used",
+      "_doi": "https://doi.org/10.3390/antiox12081530"
+    },
+    "plasma_adrenaline_half_life_s": {
+      "value": 120,
+      "_note": "~2 min, enzymatic clearance (COMT/MAO) plus uptake; textbook value"
+    },
+    "plasma_O2_M": 1.3e-4,
+    "blood_pH": 7.4,
+    "human_adrenal_total_adrenaline_mg": {
+      "value": 9,
+      "_source": "Green & Richter, Biochem J 31:596, 1937",
+      "_doi": "https://doi.org/10.1042/bj0310596"
+    }
+  },
+
+  "nimh_detection_limit_1963": {
+    "value_g_per_L": 2e-5,
+    "_note": "'20 millionths of a gram per litre' quoted by LaBrosse in the 1963 C&EN exchange; ~1e-7 M",
+    "_doi": "https://doi.org/10.1021/cen-v041n006.p004"
+  },
+
+  "cie_1931_multilobe_fit": {
+    "_source": "Wyman, Sloan & Shirley, Journal of Computer Graphics Techniques 2(2):1-11, 2013",
+    "_url": "https://jcgt.org/published/0002/02/01/",
+    "_note": "piecewise-Gaussian analytic approximation to the CIE 1931 2-degree colour matching functions"
+  }
+}

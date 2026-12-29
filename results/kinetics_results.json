@@ -1,0 +1,33 @@
+{
+  "eps_adrenolutin_347_derived_M1cm1": 3522,
+  "eps_adrenolutin_347_range": [
+    3351,
+    3693
+  ],
+  "adrenaline_consumed_180s_fraction": 0.4492,
+  "adrenolutin_180s_M": 0.00011669596517827798,
+  "reported_eps_ratio": 39.8,
+  "halflife_bounds_s": {
+    "A480<=0.01": 2.0,
+    "A480<=0.02": 4.0,
+    "A480<=0.05": 10.0,
+    "A480<=0.10": 20.0,
+    "A480<=0.20": 40.0,
+    "A480<=0.41": 82.1
+  },
+  "patent_1943_dilute_ammonia_s": 40,
+  "identifiability": {
+    "truth_steps": 5,
+    "noise_sd_fraction": 0.02,
+    "rmse_by_model": {
+      "1": 0.015165,
+      "2": 0.011164,
+      "3": 0.009401,
+      "5": 0.008167,
+      "8": 0.008017
+    },
+    "best_model_steps": 8,
+    "rmse_spread_among_3_5_8_steps": 1.173,
+    "one_step_rmse_over_noise": 1.84
+  }
+}

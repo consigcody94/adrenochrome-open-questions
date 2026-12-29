@@ -1,0 +1,284 @@
+<div align="center">
+
+# Adrenochrome: the open questions
+
+### What the literature actually settled, where it stops, and which gaps a computer can close
+
+<p>
+<img alt="status" src="https://img.shields.io/badge/status-research%20notes-8a9bab?style=flat-square">
+<img alt="python" src="https://img.shields.io/badge/python-3.12%2B-b2182b?style=flat-square">
+<img alt="deps" src="https://img.shields.io/badge/deps-numpy%20·%20scipy%20·%20matplotlib-d9a441?style=flat-square">
+<img alt="licence" src="https://img.shields.io/badge/licence-MIT-2b2118?style=flat-square">
+</p>
+
+<samp>
+<b style="color:#8a9bab">adrenaline</b> &nbsp;→&nbsp;
+<b style="color:#c2708a">semiquinone</b> &nbsp;→&nbsp;
+<b style="color:#b2182b">adrenochrome</b> &nbsp;→&nbsp;
+<b style="color:#d9a441">adrenolutin</b> &nbsp;→&nbsp;
+<b style="color:#2b2118">dark products</b>
+</samp>
+
+</div>
+
+---
+
+Adrenaline left in the air turns pink, then red, then brown. Vulpian noticed it in
+1856. Green and Richter named the red compound in 1937. Hoffer, Osmond and Smythies
+built a theory of psychosis on it in 1950s Saskatchewan, and the theory did not
+survive. The compound stayed — as a stabilised haemostatic drug, as the basis of a
+superoxide dismutase assay cited thousands of times, and as a genuinely unresolved
+piece of redox biology.
+
+This repository maps what is still open, and separates the questions a simulation
+can answer from the ones that need a bench.
+
+> **This is not about the conspiracy theory.** Adrenochrome is an ordinary oxidation
+> product of adrenaline. There is no evidence anyone has ever obtained it from
+> people, and the chemistry here is part of why: it is unstable, it sits at
+> picomolar levels in plasma if it is there at all, and a human adrenal gland holds
+> a few milligrams of the precursor. No preparation method, dose, route or source
+> appears anywhere in this repository. Nothing here is medical advice.
+
+**→ Read the full map: [`Open-Questions.md`](Open-Questions.md)**
+
+---
+
+## Three findings that came out of running the numbers
+
+Everything below is arithmetic on *other people's published measurements*, carried
+forward through a lumped kinetic model. No new experiment. The point of the exercise
+is that the published numbers do not all agree with each other.
+
+### 1. Two published extinction coefficients cannot both be right
+
+Closing the mass balance on the 2023 alkaline kinetic run requires adrenolutin's
+molar absorptivity at 347 nm to be about **3 520 M⁻¹cm⁻¹**. The same research group
+reports **140 000 M⁻¹cm⁻¹** at 311 nm.
+
+<div align="center">
+
+| | value | source |
+|---|---|---|
+| ε₃₄₇ derived from mass balance | **3 522** M⁻¹cm⁻¹ *(3 351 – 3 693)* | this repo |
+| ε₃₁₁ as reported | **140 000** M⁻¹cm⁻¹ | J Appl Spectrosc **89**:905 |
+| ratio | **39.8 ×** | |
+
+</div>
+
+Band ratios do not cover a factor of forty. Reconciling them would need only ~2.5%
+of the adrenaline to finish as adrenolutin, which the group's own chromatography
+contradicts. Decades of 347 nm assay work sit on top of this.
+
+### 2. The 1958–63 "no adrenochrome in blood" results settle nothing
+
+They are cited as though the question was closed. The arithmetic says the assay
+could not have answered it either way.
+
+<div align="center">
+
+| | concentration | |
+|---|---|---|
+| predicted plasma steady state | **9 – 181 pM** | from the published rate law at pH 7.4 |
+| 1963 NIMH detection limit | **112 nM** | **~2 850× too insensitive** |
+| modern LC-MS/MS, *stable derivative* | **0.63 nM** | only **16×** short — 1.2 orders, not four |
+
+</div>
+
+The asymmetry is the interesting part: the stable derivative is quantified in human
+plasma as a matter of routine, and the parent compound never has been. Nobody
+appears to have tried with a modern instrument.
+
+![pH scaling](results/fig3_ph_scaling.png)
+
+### 3. The published colour sequence demands a longer-lived adrenochrome than the patent allows
+
+This one was not expected. Feeding the published rate constants into the cascade and
+rendering the result through the CIE 1931 observer, **the red never appears** —
+peak redness reaches CIELAB *a** of only 1.6 in the assay buffer and 4.0 at pH 7–8.
+
+Holding the pH 7–8 formation rate fixed and asking how long adrenochrome must survive
+to produce the reported pink → orange → red → brown sequence:
+
+<div align="center">
+
+| target redness | required t½(adrenochrome) | vs. formation half-life |
+|---|---|---|
+| a* ≥ 5 | 50 min | 0.18 × |
+| **a\* ≥ 15** | **287 min (4.8 h)** | **1.03 ×** |
+| a* ≥ 30 | 78 h | 16.8 × |
+
+</div>
+
+The 1943 Liège patent puts adrenochrome's lifetime near physiological conditions at
+**35 minutes**. The colour needs about **eight times that**. One of the two is wrong,
+or they are measuring different endpoints.
+
+![colour strips](results/fig5_colour_strips.png)
+
+The parameter plane shows where a visible red is possible at all. Both documented
+regimes sit outside it.
+
+![red regime](results/fig6_red_regime.png)
+
+---
+
+## And one result about method
+
+A rising absorbance curve at a single wavelength cannot count the steps in the
+mechanism it came from. Fitting sequential chains of varying length to a simulated
+347 nm trace with 2% noise:
+
+<div align="center">
+
+| hidden steps | RMSE | × the noise |
+|:---:|:---:|:---:|
+| 1 | 0.01516 | 1.84 |
+| 2 | 0.01116 | 1.36 |
+| 3 | 0.00940 | 1.14 |
+| 5 | 0.00817 | 0.99 |
+| 8 | 0.00802 | 0.98 |
+
+</div>
+
+One step is distinguishable. **Three, five and eight are not** — the RMSEs span only
+1.17×, all at or below the noise floor. Two careful laboratories watching the same
+colour develop could report different mechanisms, and neither be careless. That is a
+formal explanation for a reproducibility failure that is usually explained with
+much more dramatic machinery.
+
+![identifiability](results/fig2_identifiability.png)
+
+---
+
+## The honest part
+
+A document like this has one standard failure mode: promising that computation can
+answer questions it cannot. So every question in [`Open-Questions.md`](Open-Questions.md)
+carries an explicit verdict.
+
+<div align="center">
+
+| verdict | meaning |
+|---|---|
+| **Computable** | a simulation produces a number that changes what a careful reader believes |
+| **Partly computable** | narrows the possibilities, cannot close the question |
+| **Consistency check only** | tests whether the literature hangs together — valuable, but it tests papers, not nature |
+| **Lab only** | no amount of computation helps |
+
+</div>
+
+> **A docking score is not evidence of a drug effect.** Docking ranks poses, badly,
+> with scoring functions fitted to training sets that look nothing like small
+> redox-active quinones. Where this repository says "computable" about a binding
+> question, it means free-energy methods with error bars against a known positive
+> control — and even then the output is a hypothesis to be tested, not a finding.
+
+Six things on the list need a laboratory and will not yield to any amount of compute:
+detecting the compound in human plasma, characterising the dark polymer, measuring
+decomposition products across pH, establishing whether it binds anything in the
+brain, determining whether carbazochrome works, and definitively settling the
+extinction coefficient.
+
+---
+
+## The three most worth doing now
+
+1. **Resolve the extinction-coefficient conflict.** The contradiction is demonstrated here at zero cost; a TD-DFT oscillator strength would adjudicate it for perhaps $50–200 of cloud compute.
+2. **Point a modern mass spectrometer at the parent compound in plasma.** A lab job, and the single most informative experiment available.
+3. **Settle whether adrenochrome is a real substrate for the glutathione transferases that handle aminochrome.** The one place where structure-based computation genuinely earns its keep.
+
+---
+
+## What is in here
+
+```
+.
+├── Open-Questions.md          the full map — nine questions, ranked, each with
+│                              evidence, sources, and a simulation verdict
+├── code/
+│   ├── common.py              constants loader, plot style, CIE 1931 → sRGB
+│   ├── kinetics.py            cascade model, ε inference, identifiability
+│   ├── ph_scaling.py          pH 10.65 → 7.4, plasma steady state, detection limits
+│   └── colour.py              spectra → transmittance → CIELAB → rendered colour
+├── data/
+│   └── literature_constants.json   every number used, each with its paper and DOI
+└── results/                   figures (PNG + SVG) and machine-readable JSON
+```
+
+Every physical constant the models use lives in
+[`data/literature_constants.json`](data/literature_constants.json) with its source
+attached, so any number in any figure can be traced to a paper. Values that are
+disputed in the literature — adrenaline's pKa, adrenolutin's ε — are stored with the
+dispute recorded rather than silently resolved.
+
+## Running it
+
+```bash
+pip install -r requirements.txt
+cd code
+python kinetics.py      # writes fig1, fig2, kinetics_results.json
+python ph_scaling.py    # writes fig3, ph_scaling_results.json
+python colour.py        # writes fig4, fig5, fig6, colour_results.json
+```
+
+Pure numpy / scipy / matplotlib. No chemistry packages, no GPU, under a minute end
+to end. `kinetics.py` must run before `colour.py`, which reads the derived ε from
+its output.
+
+## What these numbers do not show
+
+Anything about what adrenochrome does in a person. The model has no metal catalysis,
+no enzymes, no ascorbate, no glutathione and no protein binding. Band widths in the
+colour model are assumed, not measured, and the rendered **hue** should not be
+trusted beyond "warm orange to red" — though the redness *magnitudes*, which drive
+every conclusion, are much less sensitive to that assumption.
+
+It is a consistency engine for the literature, not a simulation of biology. Where it
+disagrees with a published paper, the most likely explanation remains that the model
+is too simple. The second most likely is that one of the published numbers is wrong,
+and the point of the exercise is that in at least one case the second explanation
+looks hard to avoid.
+
+### What was not feasible
+
+Local TD-DFT: no quantum chemistry package was installed and PySCF has no Windows
+wheels. The two planned calculations — adrenolutin's oscillator strength and
+adrenochrome's reduction potential — remain **costed plans**, around $100–250 of
+cloud compute between them.
+
+One correction to any claim of novelty: **TD-DFT spectra of these compounds already
+exist** (J Appl Spectrosc **85**:1107, 2019). The gap is not that nobody has run a
+calculation — it is that nobody has used one to adjudicate the extinction-coefficient
+conflict. A PubMed search for `adrenochrome AND density functional theory` returns
+three hits, none about adrenochrome's own electronic structure. Thin, but not empty.
+
+---
+
+## Sources
+
+Full citations with DOI links are in [`Open-Questions.md`](Open-Questions.md). The
+work this leans on most heavily:
+
+- **Mal'tseva / Ivanova et al.** (2023) — the quantitative backbone. [10.3390/antiox12081530](https://doi.org/10.3390/antiox12081530)
+- **Macarthur et al.** (2000) — adrenochromes measured in rat plasma in septic shock. [10.1073/pnas.97.17.9753](https://doi.org/10.1073/pnas.97.17.9753)
+- **Giulivi & Cadenas** (1998) — "extremely slow or nonexistent at physiological pH". [10.1016/s0891-5849(98)00027-6](https://doi.org/10.1016/s0891-5849(98)00027-6)
+- **Matthews, Henderson & Campbell** (1985) — >80% of adrenaline catabolism by stimulated neutrophils. [10.1016/s0022-2828(85)80133-4](https://doi.org/10.1016/s0022-2828(85)80133-4)
+- **Baez et al.** (1997) — adrenochrome is a poor GST M2-2 substrate; aminochrome is not. [10.1042/bj3240025](https://doi.org/10.1042/bj3240025)
+- **Misra & Fridovich** (1972) — ε₄₈₀ and the SOD assay. [10.1016/S0021-9258(19)45228-9](https://doi.org/10.1016/S0021-9258(19)45228-9)
+
+Colour rendering uses the Wyman, Sloan & Shirley (2013) analytic fit to the CIE 1931
+2° observer — [JCGT 2(2):1](https://jcgt.org/published/0002/02/01/).
+
+---
+
+<div align="center">
+<sub>
+
+Research notes. Not medical advice. No preparation method, dose, route of
+administration or source appears in this repository or its code.
+
+MIT licensed · figures are CC BY 4.0 · the underlying papers belong to their publishers
+
+</sub>
+</div>

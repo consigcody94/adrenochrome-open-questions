@@ -1,0 +1,107 @@
+{
+  "pure_species_colours": {
+    "adrenaline": "#fff9f4",
+    "adrenochrome": "#ffa35c",
+    "adrenolutin": "#fffaf2",
+    "dark": "#ebb882"
+  },
+  "regime_alkaline": {
+    "k_form_per_s": 0.0033131999999999997,
+    "adrenochrome_halflife_s": 10.0,
+    "adrenolutin_halflife_s": 3600.0,
+    "max_a_star": 1.61,
+    "colour_at_start": "#fff9f4",
+    "colour_at_quarter": "#fff5ec",
+    "colour_at_end": "#fff4e8"
+  },
+  "regime_neutral": {
+    "k_form_per_s": 4.1414999999999996e-05,
+    "adrenochrome_halflife_s": 2100.0,
+    "adrenolutin_halflife_s": 21600.0,
+    "max_a_star": 3.96,
+    "colour_at_start": "#fff9f4",
+    "colour_at_quarter": "#ffe8d3",
+    "colour_at_end": "#f3c394"
+  },
+  "regime_demanded": {
+    "k_form_per_s": 4.1414999999999996e-05,
+    "adrenochrome_halflife_s": 17400.0,
+    "adrenolutin_halflife_s": 21600.0,
+    "max_a_star": 15.54,
+    "colour_at_start": "#fff9f4",
+    "colour_at_quarter": "#ffcfa8",
+    "colour_at_end": "#fdc495"
+  },
+  "red_regime": {
+    "note": "peak CIELAB a* over the whole time course, illuminant E, 1 cm, 260 uM starting adrenaline",
+    "a_star_at_alkaline_point": 1.61,
+    "a_star_at_neutral_point": 3.96
+  },
+  "red_threshold_at_neutral_pH": {
+    "formation_halflife_s": 16736.6,
+    "thresholds": {
+      "a_star_5": {
+        "adrenochrome_halflife_s": 3002.8,
+        "as_fraction_of_formation_halflife": 0.179
+      },
+      "a_star_15": {
+        "adrenochrome_halflife_s": 17216.9,
+        "as_fraction_of_formation_halflife": 1.029
+      },
+      "a_star_30": {
+        "adrenochrome_halflife_s": 281473.9,
+        "as_fraction_of_formation_halflife": 16.818
+      }
+    }
+  },
+  "concentration_needed_for_red": {
+    "note": "same kinetics, same peak moment, path length scaled as a proxy for concentration; the published run was 0.26 mM",
+    "scan": {
+      "260_uM_adrenaline": {
+        "a_star": 15.5,
+        "L_star": 88.8
+      },
+      "520_uM_adrenaline": {
+        "a_star": 27.7,
+        "L_star": 80.7
+      },
+      "1040_uM_adrenaline": {
+        "a_star": 43.5,
+        "L_star": 69.7
+      },
+      "2080_uM_adrenaline": {
+        "a_star": 57.1,
+        "L_star": 57.2
+      },
+      "4160_uM_adrenaline": {
+        "a_star": 62.1,
+        "L_star": 43.7
+      }
+    }
+  },
+  "band_width_sensitivity": {
+    "note": "the DEPTH of colour follows from the published epsilon; the HUE also depends on the band width, which is assumed, not measured",
+    "cases": {
+      "fwhm_80_nm": {
+        "hex": "#ffc472",
+        "a_star": 21.7,
+        "b_star": 52.3
+      },
+      "fwhm_110_nm": {
+        "hex": "#ffa35c",
+        "a_star": 34.2,
+        "b_star": 53.7
+      },
+      "fwhm_150_nm": {
+        "hex": "#ff8253",
+        "a_star": 39.7,
+        "b_star": 44.9
+      },
+      "fwhm_200_nm": {
+        "hex": "#da6c52",
+        "a_star": 35.0,
+        "b_star": 32.0
+      }
+    }
+  }
+}
