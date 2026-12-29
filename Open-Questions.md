@@ -136,6 +136,29 @@ This argument is crude — band widths vary, and two overlapping transitions can
 share intensity — but it is independent of the kinetics, and it points the same
 way.
 
+**What the original source actually says.** Heacock and Mahon prepared pure
+crystalline adrenolutin and characterised it
+([Can J Chem 36:1550, 1958](https://doi.org/10.1139/v58-226), open access, read
+in full). Four things from it bear directly on this question:
+
+- They do **not** report their own extinction coefficients. They state that their
+  UV and visible spectra "corresponded well with those previously published",
+  citing **Lund, *Acta Pharmacol. Toxicol.* 5, 75 and 121 (1949)**. So the
+  canonical absorption data for adrenolutin traces back to a 1949 paper. That
+  paper is not in PubMed and is not openly available; it was not read here, and
+  the trail for the classical ε ends there.
+- "**In alkaline solution the molecule existed in the phenoxide ion form.**" This
+  is a primary-source confirmation of the caveat above: the alkaline measurements
+  are of an anion, not of neutral adrenolutin.
+- The compound's analytical value is **fluorimetric**, not absorptiometric:
+  excitation at 405 nm, emission at 490 nm in acetone, and 515 nm in alkali. The
+  whole trihydroxyindole family of catecholamine assays is built on measuring
+  adrenolutin's fluorescence. That is a weak argument but it points the same way
+  as the others — a compound with ε ≈ 140 000 would give ample sensitivity by
+  absorbance alone, and the field did not take that route.
+- Adrenolutin is a **bright yellow** crystalline solid, consistent with the gold
+  in the colour cascade and with the "lemon hue" of the alkaline solution.
+
 **Why it stopped there.** Nobody appears to have cross-checked the two papers
 against each other. Extinction coefficients for unstable compounds are notoriously
 hard: you cannot weigh out a standard of something that decomposes while you weigh
@@ -629,6 +652,8 @@ hazard of a document like this:
 
 Primary literature cited above, with links:
 
+- Heacock RA, Mahon ME. [The chemistry of the "aminochromes", Part II: the preparation, paper chromatography, and spectroscopic properties of pure adrenolutin; the infrared spectrum of adrenochrome](https://doi.org/10.1139/v58-226). *Can J Chem* 36:1550 (1958). Open access; read in full. The source of the phenoxide-in-alkali statement and the fluorescence maxima.
+- Lund A. *Acta Pharmacol Toxicol* 5, 75 and 121 (1949). The original UV/visible spectra of adrenolutin, to which Heacock and Mahon defer. **Not accessible and not read**; listed because the classical extinction coefficients trace to it and anyone settling Q1 will need it.
 - Macarthur H, Westfall TC, Riley DP, Misko TP, Salvemini D. [Inactivation of catecholamines by superoxide gives new insights on the pathogenesis of septic shock](https://doi.org/10.1073/pnas.97.17.9753). *PNAS* 97:9753 (2000).
 - Giulivi C, Cadenas E. [Oxidation of adrenaline by ferrylmyoglobin](https://doi.org/10.1016/s0891-5849(98)00027-6). *Free Radic Biol Med* 25:175 (1998).
 - Matthews SB, Henderson AH, Campbell AK. [The adrenochrome pathway: the major route for adrenalin catabolism by polymorphonuclear leucocytes](https://doi.org/10.1016/s0022-2828(85)80133-4). *J Mol Cell Cardiol* 17:339 (1985).
