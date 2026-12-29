@@ -275,6 +275,29 @@ of 0.20 µg/L is 40% of the top of that range: **the best assay of the era sat
 inside the window it was trying to measure**, which is its own comment on the
 period's plasma catecholamine literature.
 
+**His earlier thesis says it even more plainly, about himself.** Millar's 1956
+Edinburgh thesis used the ethylenediamine condensation method and states its
+sensitivity as **1 µg per litre of blood**. He then reports, for twenty-two
+normal adults:
+
+> "The mean of the estimated adrenaline levels was **0.09 µg per litre** of
+> plasma (S.D. 0.12) with extremes of **-0.14** and 0.32 µg per litre."
+
+A mean an order of magnitude below the method's own stated floor, with a
+**negative** extreme, which is what happens when the blank exceeds the sample.
+On the same samples the apparent noradrenaline mean was 2.66 µg/L, and Millar
+adds, about his own data:
+
+> "There is suggestive evidence [...] that the fluorescence estimated as
+> noradrenaline in plasma is produced by one or more other substances."
+
+So the two leading plasma catecholamine methods of the period, in the hands of
+the same careful worker, both returned values at or below their own detection
+limits, and he flagged the larger signal as probably not the analyte at all.
+**That is the state of the art against which "adrenochrome was never found in
+blood" was recorded.** The negative result is not evidence about adrenochrome;
+it is evidence about 1950s plasma assays.
+
 **Why it stopped there.** Because the assay could not have worked. Carrying the
 published alkaline rate constant down to pH 7.4 on the phenolate-fraction rate law
 gives an autoxidation half-life of 1.9 h (pKa 8.6), 8.6 h (9.3) or 36.6 h (10.0) 
