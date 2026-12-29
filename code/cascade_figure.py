@@ -123,19 +123,26 @@ def main():
     fig.text(0.0, 0.30, "WHAT THE NUMBERS SAY WHEN YOU RUN THEM FORWARD",
              fontsize=9.5, color=ACCENT, fontweight="bold", va="bottom")
 
+    # These three replaced an earlier set that advertised 40x, 2 850x and 8x.
+    # All three of those were withdrawn: the 40x extinction-coefficient
+    # conflict dissolved once the 2022 source was read in full, the 2 850x
+    # detection-limit shortfall came from a 1963 C&EN remark rather than a
+    # primary source and was wrong by 100x, and the 8x figure was framed
+    # against a "patent" that turned out to be Green and Richter 1937. The
+    # three below are the current, sourced numbers.
     findings = [
-        ("40×",
-         "Two published extinction\ncoefficients for adrenolutin\ndisagree by "
-         "a factor of forty.",
-         C_ADRENOLUTIN),
-        ("2 850×",
-         "The 1963 assay that found no\nadrenochrome in blood was that\nfar "
-         "below the predicted level.",
-         C_ADRENOCHROME),
-        ("8×",
-         "The reported colour sequence\nneeds adrenochrome to last\neight "
-         "times the patent's figure.",
+        ("73×",
+         "Green and Richter's 35 minutes\nagainst Heacock and Mattok's\nrate "
+         "law, same conditions.",
          ACCENT),
+        ("28×",
+         "How far the era's best assay sat\nbelow the level this chemistry\n"
+         "predicts. Range 6x to 121x.",
+         C_ADRENOCHROME),
+        ("235×",
+         "How much less active the famous\nprotective enzyme is on\n"
+         "adrenochrome than aminochrome.",
+         C_ADRENOLUTIN),
     ]
     fy, fh, fw = 0.03, 0.235, 0.30
     for i, (big, text, col) in enumerate(findings):

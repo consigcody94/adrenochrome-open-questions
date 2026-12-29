@@ -184,9 +184,10 @@ def main():
              fontsize=17, color=INK, family="serif", fontweight="bold",
              va="bottom", transform=fig.transFigure)
     fig.text(0.0, -0.09,
-             "The 1963 assay sat ~2,850x above the level this chemistry "
-             "predicts. A modern method for the stable derivative is only "
-             "16x above it.",
+             "The era's best assay sat 6x to 121x above the level this "
+             "chemistry predicts, about 28x at mid-range (Millar 1959 thesis, "
+             "p.44). An earlier version of this figure said 2,850x, which came "
+             "from a 1963 C&EN remark and was wrong by 100x.",
              fontsize=8.6, color=MUTED, va="top", transform=fig.transFigure)
     save(fig, "fig3_ph_scaling")
     plt.close(fig)
