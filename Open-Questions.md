@@ -169,7 +169,7 @@ A report whose subject is numbers propagating without their conditions
 propagated one.
 
 **What survives, and is stronger than before.** The same paper independently
-confirms this document's third computational result. Its conclusion is that
+confirms this document's third computational result. Its conclusion is that,
 because several products absorb at 347 nm, "observing the optical density at
 only that wavelength can give only qualitative, not quantitative information
 about the system", and that therefore the single-wavelength method "does not
@@ -177,6 +177,28 @@ permit quantitative comparison of the antioxidant activity of different
 substances". That was reached here by a different route, from parameter
 identifiability on synthetic curves, and it is the one finding in this document
 that a primary source reached first and agrees with.
+
+**And the naming confusion runs right through the assay itself.** Sirota's
+standard superoxide-dismutase method, used widely enough to have its own
+methodological literature, describes itself as "the spectrophotometric method of
+the registration of **adrenochrome**, the final product of adrenaline autoxidation,
+**at 347 nm**"
+([Biomed Khim / PBMC 59:399, 2013](https://pubmed.ncbi.nlm.nih.gov/24009317/)).
+But adrenochrome's own bands are near **303 and 480 nm**; 347 nm is the
+**adrenolutin** band, and adrenolutin is the rearrangement product one step
+further on. At the pH 9.7 to 10.5 carbonate buffers these assays use, hydroxide
+catalysis of that rearrangement is fast (Q4), so adrenolutin is exactly what one
+would expect to accumulate.
+
+So an assay named for adrenochrome may be measuring its successor, and the
+"final product of adrenaline autoxidation" is at best a loose description of a
+band with three contributors. This is flagged rather than asserted: the primary
+methodological paper (Sirota 1999) has not been read for this document, and it is
+possible the usage is a deliberate shorthand rather than a misassignment. Either
+way, anyone reading the SOD literature should not assume the word adrenochrome
+there refers to the red compound this document is about. **This is a third thing
+the TD-DFT calculation would settle**, since computed spectra for adrenochrome
+and adrenolutin separately would say outright which one owns 347 nm.
 
 **What is still genuinely open.** Adrenolutin's extinction coefficient as an
 isolated compound, which is what an assay would need for calibration, is still
