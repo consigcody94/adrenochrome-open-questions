@@ -1,0 +1,96 @@
+{
+  "caveat": "Descriptors describe a molecule, not a drug effect. Nothing here bears on whether carbazochrome works; that is a clinical question.",
+  "compounds": {
+    "adrenaline": {
+      "formula": "C9H13NO3",
+      "mw": 183.21,
+      "clogp": 0.35,
+      "tpsa": 72.7,
+      "hbd": 4,
+      "hba": 4,
+      "rotatable_bonds": 3,
+      "aromatic_rings": 1,
+      "heavy_atoms": 13,
+      "fraction_csp3": 0.333,
+      "role": "the starting material",
+      "smiles": "CNC[C@H](O)c1ccc(O)c(O)c1"
+    },
+    "adrenochrome": {
+      "formula": "C9H9NO3",
+      "mw": 179.17,
+      "clogp": -0.75,
+      "tpsa": 57.6,
+      "hbd": 1,
+      "hba": 4,
+      "rotatable_bonds": 0,
+      "aromatic_rings": 0,
+      "heavy_atoms": 13,
+      "fraction_csp3": 0.333,
+      "role": "the red, unstable",
+      "smiles": "CN1CC(C2=CC(=O)C(=O)C=C21)O"
+    },
+    "adrenolutin": {
+      "formula": "C9H9NO3",
+      "mw": 179.17,
+      "clogp": 1.3,
+      "tpsa": 65.6,
+      "hbd": 3,
+      "hba": 3,
+      "rotatable_bonds": 0,
+      "aromatic_rings": 2,
+      "heavy_atoms": 13,
+      "fraction_csp3": 0.111,
+      "role": "the gold rearrangement product",
+      "smiles": "Cn1cc(O)c2cc(O)c(O)cc21"
+    },
+    "carbazochrome": {
+      "formula": "C10H12N4O3",
+      "mw": 236.23,
+      "clogp": -1.29,
+      "tpsa": 108.0,
+      "hbd": 3,
+      "hba": 5,
+      "rotatable_bonds": 1,
+      "aromatic_rings": 0,
+      "heavy_atoms": 17,
+      "fraction_csp3": 0.3,
+      "role": "the stable medicine",
+      "smiles": "CN1CC(O)C2=CC(=O)C(=NNC(N)=O)C=C12"
+    },
+    "aminochrome": {
+      "formula": "C8H7NO2",
+      "mw": 149.15,
+      "clogp": -0.06,
+      "tpsa": 46.2,
+      "hbd": 1,
+      "hba": 3,
+      "rotatable_bonds": 0,
+      "aromatic_rings": 0,
+      "heavy_atoms": 11,
+      "fraction_csp3": 0.25,
+      "role": "the dopamine analogue",
+      "smiles": "C1CNC2=CC(=O)C(=O)C=C21"
+    },
+    "dopamine": {
+      "formula": "C8H11NO2",
+      "mw": 153.18,
+      "clogp": 0.6,
+      "tpsa": 66.5,
+      "hbd": 3,
+      "hba": 3,
+      "rotatable_bonds": 2,
+      "aromatic_rings": 1,
+      "heavy_atoms": 11,
+      "fraction_csp3": 0.25,
+      "role": "for comparison",
+      "smiles": "NCCc1ccc(O)c(O)c1"
+    }
+  },
+  "isomer_check": {
+    "adrenochrome_formula": "C9H9NO3",
+    "adrenolutin_formula": "C9H9NO3",
+    "same_formula": true,
+    "carbazochrome_formula": "C10H12N4O3",
+    "mw_difference_ac_vs_carbazochrome": 57.06
+  }
+}

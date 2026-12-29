@@ -25,7 +25,7 @@ from matplotlib.patches import Rectangle
 from scipy.integrate import solve_ivp
 
 from common import (
-    MUTED,
+    MUTED, PAPER, RULE,
     ACCENT,
     C_ADRENALINE,
     C_ADRENOCHROME,
@@ -251,30 +251,46 @@ def main():
             _, lab = colours_along(y)
             redness[i, j] = lab[:, 1].max()
 
-    fig, ax = plt.subplots(figsize=(7.4, 5.0))
+    fig, ax = plt.subplots(figsize=(8.2, 5.4))
     pcm = ax.pcolormesh(form_half, ac_half, redness, shading="auto",
                         cmap="RdPu", vmin=0)
     cs = ax.contour(form_half, ac_half, redness, levels=[5, 15, 30],
-                    colors=INK, linewidths=0.9, alpha=0.8)
-    ax.clabel(cs, fmt=lambda v: f"a* = {v:.0f}", fontsize=8)
+                    colors=INK, linewidths=1.0, alpha=0.65)
+    ax.clabel(cs, fmt=lambda v: f" $a^*$ {v:.0f} ", fontsize=8.4,
+              inline_spacing=2, colors=INK)
     ax.set_xscale("log")
     ax.set_yscale("log")
     ax.set_xlabel("half-life for making adrenochrome (s)")
     ax.set_ylabel("half-life of adrenochrome (s)")
-    ax.set_title("How red the reddest moment gets")
+    ax.set_title("How red the reddest moment gets", loc="left")
     fig.colorbar(pcm, ax=ax, label="peak CIELAB $a^*$")
 
-    for lbl, p, mk in (
-        ("pH 10.65 assay", alk, "o"),
-        ("pH 7-8 vial", neu, "s"),
+    # the two documented regimes, and the one the reported colours demand,
+    # each with the colour the model actually renders at that point
+    for lbl, p, mk, dx, dy in (
+        ("pH 10.65 assay", alk, "o", 9, 10),
+        ("pH 7-8 vial, patent $t_{1/2}$", neu, "s", -10, 11),
+        ("what the reported\ncolours demand", demanded, "D", 10, -26),
     ):
         x = np.log(2) / p["k_form"]
-        y = np.log(2) / p["k5"]
-        ax.plot([x], [y], mk, color=INK, ms=8, mfc="none", mew=1.8)
-        ax.annotate(lbl, xy=(x, y), xytext=(8, 8), textcoords="offset points",
-                    fontsize=9, color=INK, fontweight="bold")
-    ax.annotate("no visible red,\nwhatever you wait",
-                xy=(2e4, 3.0), fontsize=9, color=ACCENT, ha="center")
+        yv = np.log(2) / p["k5"]
+        t_, y_ = trajectory(p["k_form"], p["k5"], p["k6"],
+                            5.0 * max(x, yv), n=80)
+        c_, lab_ = colours_along(y_)
+        swatch = c_[int(np.argmax(lab_[:, 1]))]
+        ax.plot([x], [yv], mk, color=INK, ms=9, mfc=swatch, mew=1.6,
+                zorder=6)
+        ha = "left" if dx > 0 else "right"
+        ax.annotate(f"{lbl}\n$a^*$ = {lab_[:,1].max():.0f}",
+                    xy=(x, yv), xytext=(dx, dy),
+                    textcoords="offset points", fontsize=8.8, color=INK,
+                    fontweight="bold", ha=ha, linespacing=1.35, zorder=7,
+                    bbox=dict(boxstyle="round,pad=0.35", fc=PAPER,
+                              ec=RULE, lw=0.8, alpha=0.94))
+    ax.annotate("no visible red,\nwhatever you wait", xy=(6e4, 2.2),
+                fontsize=9, color=MUTED, ha="center", style="italic")
+    ax.annotate("red piles up", xy=(45, 9e3), fontsize=9, color="#f7e9f0",
+                ha="center", fontweight="bold")
     ax.grid(visible=False)
     despine(ax, keep=("left", "bottom"))
     save(fig, "fig6_red_regime")

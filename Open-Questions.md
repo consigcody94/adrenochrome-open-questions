@@ -100,9 +100,41 @@ other. Running the published rate law forward for 180 s consumes 44.9% of the
 adrenaline. If essentially all of it becomes adrenolutin, closing the mass balance
 against the measured absorbance requires ε₃₄₇ ≈ **3 522 M⁻¹cm⁻¹** (range
 3 351–3 693 over the stated error). That is **40× smaller** than the reported 311 nm
-figure. Band ratios between 311 and 347 nm cannot plausibly cover a factor of 40.
+figure. Band ratios cannot plausibly cover a factor of 40: 347 nm lies *between*
+the two reported maxima, 36 nm above one and 26 nm below the other, so it sits in
+the overlap of two bands of ε ≈ 130 000–140 000, not in a trough beyond them. Even
+a deep minimum between two such bands would leave several tens of thousands.
 The alternative is that only ~2.5% of the adrenaline ends as adrenolutin — which
 the group's own chromatography does not support.
+
+Put most carefully, the claim is not that any one number is wrong. It is that
+**three published numbers cannot all be right at once**: the rate constant
+(13.2 M⁻¹s⁻¹), the absorbance change (ΔA₃₄₇ = 0.411 in 180 s), and the molar
+absorptivity (~10⁵ near 347 nm). Any two of them fix the third, and the third
+then contradicts what was published. That is a conflict internal to one group's
+own work, which is what makes it checkable rather than a matter of opinion.
+
+**How much the starting concentration could move this.** The paper's methods give
+"0.2 mL of a 0.1% solution of epinephrine hydrochloride" made up to 4.26 mL. Read
+as 1 g/L of the hydrochloride salt (MW 219.66) that is 2.14 × 10⁻⁴ M; read as 1 g/L
+expressed as free base (MW 183.21) it is 2.56 × 10⁻⁴ M. The wording favours the
+salt. Both were carried through: the derived ε₃₄₇ is 4 283 or 3 572 M⁻¹cm⁻¹, and the
+discrepancy with the reported figure is **33× or 39×**. The ambiguity is worth
+17% and changes nothing that matters.
+
+**A sanity check that needs no computer at all.** Turn the reported ε into an
+oscillator strength. For a Gaussian band, f ≈ ε_max × FWHM × 4.6 × 10⁻⁹; at a
+typical organic band width of 4 500 cm⁻¹, ε = 140 000 implies **f ≈ 2.9**, and
+ε = 3 500 implies f ≈ 0.07. An oscillator strength near 3 in one band of a
+bicyclic molecule with ten heavy atoms in its ring system would be remarkable.
+For scale: indole and tryptophan absorb at 280 nm with ε ≈ 5 500; the largest
+ε values in common use belong to far bigger chromophores — chlorophyll *a*'s
+Soret band at ≈ 111 000, cyanine dyes at 150 000–250 000, each with a much more
+extended conjugated system than a trihydroxyindole has. A small indole with an
+ε above chlorophyll's would be an outlier of a kind that does not go unremarked.
+This argument is crude — band widths vary, and two overlapping transitions can
+share intensity — but it is independent of the kinetics, and it points the same
+way.
 
 **Why it stopped there.** Nobody appears to have cross-checked the two papers
 against each other. Extinction coefficients for unstable compounds are notoriously
@@ -119,7 +151,14 @@ positive answer needs TD-DFT (ωB97X-D/def2-TZVP with a continuum solvent, sever
 tautomers) — a few hundred CPU-hours, perhaps $50–200 of cloud compute. **What it
 would not prove:** a computed oscillator strength within a factor of two is a good
 result for this class of molecule, so TD-DFT can tell 3 500 from 140 000, but it
-cannot replace a measurement if the true answer is, say, 8 000.
+cannot replace a measurement if the true answer is, say, 8 000. **One further
+caveat that applies to any calculation here:** adrenolutin is a trihydroxyindole,
+and the measurements in question were made in alkali, where it is very likely at
+least singly deprotonated. A calculation on the neutral molecule is therefore not
+strictly a calculation of the species that was measured. Deprotonating a phenol
+usually shifts a band to the red and raises its intensity somewhat — but not by a
+factor of forty, which is why the order-of-magnitude question survives the
+ambiguity even though a precise ε does not.
 
 ---
 
@@ -183,6 +222,18 @@ on acidification. Adrenochrome's visible band is at ~480 nm with ε ≈ 4 020 M�
 ([Misra & Fridovich, 1972](https://doi.org/10.1016/S0021-9258(19)45228-9)); adrenolutin's
 is in the UV. The dark end is generally taken to be a melanin-like polymer, by
 analogy with the well-characterised dopamine → aminochrome → neuromelanin route.
+
+**The one external check the colour model passes.** The forward model here takes
+published extinction coefficients and published rate constants, runs the cascade,
+and pushes the resulting transmittance through the CIE 1931 observer. Nothing in
+that chain is fitted to any observed colour. Run at pH 10.65 it predicts that the
+red never appears: peak CIELAB a* reaches only 1.6, and the solution is dominated
+throughout by adrenolutin's yellow. The paper that supplied the rate constants
+describes exactly that solution as having a **"lemon hue"**. The agreement is
+qualitative, and one matched adjective is not a validation of the whole model —
+but it is an independent observable the model was not built to reproduce, and it
+got it right. The same model run at pH 7–8 is what fails to reproduce the reported
+red, which is the finding below.
 
 **Where the record stops.** The dark material has never been properly characterised
 for the adrenaline branch specifically. Solano, Hearing and García-Borrón note

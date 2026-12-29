@@ -21,7 +21,7 @@ is long established, so if the method reproduces that, the same method applied
 to adrenolutin can be believed to within the factor of 40 at issue.
 
 Method: RDKit ETKDG + MMFF geometry, B3LYP/6-31G(d) optimisation, then
-TD-DFT at CAM-B3LYP/def2-TZVP with a PCM water continuum, 10 states.
+TD-DFT at CAM-B3LYP/def2-SVP with a PCM water continuum, 8 states.
 
 Run:  python tddft.py          (writes results/tddft_results.json)
 """
@@ -32,11 +32,11 @@ import json
 import os
 import time
 
-os.environ.setdefault("OMP_NUM_THREADS", "8")
+os.environ.setdefault("OMP_NUM_THREADS", "6")
 
 # The machine is shared; PySCF sizes its DFT grid blocks from max_memory,
 # so this is set well below free RAM rather than left at the 4 GB default.
-MAX_MEMORY_MB = 700
+MAX_MEMORY_MB = 1200
 
 import numpy as np
 from rdkit import Chem
@@ -125,11 +125,12 @@ def run_one(name, spec):
     mf2.max_memory = MAX_MEMORY_MB
     mf2 = mf2.PCM()
     mf2.with_solvent.eps = 78.3553          # water
-    mf2.with_solvent.method = "IEF-PCM"
-    print("  SCF (CAM-B3LYP/def2-TZVP, PCM water) ...", flush=True)
+    mf2.with_solvent.method = "C-PCM"
+    mf2.with_solvent.lebedev_order = 17   # ~75 tesserae/atom
+    print("  SCF (CAM-B3LYP/def2-SVP, PCM water) ...", flush=True)
     mf2.kernel()
 
-    print("  TD-DFT, 10 states ...", flush=True)
+    print("  TD-DFT, 8 states ...", flush=True)
     td = tdscf.TDDFT(mf2)
     td.nstates = 8
     td.max_memory = MAX_MEMORY_MB
@@ -199,7 +200,7 @@ def main():
 
     results = {
         "method": "RDKit ETKDG/MMFF -> B3LYP/6-31G(d) opt -> "
-                  "TD-DFT CAM-B3LYP/def2-SVP, IEF-PCM water, 8 states",
+                  "TD-DFT CAM-B3LYP/def2-SVP, C-PCM water, 8 states",
         "f_to_eps": {
             "relation": "eps_max = f / (4.32e-9 * 1.065 * FWHM)",
             "fwhm_cm1_assumed": FWHM_CM1,

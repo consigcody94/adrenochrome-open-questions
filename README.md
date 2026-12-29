@@ -153,6 +153,64 @@ much more dramatic machinery.
 
 ---
 
+## In plain English
+
+Four things came out of this that are worth stating without jargon.
+
+**1. Three published numbers cannot all be true at once.** A research group
+measured how fast adrenaline turns into a yellow compound called adrenolutin.
+Separately, they published how strongly adrenolutin absorbs light. And they
+published how much light their own solution actually absorbed during an
+experiment. Put those three together and they contradict each other by a factor
+of **33 to 39**. It is the same kind of contradiction as "I drove at sixty miles
+an hour for one hour and covered two miles" — you don't need to re-drive the
+route to know that something is wrong. You do need a lab to find out *which* of
+the three numbers is the wrong one. This appears not to have been noticed, and
+it matters because that light-absorption figure is what other people's
+measurements get converted with.
+
+**2. The famous red barely shows up when you run the chemistry forward.**
+Adrenochrome is "the red one" — that is the whole reason anyone outside
+chemistry has heard of it. But feed the published reaction rates into a model,
+convert the resulting light absorption into an actual colour the way a human eye
+would see it, and at the concentrations usually quoted the solution never really
+goes red. It goes pale orange at best. To get the red that the historical
+descriptions insist on, either the red compound has to survive about **eight
+times longer** than a 1943 patent says it does, or the old preparations were far
+more concentrated than people assume. The second explanation works: at
+millimolar concentrations the model does go red. So the likely answer is that
+the historical "blood-red" solutions were simply strong ones — which is
+reassuring, but nobody had checked.
+
+**3. Two 1950s laboratories could both have been careful and still disagreed.**
+A long-running argument about this chemistry is whether the reaction runs in
+three steps, five, or eight. Fitting all those possibilities to a single
+absorbance curve shows that **three, five and eight are indistinguishable** —
+the differences between them are smaller than ordinary experimental noise. One
+step is distinguishable; beyond that you are reading tea leaves. So two
+competent labs watching the same solution could publish different mechanisms
+without either of them being sloppy. That is a much duller explanation for a
+famous disagreement than the ones usually offered, and it is probably the right
+one.
+
+**4. "They looked for it in blood and found nothing" was never evidence.** In
+the late 1950s and early 1960s, researchers tested blood for adrenochrome, found
+none, and the theory built on it collapsed. But working out what the chemistry
+predicts the blood level would be, and comparing that against what the 1963
+assay could actually see, the assay was roughly **2 850 times too insensitive**.
+It could not have detected the predicted amount if it had been there. Even the
+best modern method is still about 16 times short. This does not mean
+adrenochrome *is* in blood — the honest position is that the question was never
+properly tested, and still has not been.
+
+**None of this is new chemistry.** Every one of these came from re-reading
+numbers other people published and checking whether they agree. That is worth
+doing and apparently had not been done, but it is arithmetic and modelling, not
+discovery. Points 1 and 4 are the ones a working scientist might actually care
+about.
+
+---
+
 ## The molecules, in three dimensions
 
 Ball-and-stick models built from real coordinates — RDKit ETKDGv3 embedding
