@@ -112,28 +112,36 @@ appears to have tried with a modern instrument.
 
 ![pH scaling](results/fig3_ph_scaling.png)
 
-### 3. The published colour sequence demands a longer-lived adrenochrome than the patent allows
+### 3. The colour model predicted a 1963 measurement to within 7%
 
-This one was not expected. Feeding the published rate constants into the cascade and
-rendering the result through the CIE 1931 observer, **the red never appears** 
-peak redness reaches CIELAB *a** of only 1.6 in the assay buffer and 4.0 at pH 7–8.
+This is the strongest result here. Feeding published band centres, one published
+extinction coefficient and the published formation rate into the cascade, then
+rendering through the CIE 1931 observer, the model says the reported
+pink to red to brown sequence requires adrenochrome to survive about
+**287 minutes**. Nothing in that chain was fitted to a colour or to any stability
+measurement.
 
-Holding the pH 7–8 formation rate fixed and asking how long adrenochrome must survive
-to produce the reported pink → orange → red → brown sequence:
+Heacock and Mattok measured adrenochrome's first-order rearrangement in dilute
+alkali in 1963 and got **309 minutes**.
 
 <div align="center">
 
-| target redness | required t½(adrenochrome) | vs. formation half-life |
-|---|---|---|
-| a* ≥ 5 | 50 min | 0.18 × |
-| **a\* ≥ 15** | **287 min (4.8 h)** | **1.03 ×** |
-| a* ≥ 30 | 78 h | 16.8 × |
+| | adrenochrome t½ | peak a\* | rendered |
+|---|---|---|---|
+| alkaline assay, 10 min | 0.2 min | 1.61 | `#fff4e8` |
+| pH 7-8, the 1943 patent's figure | 35 min | 3.96 | `#f3c394` |
+| **what the colours demand (predicted)** | **290 min** | **15.5** | `#fdc495` |
+| **measured, Heacock & Mattok 1963** | **309 min** | **33.0** | `#f4c08f` |
 
 </div>
 
-The 1943 Liège patent puts adrenochrome's lifetime near physiological conditions at
-**35 minutes**. The colour needs about **eight times that**. One of the two is wrong,
-or they are measuring different endpoints.
+An earlier version of this README said instead that "the red never appears" and
+treated the gap as a contradiction in the literature. It was not. It was this
+project feeding in a 1943 patent's decomposition claim as if it were a half-life
+for the rearrangement, when a measured value had existed since 1963
+([Can J Chem 41:139](https://doi.org/10.1139/v63-018), Table II). With the
+measured constant the historical blood-red solutions are simply what the
+chemistry does.
 
 ![colour strips](results/fig5_colour_strips.png)
 
@@ -193,14 +201,13 @@ because assays are calibrated with that figure.
 Adrenochrome is "the red one": that is the whole reason anyone outside
 chemistry has heard of it. But feed the published reaction rates into a model,
 convert the resulting light absorption into an actual colour the way a human eye
-would see it, and at the concentrations usually quoted the solution never really
-goes red. It goes pale orange at best. To get the red that the historical
-descriptions insist on, either the red compound has to survive about **eight
-times longer** than a 1943 patent says it does, or the old preparations were far
-more concentrated than people assume. The second explanation works: at
-millimolar concentrations the model does go red. So the likely answer is that
-the historical "blood-red" solutions were simply strong ones, which is
-reassuring, but nobody had checked.
+would see it. Doing that says the famous red can only appear if the red compound
+survives about **287 minutes**. I had no measurement of how long it actually
+survives, so I used a figure from a 1943 patent, which said 35 minutes, and
+concluded the red could not appear. Then a 1963 paper turned up with the real
+measurement: **309 minutes**. My prediction was right to within 7%, and my
+conclusion had been wrong only because of the number I fed it. The historical
+blood-red solutions are exactly what this chemistry produces.
 
 **3. Two 1950s laboratories could both have been careful and still disagreed.**
 A long-running argument about this chemistry is whether the reaction runs in

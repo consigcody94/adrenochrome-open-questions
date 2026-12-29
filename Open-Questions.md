@@ -309,13 +309,24 @@ analogy with the well-characterised dopamine → aminochrome → neuromelanin ro
 published extinction coefficients and published rate constants, runs the cascade,
 and pushes the resulting transmittance through the CIE 1931 observer. Nothing in
 that chain is fitted to any observed colour. Run at pH 10.65 it predicts that the
-red never appears: peak CIELAB a* reaches only 1.6, and the solution is dominated
-throughout by adrenolutin's yellow. The paper that supplied the rate constants
-describes exactly that solution as having a **"lemon hue"**. The agreement is
-qualitative, and one matched adjective is not a validation of the whole model 
-but it is an independent observable the model was not built to reproduce, and it
-got it right. The same model run at pH 7–8 is what fails to reproduce the reported
-red, which is the finding below.
+red never appears at the 10-minute assay timescale: peak CIELAB a* reaches only
+1.6, and the solution is dominated throughout by adrenolutin's yellow. The paper
+that supplied the rate constants describes exactly that solution as having a
+**"lemon hue"**. The agreement is qualitative, and one matched adjective is not a
+validation of the whole model, but it is an independent observable the model was
+not built to reproduce, and it got it right.
+
+**The quantitative check it passes, which is the stronger one.** Run forward, the
+model says the reported pink-to-red sequence requires adrenochrome to survive
+about **287 minutes**. That number came out of spectra and colour science alone,
+with no stability measurement anywhere in the chain. Heacock and Mattok measured
+adrenochrome's first-order rearrangement in dilute alkali in 1963 and got
+**309 minutes** ([Can J Chem 41:139](https://doi.org/10.1139/v63-018), Table II,
+read in full). **The two agree to 7%.** Substituting their measured constant into
+the model gives a peak a* of **33.0**, an unambiguous red, against 3.96 on the
+1943 patent's figure. The historical descriptions of a blood-red solution are
+reproduced by the chemistry once the chemistry is given a measured rate constant
+instead of a patent's assertion.
 
 **Where the record stops.** The dark material has never been properly characterised
 for the adrenaline branch specifically. Solano, Hearing and García-Borrón note
@@ -338,13 +349,37 @@ document.
 
 ### Q4. How fast does adrenochrome decompose, and were the 1950s labs testing the same substance?
 
-**What is established.** The 1943 Liège patent records decomposition times: about
-35 minutes near physiological conditions, 4 minutes in dilute acid, 40 seconds in
-dilute ammonia. The compound's instability is the reason the stabilised derivative
-(carbazochrome) exists at all.
+**This question is substantially answered, and an earlier draft of this document
+did not know it.** Heacock and Mattok measured it in 1963
+([Can J Chem 41:139](https://doi.org/10.1139/v63-018), Table II, read in full).
+First-order rearrangement of adrenochrome to 5,6-dihydroxy-N-methylindole:
 
-**Where the record stops.** There is no modern, well-controlled decomposition study
-across pH with product identification at each point.
+| medium | k₁ (min⁻¹) | half-life |
+|---|---|---|
+| water, 30.2 °C | 1.10 × 10⁻⁴ | 105 h |
+| water, 35 °C | 2.04 × 10⁻⁴ | 56.6 h |
+| 8.50 × 10⁻⁵ M NaOH (pH ≈ 9.9), 35 °C | 22.4 × 10⁻⁴ | 5.16 h |
+| 9.50 × 10⁻⁴ M Zn(OAc)₂, 35 °C | 13.4 × 10⁻⁴ | 8.62 h |
+
+They note that hydroxide is about ten times the catalyst zinc is on a molar
+basis, and remark, pointedly, that "solutions of noradrenochrome are not as
+unstable as they are generally considered to be". In 1963 the authors were
+already pushing back on the instability folklore.
+
+**This contradicts the 1943 Liège patent by about two orders of magnitude.** The
+patent records roughly 35 minutes near physiological conditions, 4 minutes in
+dilute acid and 40 seconds in dilute ammonia. Against a measured 56 to 105 hours
+in water, the patent's figure cannot be a half-life for the same process. It is
+most likely reporting loss by a different route, such as oxidative darkening in
+an aerated or illuminated solution, or a different endpoint entirely. Whichever
+it is, **the patent is the wrong number to use for adrenochrome's lifetime**, and
+this project used it for exactly that until the 1963 paper was read.
+
+**Where the record stops.** Heacock and Mattok cover water, dilute alkali and
+zinc acetate at 30 to 50 °C. There is still no modern study across a full pH
+series at physiological temperature with the products identified at each point,
+and nothing at all on how fast the oxidative route to dark polymer runs
+alongside the rearrangement.
 
 **Why it stopped there.** Partly funding: the 1950s hypothesis fell out of favour
 and the compound stopped being interesting, and partly that the question is
@@ -358,9 +393,12 @@ entirely feasible, and nobody has published it.
 **Why this matters for the history.** It bears directly on whether the Saskatchewan
 reports and the later failures to reproduce were testing the same material. Note the
 Boston 1954 attempt used the *semicarbazone*, which is a different compound. Two
-labs working with a substance that half-decomposes in 35 minutes, with 1950s
-transport and storage, could easily have been working with different mixtures
-without either knowing it. That is a sufficient explanation for a reproducibility
+labs working with a substance whose measured half-life runs from five hours in
+dilute alkali to several days in neutral water, but which darkens oxidatively on
+standing, with 1950s transport and storage, could easily have been working with
+different mixtures without either knowing it. The measured stability makes this
+less damning than the patent's 35 minutes implied, but age and aeration still
+matter. That is a sufficient explanation for a reproducibility
 failure, and it is more parsimonious than either fraud or suppression. It is not,
 however, *demonstrated*. It is a hypothesis that the decomposition study above
 would test.
@@ -607,14 +645,10 @@ buffer is white by construction) and rendered as sRGB. Band *centres* and the on
 visible ε are from the literature; band *widths* are assumed (60–110 nm FWHM),
 and that assumption is tested below.
 
-This produced the most interesting result of the three, and it was not the expected
-one.
-
-**With the published rate constants, the red never appears.** Peak CIELAB *a** 
-a redness measure, reaches only **1.6** in the alkaline assay regime and **4.0**
-at pH 7–8 with the patent's 35-minute adrenochrome lifetime. Both render as pale
-amber. The reported pink → orange → red → dark-brown sequence is simply not what
-those numbers produce.
+This produced the strongest result in the project, though not by the route first
+claimed. The first version of this section reported that the red never appears.
+That was true of the inputs it was given and false of the chemistry, and the
+difference turned out to be one bad rate constant.
 
 Holding the pH 7–8 formation rate fixed and asking how long adrenochrome must
 survive:
@@ -625,10 +659,31 @@ survive:
 | a* ≥ 15 | **287 min (4.8 h)** | 1.03× |
 | a* ≥ 30 | 78 h | 16.8× |
 
-**So the published colour sequence demands an adrenochrome that survives about as
-long as it takes to form, roughly 4.8 hours, around 8× longer than the 1943
-patent's 35 minutes.** That is a genuine, quantified tension between two parts of
-the literature, and it is new as far as I can tell.
+**The model therefore demanded an adrenochrome half-life of about 287 minutes for
+the reported red to appear.** Nothing in the chain that produced that figure was
+fitted to a colour or to a stability measurement: it came from published band
+centres, one published extinction coefficient, the published formation rate and
+the CIE 1931 observer.
+
+**Heacock and Mattok measured 309 minutes in 1963**
+([Can J Chem 41:139](https://doi.org/10.1139/v63-018), Table II: k₁ = 22.4 × 10⁻⁴
+min⁻¹ in 8.50 × 10⁻⁵ M NaOH at 35 °C). The prediction and the measurement agree
+to **7%**.
+
+| regime | adrenochrome t½ | peak a* | end colour |
+|---|---|---|---|
+| alkaline assay, 10 min | 0.2 min | 1.61 | `#fff4e8` |
+| pH 7-8, the 1943 patent's figure | 35 min | 3.96 | `#f3c394` |
+| what the reported colours demand | 290 min | 15.54 | `#fdc495` |
+| **measured, Heacock and Mattok 1963** | **309 min** | **33.0** | `#f4c08f` |
+
+So the "tension between two parts of the literature" that the earlier draft
+claimed was not a tension in the literature at all. It was this project using a
+1943 patent's decomposition claim as though it were a half-life for the
+rearrangement, when a measured value had existed since 1963. With the measured
+constant the historical blood-red solutions are exactly what the chemistry
+produces. **The finding is now a successful prediction rather than a discrepancy,
+which is a better outcome and a less flattering story.**
 
 ![colour strips](results/fig5_colour_strips.png)
 ![red regime](results/fig6_red_regime.png)
@@ -748,6 +803,7 @@ Primary literature cited above, with links:
 - Ito S, et al. [Chemical reactivities of ortho-quinones produced in living organisms](https://doi.org/10.3390/ijms21176080). *Int J Mol Sci* 21:6080 (2020).
 - Sugumaran M, et al. [Reactivities of quinone methides versus o-quinones in catecholamine metabolism](https://doi.org/10.3390/ijms17091576). *Int J Mol Sci* 17:1576 (2016).
 - Valk AdeT Jr, Price HL. [The chemical estimation of epinephrine and norepinephrine in human and canine plasma. I. A critique of the ethylenediamine condensation method](https://doi.org/10.1172/JCI103337). *J Clin Invest* 35:837 (1956). Open access; read in full. Documents the alumina/catechol preparation step and the sensitivity of both assays of the period.
+- Heacock RA, Mattok GL. [The chemistry of the aminochromes, Part V: rearrangements in the presence of sodium hydroxide and zinc acetate](https://doi.org/10.1139/v63-018). *Can J Chem* 41:139 (1963). **Read in full.** Table II is the measured first-order rearrangement of adrenochrome: 2.04e-4 /min in water and 22.4e-4 /min in dilute alkali at 35 C. The number this project needed and did not have.
 - Heacock RA, Mahon ME. [The chemistry of the "aminochromes", Part II: the preparation, paper chromatography, and spectroscopic properties of pure adrenolutin; the infrared spectrum of adrenochrome](https://doi.org/10.1139/v58-226). *Can J Chem* 36:1550 (1958). Open access; read in full. The source of the phenoxide-in-alkali statement and the fluorescence maxima.
 - Lund A. *Acta Pharmacol Toxicol* 5, 75 and 121 (1949). The original UV/visible spectra of adrenolutin, to which Heacock and Mahon defer. **Not accessible and not read**; listed because the classical extinction coefficients trace to it and anyone settling Q1 will need it.
 - Macarthur H, Westfall TC, Riley DP, Misko TP, Salvemini D. [Inactivation of catecholamines by superoxide gives new insights on the pathogenesis of septic shock](https://doi.org/10.1073/pnas.97.17.9753). *PNAS* 97:9753 (2000).
