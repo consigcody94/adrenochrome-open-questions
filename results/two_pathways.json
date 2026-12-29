@@ -1,24 +1,36 @@
 {
-  "_what": "Separation of adrenochrome's rearrangement from its oxidative colour loss, from two primary sources.",
+  "_what": "How far apart the two published adrenochrome lifetimes are, and what that gap can and cannot be attributed to.",
+  "_status": "OPEN QUESTION, better characterised. Not a resolved result.",
   "_sources": {
     "rearrangement": "Heacock RA, Mattok GL, Can J Chem 41:139 (1963), Table II. doi:10.1139/v63-018",
-    "colour_loss": "Green DE, Richter D, Biochem J 31:596 (1937), 'Properties of adrenochrome'. doi:10.1042/bj0310596"
+    "colour_loss": "Green DE, Richter D, Biochem J 31:596 (1937), 'Properties of adrenochrome'. doi:10.1042/bj0310596. A visual observation; buffer not stated.",
+    "dopachrome": "Ito S et al, Int J Mol Sci 21:6080 (2020), s6.2."
   },
+  "sourcing_correction": "The decomposition figures (35 min, 4 min in 1% HCl, 40 s in 1% ammonia) that this project and US Patent 2,506,294 both carried are verbatim Green and Richter 1937. The patent is not an independent measurement. The primary source supplies the conditions the patent omits.",
   "rate_law": {
     "k0_per_min": 0.000204,
     "kOH_per_M_per_min": 23.920914218568832,
-    "_form": "k_rearrangement = k0 + kOH * [OH-]",
-    "_fitted_from": "two media only; simplest law the data admit"
+    "_form": "k = k0 + kOH[OH-]",
+    "_caveat": "Fitted to two media, both hydroxide. Cannot represent general base catalysis by buffer."
   },
-  "at_green_richter_conditions": {
+  "gap_at_green_richter_conditions": {
     "pH": 7.3,
     "temperature_C": 37.0,
     "predicted_rearrangement_halflife_min": 2566.7633163229602,
-    "observed_colour_loss_halflife_min": 35.0,
-    "discrepancy_factor": 73.33609475208458,
-    "fraction_of_colour_loss_not_rearrangement": 0.9863641498312593,
-    "implied_second_route_halflife_min": 35.48385249604578
+    "observed_colour_loss_min": 35.0,
+    "gap_factor": 73.33609475208458,
+    "upper_bound_fraction_not_rearrangement": 0.9863641498312593,
+    "_upper_bound_condition": "Holds only if hydroxide is the sole catalyst at pH 7.3. Not established."
   },
-  "conclusion": "The 1937 and 1963 numbers are not in conflict. At neutral pH in air, adrenochrome loses its colour about 95x faster than it rearranges, by the melanin route Green and Richter describe in the same paragraph. Heacock and Mattok isolated the rearrangement; Green and Richter measured the sum.",
-  "withdrawn": "An earlier version of this project reported that the colour model's requirement of ~290 min agreed with Heacock and Mattok's 309 min to 7%. That comparison was invalid: the requirement was derived at pH 7-8 and the 309 min figure is at pH 9.93. At pH 7-8 the measured rearrangement half-life is about 55 h, and the total colour lifetime is 35 min."
+  "candidate_explanations": [
+    "A parallel oxidative route to melanin, which Green and Richter describe qualitatively in the same paragraph.",
+    "General base catalysis of the rearrangement by buffer, invisible to Heacock and Mattok's NaOH-only series. Zambotti and Moret's earlier polarographic work was in phosphate buffer.",
+    "Green and Richter's visual endpoint not corresponding to a half-life."
+  ],
+  "cross_check": {
+    "dopachrome_halflife_min_neutral_pH": 28.881132523331054,
+    "_note": "About 100x faster than adrenochrome's rearrangement in water, via a decarboxylation route adrenochrome lacks. Rearrangement rates in this family span two orders of magnitude on structure, so do not extrapolate between aminochromes."
+  },
+  "experiment_that_settles_it": "Follow the 480 nm band at pH 7.3 and 37 C under nitrogen and under air, in a non-catalytic buffer and in phosphate. Under nitrogen the oxidative route is shut off, so what remains is the rearrangement; the phosphate/non-phosphate pair separates general base catalysis from it. Four runs on a stopped-flow instrument, one afternoon.",
+  "withdrawn": "An earlier version reported 98.6% of the colour loss as oxidative. That assumed hydroxide is the only catalyst rather than testing it, and is withdrawn in favour of the upper bound above."
 }

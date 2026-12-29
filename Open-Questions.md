@@ -381,43 +381,51 @@ That matters, because the primary source states the conditions the patent omits:
 > 4 min. by 1% hydrochloric acid, and in 40 sec. by 1% ammonia. **At pH 7.3 and
 > 37 deg the red colour disappears in 35 min.**"
 
-**The two numbers measure two different things, and together they fix each
-other.** Heacock and Mattok's two media give a rate law for the rearrangement,
+**The gap between them is real, large, and unexplained.** Heacock and Mattok's
+two media give a hydroxide-catalysed rate law for the rearrangement,
 `k = k0 + kOH[OH-]`, with k0 = 2.04e-4 /min and kOH = 23.9 /M/min. Extrapolated
 to Green and Richter's pH 7.3 and corrected to 37 C using Heacock and Mattok's
 own two water temperatures, that predicts a rearrangement half-life of
-**43 hours**. Green and Richter watched the colour go in **35 minutes**.
+**43 hours**. Green and Richter watched the red go in **35 minutes**: a factor
+of **73**.
 
-| | at pH 7.3, 37 C |
-|---|---|
-| predicted rearrangement half-life | 2567 min (42.8 h) |
-| observed total colour loss | 35 min |
-| discrepancy | **73x** |
-| share of colour loss that is not rearrangement | **98.6%** |
-| implied half-life of the second route | 35.5 min |
+**What causes that gap is not settled here, and three explanations survive.**
 
-So at neutral pH in air, **about 99% of adrenochrome's colour is lost by
-something other than the rearrangement to adrenolutin**. Green and Richter name
-that something in the same paper: at pH 7.3 with catechol oxidase "the red
-coloured product rapidly decomposed to give a black melanin-like substance",
-while "at pH 5 the red compound was much more stable". Heacock and Mattok
-isolated the rearrangement and followed it cleanly at 480 nm; Green and Richter
-measured the sum of both routes. Neither is wrong. The apparent hundred-fold
-contradiction in the adrenochrome literature is an artefact of comparing a
-specific reaction with a total.
+1. *A parallel oxidative route.* Green and Richter describe it in the same
+   paragraph: at pH 7.3 the red "rapidly decomposed to give a black melanin-like
+   substance", while "at pH 5 the red compound was much more stable".
+2. *General base catalysis of the rearrangement by buffer.* Heacock and Mattok
+   used sodium hydroxide only, so their series cannot see it. They note
+   themselves that "the catalyst does not play a single role in the reaction",
+   and the earlier polarographic study they cite (Zambotti and Moret) was run in
+   **phosphate** buffer, where general base catalysis is exactly what one
+   expects. Green and Richter do not state their buffer.
+3. *The endpoint.* "The red colour disappears in 35 min" is a visual note in a
+   qualitative Properties paragraph, not a kinetic measurement. Treating it as a
+   half-life is already generous.
 
-**This also answers where the historical red solutions came from.** They were
-acidic. Green and Richter kept adrenochrome at pH 4 and 0 C, where melanin
-formation took 4 to 5 hours rather than 35 minutes, and reported the crystalline
-solid stable for weeks. The oxidative route is the one that is suppressed by
-acid and cold, which is precisely how every preparation in the old literature
-was handled. Red is what adrenochrome looks like when you stop it oxidising, and
-that is a statement about handling, not about the compound being mythical.
+If and only if explanation 2 is absent does the arithmetic give an upper bound
+of **98.6%** on the share of colour loss belonging to a non-rearrangement route.
+That condition is not established, so the figure is a bound and not a result.
+An earlier version of this document reported it as a result; that is withdrawn.
 
-The calculation is in [`code/two_pathways.py`](code/two_pathways.py), with its
-two caveats stated in the file: the rate law is fitted to two media, and Heacock
-and Mattok's "water" is unbuffered so its pH is not stated. Neither caveat can
-move a factor of 73.
+**A caution against borrowing rates between aminochromes.** Ito et al. 2020 give
+dopachrome a half-life of about **29 minutes** at neutral pH
+([Int J Mol Sci 21:6080](https://doi.org/10.3390/ijms21176080), s6.2), roughly
+**118x faster** than adrenochrome's rearrangement in water. Dopachrome has a
+decarboxylation route that adrenochrome lacks, so it is not a like-for-like
+comparison, but it shows these rates span two orders of magnitude on structure
+alone.
+
+**What would settle it, cheaply.** Follow the 480 nm band at pH 7.3 and 37 C
+under nitrogen and under air, in a non-catalytic buffer and in phosphate. Under
+nitrogen the oxidative route is shut off, so what remains is the rearrangement;
+the phosphate and non-phosphate pair separates general base catalysis from it.
+Four runs on a stopped-flow instrument, one afternoon, and a number that has
+been missing since 1937 exists.
+
+The calculation and all three caveats are in
+[`code/two_pathways.py`](code/two_pathways.py).
 
 **Where the record stops.** The oxidative route now has one number inferred
 from a 1937 observation, not a measured rate constant, and nothing at all on its

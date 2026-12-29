@@ -127,38 +127,35 @@ apparently irreconcilable:
 </div>
 
 Heacock and Mattok measured the rearrangement in two media, which is enough to
-split it into an uncatalysed and a hydroxide-catalysed term. Extrapolating that
-rate law to Green and Richter's exact conditions predicts a rearrangement
-half-life of **42.8 hours**. They watched the colour vanish in **35 minutes**.
-
-<div align="center">
-
-| at pH 7.3, 37 C | |
-|---|---|
-| predicted rearrangement half-life | 2567 min |
-| observed total colour loss | 35 min |
-| discrepancy | **73 x** |
-| **share of colour loss that is not rearrangement** | **98.6 %** |
-
-</div>
-
-So at neutral pH in air, about **99% of adrenochrome's colour is lost by a route
-other than the rearrangement to adrenolutin** -- the melanin formation Green and
-Richter describe in the same paragraph. The two papers were never in conflict.
-One isolated a reaction, the other measured a total.
+fit a hydroxide-catalysed rate law and extrapolate it to Green and Richter's
+exact conditions. It predicts a rearrangement half-life of **42.8 hours**. They
+watched the colour vanish in **35 minutes**: a factor of **73** that nobody
+appears to have accounted for.
 
 ![two pathways](results/fig7_two_pathways.png)
 
-This also explains the historical red solutions. The oxidative route is the one
-suppressed by acid and cold, and Green and Richter kept adrenochrome at pH 4 and
-0 C, where melanin formation took 4 to 5 hours instead of 35 minutes. Red is
-what adrenochrome looks like when you stop it oxidising.
+Three explanations survive, and this project does not settle between them:
 
-**Two earlier versions of this section were wrong**, and both are left on the
-record in [Open-Questions.md](Open-Questions.md). The first claimed the red never
-appears. The second claimed the colour model had predicted Heacock and Mattok's
-309 minutes to within 7%; that compared a requirement derived at pH 7-8 against a
-measurement at pH 9.93, and is withdrawn.
+1. **A parallel oxidative route** to melanin, which Green and Richter describe
+   in the same paragraph.
+2. **General base catalysis** of the rearrangement by buffer. Heacock and Mattok
+   used NaOH only and could not have seen it; the earlier polarographic work
+   they cite was run in phosphate.
+3. **A loose endpoint.** "The red colour disappears in 35 min" is a visual note
+   in a qualitative paragraph, not a kinetic measurement.
+
+Only if (2) is absent does the arithmetic bound the non-rearrangement share at
+**98.6%**, so that figure is an upper bound, not a result.
+
+**What would settle it is cheap:** follow the 480 nm band at pH 7.3 and 37 C
+under nitrogen and under air, in phosphate and in a non-catalytic buffer. Four
+stopped-flow runs, one afternoon, and a number missing since 1937 exists.
+
+**Earlier versions of this section were wrong twice**, and both are on the record
+in [Open-Questions.md](Open-Questions.md). The first said the red never appears.
+The second claimed the colour model predicted Heacock and Mattok's 309 minutes to
+within 7%, which compared a requirement derived at pH 7-8 against a measurement
+at pH 9.93.
 
 ![colour strips](results/fig5_colour_strips.png)
 
@@ -214,30 +211,32 @@ residue is smaller and still worth saying: **nobody seems to have a traceable
 modern measurement of how strongly this compound absorbs light**, which matters
 because assays are calibrated with that figure.
 
-**2. A hundred-fold disagreement about how long this compound lasts turns out
-not to be a disagreement at all.** Two papers give wildly different lifetimes
-for adrenochrome. In 1937 Green and Richter watched its red colour disappear in
-**35 minutes**. In 1963 Heacock and Mattok measured it decaying with a half-life
-of **56 hours**, a hundred times slower. Both are careful papers and both have
-been cited for decades.
+**2. Nobody actually knows how long adrenochrome lasts, and two famous papers
+disagree by a factor of a hundred without anyone noticing.** In 1937 Green and
+Richter watched its red colour disappear in **35 minutes**. In 1963 Heacock and
+Mattok measured it decaying with a half-life of **56 hours**. Both papers are
+careful, both have been cited for decades, and the numbers have sat side by side
+ever since.
 
-They were measuring two different things. Adrenochrome can do two separate
-things: it can quietly rearrange into a yellow compound, or it can be oxidised
-into dark melanin-like gunk. Heacock and Mattok measured the first in isolation.
-Green and Richter measured whatever made the colour go, which is both at once.
+Heacock and Mattok measured their reaction in two different liquids, which is
+just enough to work out how its speed depends on acidity and predict what it
+would have been under Green and Richter's exact conditions. The answer is
+**43 hours**, against their 35 minutes. So the disagreement is real and it is
+large.
 
-Heacock and Mattok happened to measure their reaction in two different liquids,
-and that is just enough to work out how its speed depends on acidity, and so to
-predict what it would have been under Green and Richter's exact conditions. The
-answer is **43 hours**. Green and Richter saw the colour go in 35 minutes. The
-gap is a factor of **73**, which means that at body-like acidity in open air,
-**about 99% of the colour loss is the oxidation, not the rearrangement.**
+Why? Possibly because adrenochrome can do two separate things: quietly rearrange
+into a yellow compound, or get oxidised into dark melanin-like gunk. If so, the
+1963 paper measured one reaction and the 1937 paper measured the total, and
+neither is wrong. But there are two duller explanations I cannot rule out: the
+1963 team used only one kind of alkali, so a different buffer might speed their
+reaction up more than their data can show; and "the colour disappears in 35 min"
+was someone's note of when the red looked gone, not a measurement.
 
-That tidies up a real confusion in this literature, and it explains the thing
-the whole story rests on. The old blood-red solutions were real, and they were
-red because the people making them kept them cold and acidic, which is exactly
-what shuts the oxidation route down. Red is what adrenochrome looks like when
-you stop it going brown.
+What makes this worth saying is that **the experiment to settle it takes an
+afternoon**. Watch the colour fade at body temperature under nitrogen and under
+air, in two different buffers. Under nitrogen the oxidation cannot happen, so
+whatever is left is the rearrangement. Four runs, and a number that has been
+missing since 1937 would exist.
 
 **3. Two 1950s laboratories could both have been careful and still disagreed.**
 A long-running argument about this chemistry is whether the reaction runs in
