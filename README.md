@@ -46,6 +46,51 @@ can answer from the ones that need a bench.
 
 ---
 
+## The ten questions at a glance
+
+How open each question is, and whether a computer can touch it. "Computable"
+never means solved: it means a calculation would move the question, with the
+limits stated in each entry.
+
+| # | Question | How open | Simulation |
+|:--|:---|:---|:---|
+| **1** | What is adrenolutin's real extinction coefficient, and is the 347 nm assay calibrated? | Wide open | ◆◆◆ Computable |
+| **2** | Does adrenochrome form in a living body in any meaningful amount? | Open, badly posed before | ◆◆◇ Partly |
+| **3** | Why clear → pink → red → dark, and what is the dark end? | Partly settled | ◆◆◆ Computable |
+| **4** | How fast does it decompose, and were the 1950s labs testing the same thing? | **Open, 73-fold gap** | ◆◆◆ Computable |
+| **5** | What controls the autoxidation: oxygen, pH, metals, the semiquinone? | Partly settled | ◆◆◇ Partly |
+| **6** | Does the aminochrome glutathione story carry over? | **Answered here: no** | ◆◆◇ Partly |
+| **7** | Redox behaviour with glutathione and ascorbate | Open | ◆◆◆ Best value |
+| **8** | Why does carbazochrome work, or not? | Open | ◇◇◇ Lab only |
+| **9** | Does adrenochrome bind anything in the brain? | Barely studied | ◆◇◇ Weakly |
+| **10** | If it got into a body, what would happen? | **Mapped here** | ◆◇◇ Weakly |
+
+---
+
+## The finding that answers the question people actually ask
+
+Everything about what adrenochrome would do in a body comes down to two charts.
+
+![the gap and the enzymes](results/fig8_exposure_gap.png)
+
+**Left: the gap.** Every concentration in the published record on one logarithmic
+scale. The modelled plasma level sits at 9 to 181 pM. The most sensitive effect
+anyone has reported is at 3.6 µM. Between them is a band nearly **20,000 times
+wide in which nothing has ever been observed**, and the serious damage sits
+further out still, five to seven orders of magnitude above anything a body
+reaches. That is wider than the gap between a normal dose of most medicines and
+a fatal one.
+
+**Right: a correction this repository made to itself.** The protective enzyme
+everyone cites, glutathione transferase M2-2, is **235 times less active on
+adrenochrome than on aminochrome**, and DT-diaphorase, the other famous one, has
+no measurable activity on adrenochrome at all. Both are defences against a
+different molecule. The real one is **quinone reductase 2**, which is specific
+for adrenochrome, has been crystallised with it bound, and runs near the
+diffusion limit, meaning close to every collision produces a reaction.
+
+---
+
 ## Three findings that came out of running the numbers
 
 Everything below is arithmetic on *other people's published measurements*, carried
@@ -157,12 +202,37 @@ The second claimed the colour model predicted Heacock and Mattok's 309 minutes t
 within 7%, which compared a requirement derived at pH 7-8 against a measurement
 at pH 9.93.
 
+### The colour, computed from the chemistry
+
+Nobody mixed anything to produce these. The four species' absorption spectra are
+built from published peak positions and extinction coefficients, combined through
+the kinetic model, then converted to colour through the CIE 1931 standard
+observer: the same arithmetic a camera maker uses to decide what a sensor should
+record.
+
+![species spectra](results/fig4_species_spectra.png)
+
+Run that forward in time and the strip below is what a vial would look like at
+each moment. The red that the whole story is named after turns out to be a narrow
+window, not a resting state.
+
 ![colour strips](results/fig5_colour_strips.png)
 
 The parameter plane shows where a visible red is possible at all, and the
 answer is consistent with the above: not at neutral pH in air.
 
 ![red regime](results/fig6_red_regime.png)
+
+---
+
+## The model everything else rests on
+
+A four-pool kinetic model, fitted to published absorbance data and checked
+against an independently reported initial rate. The model reproduces that rate to
+**1%** (8.61e-7 against 8.7e-7 M/s), which is the only reason the extrapolations
+above are worth anything.
+
+![kinetics](results/fig1_kinetics.png)
 
 ---
 
