@@ -5,8 +5,8 @@ Ball-and-stick models of the four compounds this repository keeps apart.
 | file | what it is |
 |---|---|
 | `*.pipe` | the scene source, readable text: atom positions, bonds, materials, lights, camera |
-| `*.glb` | glTF binary — opens in three.js, Blender, Windows 3D Viewer, most web viewers |
-| `*.stl` | geometry only; **GitHub previews this in the browser — click one to rotate it** |
+| `*.glb` | glTF binary, opens in three.js, Blender, Windows 3D Viewer, most web viewers |
+| `*.stl` | geometry only; **GitHub previews this in the browser. Click one to rotate it** |
 | `*.png` | path-traced render, transparent background |
 | `*_b3lyp.xyz` | the DFT-optimised geometry, if `code/tddft.py` has been run |
 | `manifest.json` | SMILES, molecular formula, atom and bond counts |
@@ -35,7 +35,7 @@ use, and at this scale the two are visually indistinguishable.
 | **Adrenolutin** | C₉H₉NO₃ | the gold rearrangement product |
 | **Carbazochrome** | C₁₀H₁₂N₄O₃ | the stable haemostatic medicine |
 
-Adrenochrome and adrenolutin are **isomers** — same formula, different
+Adrenochrome and adrenolutin are **isomers**, same formula, different
 connectivity. Carbazochrome is the semicarbazone and a genuinely different
 compound. Writing on this subject confuses all three routinely; the 1954
 Boston attempt to reproduce the Saskatchewan results used the semicarbazone.
@@ -44,7 +44,7 @@ Boston attempt to reproduce the Saskatchewan results used the semicarbazone.
 
 Standard CPK, warmed slightly to match the repository's palette: carbon dark
 grey, oxygen red, nitrogen blue, hydrogen off-white. These are *atom* colours
-and have nothing to do with the colour of the compound in solution — for that,
+and have nothing to do with the colour of the compound in solution, for that,
 see the rendered swatches in `results/fig0_cascade.png`, which are computed
 from the published extinction coefficients.
 

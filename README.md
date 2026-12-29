@@ -28,7 +28,7 @@
 Adrenaline left in the air turns pink, then red, then brown. Vulpian noticed it in
 1856. Green and Richter named the red compound in 1937. Hoffer, Osmond and Smythies
 built a theory of psychosis on it in 1950s Saskatchewan, and the theory did not
-survive. The compound stayed — as a stabilised haemostatic drug, as the basis of a
+survive. The compound stayed, as a stabilised haemostatic drug, as the basis of a
 superoxide dismutase assay cited thousands of times, and as a genuinely unresolved
 piece of redox biology.
 
@@ -83,7 +83,7 @@ could not have answered it either way.
 |---|---|---|
 | predicted plasma steady state | **9 – 181 pM** | from the published rate law at pH 7.4 |
 | 1963 NIMH detection limit | **112 nM** | **~2 850× too insensitive** |
-| modern LC-MS/MS, *stable derivative* | **0.63 nM** | only **16×** short — 1.2 orders, not four |
+| modern LC-MS/MS, *stable derivative* | **0.63 nM** | only **16×** short, 1.2 orders, not four |
 
 </div>
 
@@ -96,7 +96,7 @@ appears to have tried with a modern instrument.
 ### 3. The published colour sequence demands a longer-lived adrenochrome than the patent allows
 
 This one was not expected. Feeding the published rate constants into the cascade and
-rendering the result through the CIE 1931 observer, **the red never appears** —
+rendering the result through the CIE 1931 observer, **the red never appears** 
 peak redness reaches CIELAB *a** of only 1.6 in the assay buffer and 4.0 at pH 7–8.
 
 Holding the pH 7–8 formation rate fixed and asking how long adrenochrome must survive
@@ -143,7 +143,7 @@ mechanism it came from. Fitting sequential chains of varying length to a simulat
 
 </div>
 
-One step is distinguishable. **Three, five and eight are not** — the RMSEs span only
+One step is distinguishable. **Three, five and eight are not**: the RMSEs span only
 1.17×, all at or below the noise floor. Two careful laboratories watching the same
 colour develop could report different mechanisms, and neither be careless. That is a
 formal explanation for a reproducibility failure that is usually explained with
@@ -163,14 +163,14 @@ Separately, they published how strongly adrenolutin absorbs light. And they
 published how much light their own solution actually absorbed during an
 experiment. Put those three together and they contradict each other by a factor
 of **33 to 39**. It is the same kind of contradiction as "I drove at sixty miles
-an hour for one hour and covered two miles" — you don't need to re-drive the
+an hour for one hour and covered two miles". You don't need to re-drive the
 route to know that something is wrong. You do need a lab to find out *which* of
 the three numbers is the wrong one. This appears not to have been noticed, and
 it matters because that light-absorption figure is what other people's
 measurements get converted with.
 
 **2. The famous red barely shows up when you run the chemistry forward.**
-Adrenochrome is "the red one" — that is the whole reason anyone outside
+Adrenochrome is "the red one": that is the whole reason anyone outside
 chemistry has heard of it. But feed the published reaction rates into a model,
 convert the resulting light absorption into an actual colour the way a human eye
 would see it, and at the concentrations usually quoted the solution never really
@@ -179,13 +179,13 @@ descriptions insist on, either the red compound has to survive about **eight
 times longer** than a 1943 patent says it does, or the old preparations were far
 more concentrated than people assume. The second explanation works: at
 millimolar concentrations the model does go red. So the likely answer is that
-the historical "blood-red" solutions were simply strong ones — which is
+the historical "blood-red" solutions were simply strong ones, which is
 reassuring, but nobody had checked.
 
 **3. Two 1950s laboratories could both have been careful and still disagreed.**
 A long-running argument about this chemistry is whether the reaction runs in
 three steps, five, or eight. Fitting all those possibilities to a single
-absorbance curve shows that **three, five and eight are indistinguishable** —
+absorbance curve shows that **three, five and eight are indistinguishable** 
 the differences between them are smaller than ordinary experimental noise. One
 step is distinguishable; beyond that you are reading tea leaves. So two
 competent labs watching the same solution could publish different mechanisms
@@ -200,7 +200,7 @@ predicts the blood level would be, and comparing that against what the 1963
 assay could actually see, the assay was roughly **2 850 times too insensitive**.
 It could not have detected the predicted amount if it had been there. Even the
 best modern method is still about 16 times short. This does not mean
-adrenochrome *is* in blood — the honest position is that the question was never
+adrenochrome *is* in blood: the honest position is that the question was never
 properly tested, and still has not been.
 
 **None of this is new chemistry.** Every one of these came from re-reading
@@ -213,8 +213,8 @@ about.
 
 ## The molecules, in three dimensions
 
-Ball-and-stick models built from real coordinates — RDKit ETKDGv3 embedding
-followed by MMFF94 optimisation — and path-traced with
+Ball-and-stick models built from real coordinates (RDKit ETKDGv3 embedding
+followed by MMFF94 optimisation) and path-traced with
 Bob, a headless modeller and path tracer. Nothing here is drawn by hand or by an
 image model: every atom position comes from the force field and every bond from
 the molecular graph, so the structures are chemically correct rather than
@@ -231,13 +231,13 @@ merely decorative.
 Note the middle pair: **adrenochrome and adrenolutin are isomers**, C₉H₉NO₃
 both. The rearrangement that turns red into gold moves atoms around without
 adding or losing any. Carbazochrome, on the right, is a genuinely different
-compound — the semicarbazone — and the one that is an ordinary medicine. The
+compound, the semicarbazone, and the one that is an ordinary medicine. The
 three are constantly confused in writing about this subject; they are not
 interchangeable, and the 1954 Boston attempt to reproduce the Saskatchewan
 results used the semicarbazone.
 
 Each model is in [`models/`](models/) as a `.pipe` source, a `.glb` for
-three.js or Blender, and a `.stl` that GitHub will preview in the browser —
+three.js or Blender, and a `.stl` that GitHub will preview in the browser 
 click any `.stl` to rotate it.
 
 ---
@@ -254,7 +254,7 @@ carries an explicit verdict.
 |---|---|
 | **Computable** | a simulation produces a number that changes what a careful reader believes |
 | **Partly computable** | narrows the possibilities, cannot close the question |
-| **Consistency check only** | tests whether the literature hangs together — valuable, but it tests papers, not nature |
+| **Consistency check only** | tests whether the literature hangs together, valuable, but it tests papers, not nature |
 | **Lab only** | no amount of computation helps |
 
 </div>
@@ -263,7 +263,7 @@ carries an explicit verdict.
 > with scoring functions fitted to training sets that look nothing like small
 > redox-active quinones. Where this repository says "computable" about a binding
 > question, it means free-energy methods with error bars against a known positive
-> control — and even then the output is a hypothesis to be tested, not a finding.
+> control, and even then the output is a hypothesis to be tested, not a finding.
 
 Six things on the list need a laboratory and will not yield to any amount of compute:
 detecting the compound in human plasma, characterising the dark polymer, measuring
@@ -285,7 +285,7 @@ extinction coefficient.
 
 ```
 .
-├── Open-Questions.md          the full map — nine questions, ranked, each with
+├── Open-Questions.md          the full map, nine questions, ranked, each with
 │                              evidence, sources, and a simulation verdict
 ├── code/
 │   ├── common.py              constants loader, plot style, CIE 1931 → sRGB
@@ -304,7 +304,7 @@ extinction coefficient.
 Every physical constant the models use lives in
 [`data/literature_constants.json`](data/literature_constants.json) with its source
 attached, so any number in any figure can be traced to a paper. Values that are
-disputed in the literature — adrenaline's pKa, adrenolutin's ε — are stored with the
+disputed in the literature, adrenaline's pKa, adrenolutin's ε, are stored with the
 dispute recorded rather than silently resolved.
 
 ## Running it
@@ -337,7 +337,7 @@ its output.
 Anything about what adrenochrome does in a person. The model has no metal catalysis,
 no enzymes, no ascorbate, no glutathione and no protein binding. Band widths in the
 colour model are assumed, not measured, and the rendered **hue** should not be
-trusted beyond "warm orange to red" — though the redness *magnitudes*, which drive
+trusted beyond "warm orange to red", though the redness *magnitudes*, which drive
 every conclusion, are much less sensitive to that assumption.
 
 It is a consistency engine for the literature, not a simulation of biology. Where it
@@ -349,13 +349,13 @@ looks hard to avoid.
 ### What was not feasible
 
 Local TD-DFT: no quantum chemistry package was installed and PySCF has no Windows
-wheels. The two planned calculations — adrenolutin's oscillator strength and
-adrenochrome's reduction potential — remain **costed plans**, around $100–250 of
+wheels. The two planned calculations, adrenolutin's oscillator strength and
+adrenochrome's reduction potential, remain **costed plans**, around $100–250 of
 cloud compute between them.
 
 One correction to any claim of novelty: **TD-DFT spectra of these compounds already
 exist** (J Appl Spectrosc **85**:1107, 2019). The gap is not that nobody has run a
-calculation — it is that nobody has used one to adjudicate the extinction-coefficient
+calculation. It is that nobody has used one to adjudicate the extinction-coefficient
 conflict. A PubMed search for `adrenochrome AND density functional theory` returns
 three hits, none about adrenochrome's own electronic structure. Thin, but not empty.
 
@@ -366,15 +366,15 @@ three hits, none about adrenochrome's own electronic structure. Thin, but not em
 Full citations with DOI links are in [`Open-Questions.md`](Open-Questions.md). The
 work this leans on most heavily:
 
-- **Mal'tseva / Ivanova et al.** (2023) — the quantitative backbone. [10.3390/antiox12081530](https://doi.org/10.3390/antiox12081530)
-- **Macarthur et al.** (2000) — adrenochromes measured in rat plasma in septic shock. [10.1073/pnas.97.17.9753](https://doi.org/10.1073/pnas.97.17.9753)
-- **Giulivi & Cadenas** (1998) — "extremely slow or nonexistent at physiological pH". [10.1016/s0891-5849(98)00027-6](https://doi.org/10.1016/s0891-5849(98)00027-6)
-- **Matthews, Henderson & Campbell** (1985) — >80% of adrenaline catabolism by stimulated neutrophils. [10.1016/s0022-2828(85)80133-4](https://doi.org/10.1016/s0022-2828(85)80133-4)
-- **Baez et al.** (1997) — adrenochrome is a poor GST M2-2 substrate; aminochrome is not. [10.1042/bj3240025](https://doi.org/10.1042/bj3240025)
-- **Misra & Fridovich** (1972) — ε₄₈₀ and the SOD assay. [10.1016/S0021-9258(19)45228-9](https://doi.org/10.1016/S0021-9258(19)45228-9)
+- **Mal'tseva / Ivanova et al.** (2023): the quantitative backbone. [10.3390/antiox12081530](https://doi.org/10.3390/antiox12081530)
+- **Macarthur et al.** (2000), adrenochromes measured in rat plasma in septic shock. [10.1073/pnas.97.17.9753](https://doi.org/10.1073/pnas.97.17.9753)
+- **Giulivi & Cadenas** (1998), "extremely slow or nonexistent at physiological pH". [10.1016/s0891-5849(98)00027-6](https://doi.org/10.1016/s0891-5849(98)00027-6)
+- **Matthews, Henderson & Campbell** (1985): >80% of adrenaline catabolism by stimulated neutrophils. [10.1016/s0022-2828(85)80133-4](https://doi.org/10.1016/s0022-2828(85)80133-4)
+- **Baez et al.** (1997), adrenochrome is a poor GST M2-2 substrate; aminochrome is not. [10.1042/bj3240025](https://doi.org/10.1042/bj3240025)
+- **Misra & Fridovich** (1972): ε₄₈₀ and the SOD assay. [10.1016/S0021-9258(19)45228-9](https://doi.org/10.1016/S0021-9258(19)45228-9)
 
 Colour rendering uses the Wyman, Sloan & Shirley (2013) analytic fit to the CIE 1931
-2° observer — [JCGT 2(2):1](https://jcgt.org/published/0002/02/01/).
+2° observer, [JCGT 2(2):1](https://jcgt.org/published/0002/02/01/).
 
 ---
 

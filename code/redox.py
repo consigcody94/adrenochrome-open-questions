@@ -36,8 +36,8 @@ import json
 import os
 import time
 
-os.environ.setdefault("OMP_NUM_THREADS", "4")
-MAX_MEMORY_MB = 600
+os.environ.setdefault("OMP_NUM_THREADS", "8")
+MAX_MEMORY_MB = 2000
 
 import numpy as np
 from rdkit import Chem
@@ -141,9 +141,19 @@ def main():
     }
 
     print("  reference:")
-    e_ref_ox = electronic_energy(REFERENCE["ox"], "benzoquinone (ox)")
-    e_ref_red = electronic_energy(REFERENCE["red"], "hydroquinone (red)")
-    dg_ref = e_ref_red - e_ref_ox
+    try:
+        e_ref_ox = electronic_energy(REFERENCE["ox"], "benzoquinone (ox)")
+        e_ref_red = electronic_energy(REFERENCE["red"], "hydroquinone (red)")
+        dg_ref = e_ref_red - e_ref_ox
+    except Exception as exc:
+        # Without the reference there is no isodesmic comparison to make, so
+        # say so plainly and write nothing rather than emitting half a result.
+        print(f"    REFERENCE FAILED: {type(exc).__name__}: {exc}")
+        out["error"] = (f"reference calculation failed ({type(exc).__name__}); "
+                        "no potentials can be reported")
+        with open(RESULTS / "redox_results.json", "w", encoding="utf-8") as fh:
+            json.dump(out, fh, indent=2)
+        return
 
     for name, c in COUPLES.items():
         print(f"\n  {name}  ({c['role']}):")
