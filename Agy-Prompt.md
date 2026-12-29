@@ -1,5 +1,10 @@
 # Paste-ready prompt for the video agent
 
+> **Status: not the route being taken.** The user decided the lecture video session
+> builds this film, not agy. This file is kept because the figure list below is
+> still the right guide to which chart to put on screen and what each one shows,
+> and because the lines not to cross at the end apply to whoever builds it.
+
 Everything between the rules below is the prompt. Paste it as one message.
 `Lecture-Brief.md` in the same repository is the long version: this prompt tells
 the agent to read it, so it does not repeat its contents.
