@@ -60,6 +60,8 @@ Real people, a real lab, a long programme.
 
 ## The findings, in the order they should probably be told
 
+There are six. The last two are new since this brief was first written.
+
 ### 1. The "35 minutes" everyone quotes is from 1937, not from a 1943 patent
 
 The figure for how fast adrenochrome falls apart has been circulating attached to
@@ -128,27 +130,62 @@ Three things that invert the intuition, and all three are good lecture material:
 - **It physically cannot spread between cells.** It is destroyed or protein-bound
   where it is made, so the field models it as a single-cell problem. The same
   instability that wrecked the 1950s experiments confines it.
-- **The body has two dedicated defences:** DT-diaphorase inside the vulnerable
-  neurons, and glutathione transferase M2-2 delivered to them by neighbouring
-  astrocytes inside exosomes. That is why people reach old age with those neurons
-  intact while making this compound inside them daily.
+- **The body has a dedicated defence against it, and this one took two tries to
+  get right, which is worth saying on camera.** The two famous protective enzymes,
+  DT-diaphorase inside the neurons and glutathione transferase M2-2 delivered by
+  astrocytes inside exosomes, are **aminochrome** defences. Checked against
+  adrenochrome, neither one works: M2-2 is 235 times less active on it, and
+  DT-diaphorase has **no measurable activity on it at all**. The real defence is a
+  different enzyme, **quinone reductase 2**, which is specific for adrenochrome,
+  runs near the physical speed limit for any enzyme, and has been crystallised
+  with adrenochrome sitting in its active site. Explain what "near the diffusion
+  limit" means: essentially every time the enzyme and the molecule bump into each
+  other, the reaction happens. You cannot go faster than that.
+
+  This is a good teaching moment about how the project works. The first version
+  of the write-up repeated the famous pair, because everyone does. Checking them
+  one at a time showed both were borrowed from a different molecule. The answer
+  that replaced them is *stronger*, not weaker: a named enzyme with a solved
+  structure, doing the safe two-electron reduction that skips the radical
+  entirely.
 
 What stays open is narrower and better posed: the hazard is the **one-electron
 reduction** back to a radical, and nobody has quantified that for adrenochrome
-itself. Three labs argued about its effect on heart tissue between 1980 and 2001
-and the argument was dropped rather than settled.
+itself. Two caveats belong here too, because the honest version is more
+interesting: quinone reductase 2 only works with its own fuel, not the cell's
+general-purpose NADH, and both genes in this story are ones many people simply do
+not have intact, with the GSTM1 deletion alone running at about half the
+population. Three labs argued about adrenochrome's effect on heart tissue between
+1980 and 2001 and the argument was dropped rather than settled.
 
-### 5. The frog-gland point from the first video, checked
+### 5. The frog and ox glands from the first video, checked
 
-The lecture session already knows the frog-glands material from the first video.
-It has now been checked against the primary literature and the result is mixed,
-which is worth saying out loud because it models how this project works.
+The lecture session already knows this material from the first video, where the
+point was that the historical sources were **frog and ox glands**. It has now been
+checked against the primary literature. The conclusion holds. One half of the
+supporting detail is exactly right and the other needs correcting, which is worth
+saying out loud because it models how this project works.
 
-- **For frogs the claim does not hold as stated.** Sjöberg 1977 looked at frog
+- **The ox half is right, and it is the stronger half.** Jokichi Takamine
+  crystallised adrenaline from the adrenal glands of **beef cattle** in 1900,
+  patented it in 1901, and sold it commercially with Parke, Davis as "Adrenalin".
+  One preparation took at least a kilogram of glands. Slaughterhouse bovine
+  adrenals were the world's supply, and the adrenal medulla is where this compound
+  is most concentrated in any animal. Lead with the ox.
+- **The frog half has the animal right and the role wrong.** Frog tissue appears
+  all over early adrenaline pharmacology, but as the **test**, not the source: the
+  frog pupil, the perfused frog arteriole, later the isolated frog heart, used to
+  measure how much adrenaline activity a preparation had. And the literature of
+  the day found them unreliable even for that. A 1972 study of perfused frog
+  hearts found the minimum effective adrenaline concentration varied between
+  individual hearts across **six orders of magnitude**. So frogs are something
+  adrenaline was measured *on*, not something it was taken *from*.
+- **Frog skin is not a store of it either.** Sjöberg 1977 looked at frog
   skin with fluorescence microscopy and found the granular glands packed with
   **serotonin**, not catecholamines, and states that "no catecholamines were
   present in the secretion". Adrenaline's role in frog skin is the opposite of a
-  reservoir: it is the trigger that makes the glands squeeze and discharge.
+  reservoir: it is the trigger that makes the glands squeeze and discharge. Which
+  runs the same way as the point above: adrenaline acts *on* frog tissue.
 - **For toads it does hold.** Regueira 2016 found catecholamines in the granular
   glands of the warts and parotoid region of a bufonid toad. Toads and frogs are
   different families, so the claim is a toad claim.
@@ -166,7 +203,35 @@ which is worth saying out loud because it models how this project works.
   already closed.
 
 That last point is the strongest version of the argument and it should probably
-replace the frog framing rather than sit beside it.
+replace the animal framing rather than sit beside it.
+
+### 6. And the sharper question underneath the animal framing
+
+The real worry behind "frog and ox" is: if it did not come from a human, would
+that cause side effects? That instinct is **correct in general and one of the
+hardest-learned lessons in twentieth-century medicine**, and the lecture should
+give it its due before answering it.
+
+- **Where it is right.** From 1963 to 1985 about **10,000 children** were treated
+  with growth hormone taken from cadaver pituitary glands. It transmitted
+  **Creutzfeldt-Jakob disease**, a fatal brain disease, and the programme was
+  stopped. Animal insulin caused immune reactions because insulin is a chain of
+  amino acids that each species spells slightly differently, so the immune system
+  can tell it is foreign. Gland-derived hormones have genuinely hurt people.
+- **Why it does not apply here.** Adrenaline is not a protein. It is a single
+  small molecule of twenty-six atoms, and there is no sequence to differ. An ox, a
+  frog and a human that make adrenaline make **the identical molecule**. This is
+  why adrenaline could be replaced by a synthetic in 1904 while insulin had to
+  wait for genetic engineering in the 1980s. Explain that contrast; it does the
+  whole job in two sentences.
+- **And the history inverts the worry.** The real problems with gland-derived
+  adrenaline were contaminants, and the mirror-image problem: natural adrenaline
+  from a gland is a single mirror image, while the 1904 synthetic was an even mix
+  of both, and the other one barely works. Arthur Cushny's study of exactly this
+  is cited as the first clear proof that mirror-image molecules differ in their
+  effects on the body. So the **animal-derived material was the pure, fully active
+  substance and the synthetic was the adulterated one**. The reverse of what the
+  worry predicts.
 
 ---
 
