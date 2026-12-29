@@ -38,10 +38,11 @@ the compound and a spectrophotometer. The cheapest first step costs nothing and
 is a library request for Lund 1949.*
 
 **2. Point a modern mass spectrometer at the parent compound in plasma.** The
-"adrenochrome was never found in blood" result is from 1958–63, with an assay
-that could see about 112 nM. The chemistry predicts 9–180 pM. That assay was
-~2 850× too insensitive. It could not have found the compound whether or not it
-was there. Meanwhile the *stable derivative*, carbazochrome sodium sulfonate, is
+"adrenochrome was never found in blood" result is from 1958 to 1963, with an
+assay whose primary, methods-section detection limit was **1.09 nM** (Millar
+1959, p.44). The chemistry predicts 9 to 180 pM. That assay was **6x to 121x too
+insensitive, about 28x at mid-range**. It could not have found the compound
+whether or not it was there. Meanwhile the *stable derivative*, carbazochrome sodium sulfonate, is
 routinely quantified in human plasma down to 0.189 ng/mL. That modern limit is
 only ~16× above the predicted parent level: 1.2 orders of magnitude short, not
 four. Nobody appears to have tried. *This one is a lab job, not a simulation job,
@@ -249,30 +250,49 @@ could not see normal levels and another that saw things that were not there. Tha
 is the methodological fog in which the adrenochrome hypothesis was tested and
 declared dead.
 
-**Where the record stops.** The human negative results are from 1958–63. Their
-detection limit was about 2 × 10⁻⁵ g/L, i.e. ~112 nM.
+**Where the record stops.** The human negative results are from 1958 to 1963.
 
-**A caveat about that number, stated plainly.** It is not from a methods section.
-It is "20 millionths of a gram per litre", quoted from E. H. LaBrosse in a 1963
-*Chemical & Engineering News* exchange
-([C&EN 41(6):4](https://doi.org/10.1021/cen-v041n006.p004)). That is trade-press
-reporting of a researcher's remark, not a validated limit of detection, and this
-document leans on it for the sensitivity ratio below. The ratio should be read as
-an order-of-magnitude statement whose input has not been traced to a primary
-source. Finding the actual assay papers from those years, and their stated limits,
-is the single cheapest way to firm up or overturn this section. Until then, treat
-"~2 850×" as "three to four orders of magnitude, source not primary".
+**The detection limit is now sourced properly, and it is 100x better than this
+document previously claimed.** Earlier versions used "20 millionths of a gram per
+litre", a remark by E. H. LaBrosse reported in a 1963 *Chemical & Engineering
+News* exchange ([C&EN 41(6):4](https://doi.org/10.1021/cen-v041n006.p004)): trade
+press, not a methods section. The primary figure exists. R. A. Millar's 1959
+McGill MSc thesis, p.44, gives it for the trihydroxyindole fluorimetric assay,
+the method he attributes directly to Lund 1949c:
+
+> "The useful limit of sensitivity is about **0.002 µg** adrenaline or
+> noradrenaline; under optimal conditions of recovery, therefore, if 20 ml of
+> plasma is obtained [...] amounts down to **0.20 µg per litre** of adrenaline or
+> noradrenaline may be estimated."
+
+That is **1.09 nM**, against the 109 nM the C&EN remark implies. Every sensitivity
+ratio this document previously derived was therefore **overstated by about two
+orders of magnitude**, and the figures below are corrected accordingly. Millar's
+recoveries were 93% for adrenaline and 104% for noradrenaline, and he reports
+normal plasma levels "usually within the range zero to 0.5 µg per litre", in
+agreement with Price and Price 1957 and Cohen and Goldenberg 1957. His own floor
+of 0.20 µg/L is 40% of the top of that range: **the best assay of the era sat
+inside the window it was trying to measure**, which is its own comment on the
+period's plasma catecholamine literature.
 
 **Why it stopped there.** Because the assay could not have worked. Carrying the
 published alkaline rate constant down to pH 7.4 on the phenolate-fraction rate law
 gives an autoxidation half-life of 1.9 h (pKa 8.6), 8.6 h (9.3) or 36.6 h (10.0) 
 0.09% to 1.7% of adrenaline turnover against roughly two minutes of enzymatic
-clearance. Combined with the 1943 patent's observation that adrenochrome is largely
-gone in 35 minutes near physiological pH, that implies a plasma steady state of
-**9–181 pM** (39 pM at the mid-range pKa). The 1963 assay was **~2 850× too
-insensitive**. Those negative results are equally consistent with absence and with
-presence at a level nobody could then reach. They settle nothing, and they should
-stop being cited as though they do.
+clearance. Combined with Green and Richter's observation that adrenochrome's red
+is gone in 35 minutes near physiological pH (see Q4, where that number is traced
+to its primary source), that implies a plasma steady state of **9 to 181 pM**
+(39 pM at the mid-range pKa). Against Millar's properly sourced 1.09 nM floor the
+era's best assay was **6x to 121x too insensitive, about 28x at the mid-range
+estimate**, not the ~2 850x this document used to claim.
+
+**The conclusion survives the correction, with a narrower margin.** One to two
+orders of magnitude is still a comfortable miss, and those negative results remain
+equally consistent with absence and with presence at a level nobody could then
+reach. But the margin is far tighter than previously stated, and at the top of the
+steady-state range it is only a factor of six. That is close enough that a careful
+modern measurement could plausibly settle it, which makes this more interesting
+than the old overstated version, not less.
 
 **What would settle it.** Modern LC-MS/MS. The yardstick is real: Hu et al.
 validated a method for carbazochrome sodium sulfonate in human plasma with an LLOQ
@@ -682,9 +702,12 @@ mechanisms without either being careless.
 | 10.0 | 36.6 h | 0.09% |
 
 This is the quantitative content of Giulivi and Cadenas's "extremely slow or
-nonexistent at physiological pH". Implied plasma steady state: **9–181 pM**.
-Against the 1963 limit of ~112 nM, that is **~2 850× too insensitive**; against the
-modern derivative method, **16×**, i.e. 1.2 orders of magnitude short.
+nonexistent at physiological pH". Implied plasma steady state: **9 to 181 pM**.
+Against Millar's 1959 methods-section limit of **1.09 nM**, that is **6x to 121x
+too insensitive** (about 28x at the mid-range pKa); against the modern derivative
+method, **16x**, i.e. 1.2 orders of magnitude short. An earlier version of this
+table used a 1963 trade-press figure of ~112 nM and so claimed ~2 850x; that
+input was wrong by two orders of magnitude and is corrected here.
 
 The pKa assignment for adrenaline is itself disputed in the literature (8.6–10.0),
 which is why three rows appear rather than one. The spread is the honest answer.

@@ -101,7 +101,7 @@ could not have answered it either way.
 | | concentration | |
 |---|---|---|
 | predicted plasma steady state | **9 – 181 pM** | from the published rate law at pH 7.4 |
-| 1963 NIMH detection limit | **112 nM** | **~2 850× too insensitive** |
+| best 1959 assay, methods-section limit | **1.09 nM** | **6–121× too insensitive** (28× mid-range) |
 | modern LC-MS/MS, *stable derivative* | **0.63 nM** | only **16×** short, 1.2 orders, not four |
 
 </div>
@@ -252,9 +252,13 @@ one.
 **4. "They looked for it in blood and found nothing" was never evidence.** In
 the late 1950s and early 1960s, researchers tested blood for adrenochrome, found
 none, and the theory built on it collapsed. But working out what the chemistry
-predicts the blood level would be, and comparing that against what the 1963
-assay could actually see, the assay was roughly **2 850 times too insensitive**.
-It could not have detected the predicted amount if it had been there. Even the
+predicts the blood level would be, and comparing it against the detection limit
+the era's best assay actually states in its methods section, that assay was
+between **6 and 121 times too insensitive**, about 28 times at the middle
+estimate. It could not have detected the predicted amount if it had been there.
+(An earlier version of this README said 2 850 times, using a figure from a 1963
+trade-press remark instead of a methods section. The real limit is 100 times
+better and the margin is correspondingly tighter.) Even the
 best modern method is still about 16 times short. This does not mean
 adrenochrome *is* in blood: the honest position is that the question was never
 properly tested, and still has not been.

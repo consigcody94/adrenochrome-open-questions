@@ -129,7 +129,8 @@
   "nimh_detection_limit_1963": {
     "value_g_per_L": 2e-05,
     "_note": "'20 millionths of a gram per litre' quoted by LaBrosse in the 1963 C&EN exchange; ~1e-7 M",
-    "_doi": "https://doi.org/10.1021/cen-v041n006.p004"
+    "_doi": "https://doi.org/10.1021/cen-v041n006.p004",
+    "_superseded_by": "trihydroxyindole_detection_limit_millar_1959. Retained for the record. The C&EN figure is 100x less sensitive than the primary methods-section limit, so every sensitivity ratio derived from it overstated the case by about two orders of magnitude."
   },
   "cie_1931_multilobe_fit": {
     "_source": "Wyman, Sloan & Shirley, Journal of Computer Graphics Techniques 2(2):1-11, 2013",
@@ -153,5 +154,21 @@
     },
     "_authors_own_remark": "'It is also of interest to note that solutions of noradrenochrome are not as unstable as they are generally considered to be.'",
     "_catalysis": "OH- is about 10x better a catalyst than Zn2+ on a molar basis"
+  },
+  "trihydroxyindole_detection_limit_millar_1959": {
+    "_source": "Millar RA, MSc thesis, McGill University, April 1959, p.44 (methods chapter). 'The useful limit of sensitivity is about 0.002 ug adrenaline or noradrenaline; under optimal conditions of recovery, therefore, if 20 ml of plasma is obtained and the eluate is divided into two equal fractions for sample and sample blank solutions, amounts down to 0.20 ug per litre of adrenaline or noradrenaline may be estimated.'",
+    "_doi": "https://doi.org/10.82308/30106",
+    "_method": "Trihydroxyindole fluorimetric reaction, explicitly 'described and elucidated by Lund (1949c)', i.e. Lund Part III. Alumina adsorption modified from Weil-Malherbe and Bone 1952.",
+    "absolute_limit_ug": 0.002,
+    "plasma_limit_g_per_L": 2e-07,
+    "plasma_limit_M": 1.091703056768559e-09,
+    "_plasma_limit_nM": 1.09,
+    "reported_normal_plasma_range_ug_per_L": [
+      0.0,
+      0.5
+    ],
+    "mean_recovery_adrenaline_percent": 93,
+    "mean_recovery_noradrenaline_percent": 104,
+    "_why_this_matters": "This is a primary methods-section detection limit for the era's best plasma catecholamine assay, and it is 100x more sensitive than the '20 millionths of a gram per litre' this project had been using from a 1963 C&EN remark. It replaces that figure."
   }
 }
