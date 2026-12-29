@@ -99,7 +99,7 @@ this document is about.**
 gave the standard characterisation of pure adrenolutin in 1958
 ([Can J Chem 36:1550](https://doi.org/10.1139/v58-226), open access, read in
 full). They report **no extinction coefficient of their own**: they defer to
-Lund, *Acta Pharmacol Toxicol* 5, 75 and 121 (1949), which is paywalled and was
+Lund, *Acta Pharmacol Toxicol* 5, 75, 121 and 231 (1949), which is paywalled and was
 not read here. So the classical absorption data for this compound rests on a
 1949 paper that this document has not seen.
 
@@ -805,7 +805,13 @@ Primary literature cited above, with links:
 - Valk AdeT Jr, Price HL. [The chemical estimation of epinephrine and norepinephrine in human and canine plasma. I. A critique of the ethylenediamine condensation method](https://doi.org/10.1172/JCI103337). *J Clin Invest* 35:837 (1956). Open access; read in full. Documents the alumina/catechol preparation step and the sensitivity of both assays of the period.
 - Heacock RA, Mattok GL. [The chemistry of the aminochromes, Part V: rearrangements in the presence of sodium hydroxide and zinc acetate](https://doi.org/10.1139/v63-018). *Can J Chem* 41:139 (1963). **Read in full.** Table II is the measured first-order rearrangement of adrenochrome: 2.04e-4 /min in water and 22.4e-4 /min in dilute alkali at 35 C. The number this project needed and did not have.
 - Heacock RA, Mahon ME. [The chemistry of the "aminochromes", Part II: the preparation, paper chromatography, and spectroscopic properties of pure adrenolutin; the infrared spectrum of adrenochrome](https://doi.org/10.1139/v58-226). *Can J Chem* 36:1550 (1958). Open access; read in full. The source of the phenoxide-in-alkali statement and the fluorescence maxima.
-- Lund A. *Acta Pharmacol Toxicol* 5, 75 and 121 (1949). The original UV/visible spectra of adrenolutin, to which Heacock and Mahon defer. **Not accessible and not read**; listed because the classical extinction coefficients trace to it and anyone settling Q1 will need it.
+- Lund A. The fluorimetric series, *Acta Pharmacol Toxicol (Copenh)* vol 5 (1949). **None of it accessible, none of it read.** Bibliographic details verified against PubMed, correcting a wrong DOI carried in an earlier draft of this document:
+  - **I. Isolation of the fluorescent oxidation product of adrenaline.** 5(1):75-94. [10.1111/j.1600-0773.1949.tb03375.x](https://doi.org/10.1111/j.1600-0773.1949.tb03375.x), PMID 18119725.
+  - **II. The chemical constitution of adrenolutine.** 5(2):121-128. [10.1111/j.1600-0773.1949.tb03378.x](https://doi.org/10.1111/j.1600-0773.1949.tb03378.x), PMID 18143950.
+  - **III. A new sensitive and specific method.** 5(3):231-247. [10.1111/j.1600-0773.1949.tb03389.x](https://doi.org/10.1111/j.1600-0773.1949.tb03389.x), PMID 15393454. 143 citations. **This is the assay paper, and an earlier draft of this document did not list it at all.** Its methods section should give a real, primary detection limit for the trihydroxyindole route, which is exactly the number Q2 currently takes second-hand from a 1963 trade-press quote.
+  - Lund A. Simultaneous fluorimetric determinations of adrenaline and noradrenaline in blood. *Acta Pharmacol Toxicol* 6(2):137-146 (1950). [10.1111/j.1600-0773.1950.tb03460.x](https://doi.org/10.1111/j.1600-0773.1950.tb03460.x), PMID 24537959.
+
+  Open Access Button lists Part III explicitly as **Closed**, so there is no open copy to find; parts I and II return no open copy either. The route is a library or interlibrary request to Wiley.
 - Macarthur H, Westfall TC, Riley DP, Misko TP, Salvemini D. [Inactivation of catecholamines by superoxide gives new insights on the pathogenesis of septic shock](https://doi.org/10.1073/pnas.97.17.9753). *PNAS* 97:9753 (2000).
 - Giulivi C, Cadenas E. [Oxidation of adrenaline by ferrylmyoglobin](https://doi.org/10.1016/s0891-5849(98)00027-6). *Free Radic Biol Med* 25:175 (1998).
 - Matthews SB, Henderson AH, Campbell AK. [The adrenochrome pathway: the major route for adrenalin catabolism by polymorphonuclear leucocytes](https://doi.org/10.1016/s0022-2828(85)80133-4). *J Mol Cell Cardiol* 17:339 (1985).
