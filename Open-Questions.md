@@ -1374,6 +1374,31 @@ full density. Results are written after every molecule so a timeout still leaves
 whatever finished. **Cost: nothing.** The earlier estimate of $100-250 of cloud
 compute was wrong by the full amount; a free tier is enough for molecules this size.
 
+**A second correction, about GPUs.** An earlier version of this section said GPUs
+would not help. That was also wrong. Running the same calculations through
+[GPU4PySCF](https://github.com/pyscf/gpu4pyscf) 1.9.4 on a rented A100, the
+geometry optimisation of adrenaline finished in **43 to 54 seconds against 1,371
+seconds on CPU**, a speedup of about **25 times**. Geometry optimisation is the
+expensive step here, so that is the number that matters.
+
+**But GPU TD-DFT does not work in this configuration, and the error message sends
+you the wrong way.** With the solvent model switched on, the excited-state solver
+fails with `RuntimeError: GGT matrix is not positive definite. SCF not correctly
+converged is likely to cause this error.` Taking that hint at face value, the SCF
+was tightened to `conv_tol = 1e-11`, `conv_tol_grad = 1e-8` and a denser
+integration grid. **The SCF then converged, confirmed, and the failure was
+identical.** Removing density fitting did not help either. So the convergence
+advice in the message is a red herring for this case, and the problem appears
+specific to gpu4pyscf's TD-DFT-with-PCM path rather than to the reference
+wavefunction.
+
+The arrangement that works, and the mistake worth naming: the original fallback
+let the *whole function* retry on CPU, which re-optimised the geometry there and
+spent about 1,371 seconds per molecule reproducing a result the GPU already had.
+The fix keeps the GPU geometry and moves **only** the excited-state solve to the
+CPU. Anyone running TD-DFT with a continuum solvent on gpu4pyscf should expect to
+split the job this way rather than treating the GPU as all-or-nothing.
+
 One important correction to any claim of novelty: **TD-DFT spectra of these compounds
 already exist.** Guzov and colleagues published computed spectra for adrenaline,
 adrenolutin and adrenochrome, with calculated bands at 293 and 369 nm
